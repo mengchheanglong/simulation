@@ -1,0 +1,949 @@
+{
+  "schema_version": "sim.v0.mission_control_bundle.1",
+  "simulation_id": "sim_branch_compare_001",
+  "bundle_metadata": {
+    "goal_id": "goal_001",
+    "goal_statement": "Validate a sustainable research-driven business path.",
+    "decision_question": "Which path should we test next to get a credible market signal without overloading the operator?",
+    "time_horizon": "90d",
+    "packet_created_at": "2026-04-21T09:45:00+07:00",
+    "result_evaluated_at": "2026-04-21T10:00:00+07:00"
+  },
+  "lineage": {
+    "packet_lineage_id": "lineage.packet.sim_branch_compare_001",
+    "result_lineage_id": "lineage.packet.sim_branch_compare_001.result",
+    "calibration_report_lineage_id": "calibration_report.sim_branch_compare_001"
+  },
+  "artifact_inventory": {
+    "has_packet": true,
+    "has_result": true,
+    "has_operator_brief": true,
+    "has_compact_report": true,
+    "has_decision_summary": true,
+    "has_risk_review": true,
+    "has_run_lineage_index": true,
+    "has_calibration_records": true,
+    "has_calibration_report": true,
+    "has_calibration_follow_up": true
+  },
+  "primary_brief": {
+    "schema_version": "sim.v0.operator_brief.1",
+    "simulation_id": "sim_branch_compare_001",
+    "simulator_version": "sim-layer.v0.1.0",
+    "evaluated_at": "2026-04-21T10:00:00+07:00",
+    "lineage": {
+      "source_packet_lineage_id": "lineage.packet.sim_branch_compare_001",
+      "result_lineage_id": "lineage.packet.sim_branch_compare_001.result"
+    },
+    "brief": {
+      "decision_question": "Which path should we test next to get a credible market signal without overloading the operator?",
+      "goal_statement": "Validate a sustainable research-driven business path.",
+      "time_horizon": "90d",
+      "recommended_path": "scenario_mixed_mode",
+      "recommended_path_label": "Mixed Mode",
+      "why_it_wins": "scenario_mixed_mode leads because Learning Value is its strongest weighted advantage under the declared scoring framework.",
+      "overall_confidence": 0.4839,
+      "confidence_label": "low",
+      "confidence_caveats": [
+        "The favored scenario still rests on moderate confidence assumptions.",
+        "scenario_mixed_mode confidence is 0.48.",
+        "scenario_service_first confidence is 0.56."
+      ],
+      "top_decision_assumptions": [
+        {
+          "assumption_id": "c1",
+          "scope": "scenario",
+          "scenario_id": "scenario_mixed_mode",
+          "statement": "A mixed path will not create too much coordination drag for the operator.",
+          "confidence": 0.55,
+          "sensitivity": "high",
+          "source_type": null
+        },
+        {
+          "assumption_id": "shared_2",
+          "scope": "shared",
+          "scenario_id": null,
+          "statement": "Operator attention will remain the main limiting factor over the next 90 days.",
+          "confidence": 0.78,
+          "sensitivity": "high",
+          "source_type": "historical_run"
+        },
+        {
+          "assumption_id": "c2",
+          "scope": "scenario",
+          "scenario_id": "scenario_mixed_mode",
+          "statement": "Service insights will translate cleanly into one reusable automation step.",
+          "confidence": 0.64,
+          "sensitivity": "medium",
+          "source_type": "historical_run"
+        }
+      ],
+      "top_watchpoints": [
+        {
+          "step_label": "Prototype one repeatable internal tool from the service workflow",
+          "trigger": "If 'A mixed path will not create too much coordination drag for the operator.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+          "projected_risk": 4.9813,
+          "recommended_adjustment": "Reduce delivery breadth and retest willingness-to-pay before scaling the offer."
+        },
+        {
+          "step_label": "Pilot a narrow manual service",
+          "trigger": "If 'A mixed path will not create too much coordination drag for the operator.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+          "projected_risk": 4.5793,
+          "recommended_adjustment": "Reduce delivery breadth and retest willingness-to-pay before scaling the offer."
+        },
+        {
+          "step_label": "Run research interviews",
+          "trigger": "If 'A mixed path will not create too much coordination drag for the operator.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+          "projected_risk": 4.1773,
+          "recommended_adjustment": "Re-open assumption review and run one narrower evidence loop before advancing."
+        }
+      ],
+      "missing_information": [
+        "Evidence for 'Prospects will pay for a narrow high-touch offer before a product exists.' could materially change the ranking.",
+        "Evidence for 'Users will adopt a prototype before receiving high-touch service support.' could materially change the ranking.",
+        "Evidence for 'The team can build a useful prototype quickly enough to preserve runway.' could materially change the ranking."
+      ],
+      "decision_reversal_signals": [
+        "Evidence for 'Prospects will pay for a narrow high-touch offer before a product exists.' could materially change the ranking.",
+        "Evidence for 'Users will adopt a prototype before receiving high-touch service support.' could materially change the ranking.",
+        "Evidence for 'The team can build a useful prototype quickly enough to preserve runway.' could materially change the ranking."
+      ],
+      "recommended_validation_step": {
+        "name": "Validate Mixed Mode weakest assumption",
+        "description": "Run a narrow buyer-conversation and paid-offer test against the favored scenario's core assumption.",
+        "why_this_next": "This next step reduces uncertainty around 'A mixed path will not create too much coordination drag for the operator.', which remains decision-critical."
+      },
+      "drilldown_artifacts": [
+        "decision_summary.json",
+        "risk_review.json",
+        "mission_control_bundle.json"
+      ]
+    }
+  },
+  "assumption_summary": {
+    "shared_assumption_count": 2,
+    "scenario_assumption_count": 6,
+    "total_assumption_count": 8,
+    "high_sensitivity_assumption_count": 5,
+    "scenario_breakdown": [
+      {
+        "scenario_id": "scenario_service_first",
+        "assumption_count": 2,
+        "high_sensitivity_assumption_count": 1
+      },
+      {
+        "scenario_id": "scenario_tool_first",
+        "assumption_count": 2,
+        "high_sensitivity_assumption_count": 2
+      },
+      {
+        "scenario_id": "scenario_mixed_mode",
+        "assumption_count": 2,
+        "high_sensitivity_assumption_count": 1
+      }
+    ],
+    "high_sensitivity_assumptions": [
+      {
+        "assumption_key": "shared:shared:shared_2",
+        "assumption_id": "shared_2",
+        "scope": "shared",
+        "scenario_id": null,
+        "statement": "Operator attention will remain the main limiting factor over the next 90 days.",
+        "type": "resource",
+        "confidence": 0.78,
+        "sensitivity": "high",
+        "source_type": "historical_run"
+      },
+      {
+        "assumption_key": "scenario:scenario_service_first:a1",
+        "assumption_id": "a1",
+        "scope": "scenario",
+        "scenario_id": "scenario_service_first",
+        "statement": "Prospects will pay for a narrow high-touch offer before a product exists.",
+        "type": "market",
+        "confidence": 0.62,
+        "sensitivity": "high",
+        "source_type": "interview"
+      },
+      {
+        "assumption_key": "scenario:scenario_tool_first:b1",
+        "assumption_id": "b1",
+        "scope": "scenario",
+        "scenario_id": "scenario_tool_first",
+        "statement": "Users will adopt a prototype before receiving high-touch service support.",
+        "type": "market",
+        "confidence": 0.49,
+        "sensitivity": "high",
+        "source_type": "operator_judgment"
+      },
+      {
+        "assumption_key": "scenario:scenario_tool_first:b2",
+        "assumption_id": "b2",
+        "scope": "scenario",
+        "scenario_id": "scenario_tool_first",
+        "statement": "The team can build a useful prototype quickly enough to preserve runway.",
+        "type": "timing",
+        "confidence": 0.57,
+        "sensitivity": "high",
+        "source_type": null
+      },
+      {
+        "assumption_key": "scenario:scenario_mixed_mode:c1",
+        "assumption_id": "c1",
+        "scope": "scenario",
+        "scenario_id": "scenario_mixed_mode",
+        "statement": "A mixed path will not create too much coordination drag for the operator.",
+        "type": "coordination",
+        "confidence": 0.55,
+        "sensitivity": "high",
+        "source_type": null
+      }
+    ]
+  },
+  "external_actor_summary": {
+    "scenario_count_with_external_actor_assessment": 0,
+    "unique_actor_count": 0,
+    "unique_actor_ids": [],
+    "favored_scenario_id": "scenario_mixed_mode",
+    "favored_primary_actor_ids": [],
+    "favored_primary_response_kinds": [],
+    "favored_primary_interaction_kinds": [],
+    "favored_relationship_edge_count": 0,
+    "favored_support_edge_count": 0,
+    "favored_pressure_edge_count": 0,
+    "favored_highest_centrality_actor_ids": [],
+    "favored_relationship_kinds": [],
+    "favored_competition_pressure": 0.0,
+    "favored_adoption_friction": 0.0,
+    "favored_ecosystem_support": 0.0,
+    "favored_ecosystem_volatility": 0.0,
+    "scenario_breakdown": [
+      {
+        "scenario_id": "scenario_mixed_mode",
+        "has_external_actor_assessment": false,
+        "primary_actor_ids": [],
+        "primary_response_kinds": [],
+        "primary_interaction_kinds": [],
+        "relationship_edge_count": 0,
+        "support_edge_count": 0,
+        "pressure_edge_count": 0,
+        "highest_centrality_actor_ids": [],
+        "relationship_kinds": [],
+        "competition_pressure": 0.0,
+        "adoption_friction": 0.0,
+        "ecosystem_support": 0.0,
+        "ecosystem_volatility": 0.0
+      },
+      {
+        "scenario_id": "scenario_service_first",
+        "has_external_actor_assessment": false,
+        "primary_actor_ids": [],
+        "primary_response_kinds": [],
+        "primary_interaction_kinds": [],
+        "relationship_edge_count": 0,
+        "support_edge_count": 0,
+        "pressure_edge_count": 0,
+        "highest_centrality_actor_ids": [],
+        "relationship_kinds": [],
+        "competition_pressure": 0.0,
+        "adoption_friction": 0.0,
+        "ecosystem_support": 0.0,
+        "ecosystem_volatility": 0.0
+      },
+      {
+        "scenario_id": "scenario_tool_first",
+        "has_external_actor_assessment": false,
+        "primary_actor_ids": [],
+        "primary_response_kinds": [],
+        "primary_interaction_kinds": [],
+        "relationship_edge_count": 0,
+        "support_edge_count": 0,
+        "pressure_edge_count": 0,
+        "highest_centrality_actor_ids": [],
+        "relationship_kinds": [],
+        "competition_pressure": 0.0,
+        "adoption_friction": 0.0,
+        "ecosystem_support": 0.0,
+        "ecosystem_volatility": 0.0
+      }
+    ]
+  },
+  "compact_report": {
+    "schema_version": "sim.v0.result_report.compact.1",
+    "simulation_id": "sim_branch_compare_001",
+    "simulator_version": "sim-layer.v0.1.0",
+    "evaluated_at": "2026-04-21T10:00:00+07:00",
+    "lineage": {
+      "source_packet_lineage_id": "lineage.packet.sim_branch_compare_001",
+      "result_lineage_id": "lineage.packet.sim_branch_compare_001.result"
+    },
+    "favored_scenario_id": "scenario_mixed_mode",
+    "ranking": [
+      "scenario_mixed_mode",
+      "scenario_service_first",
+      "scenario_tool_first"
+    ],
+    "overall_confidence": 0.4839,
+    "confidence_label": "low",
+    "main_reason": "scenario_mixed_mode leads because Learning Value is its strongest weighted advantage under the declared scoring framework.",
+    "recommended_validation_step": {
+      "name": "Validate Mixed Mode weakest assumption",
+      "description": "Run a narrow buyer-conversation and paid-offer test against the favored scenario's core assumption.",
+      "why_this_next": "This next step reduces uncertainty around 'A mixed path will not create too much coordination drag for the operator.', which remains decision-critical."
+    },
+    "favored_uncertainty_range": {
+      "low": 4.5398,
+      "expected": 5.6777,
+      "high": 6.8156,
+      "label": "moderate"
+    },
+    "favored_projected_signal_window": {
+      "low": 23.2,
+      "expected": 35.7,
+      "high": 48.2,
+      "unit": "days",
+      "label": "moderate"
+    },
+    "scenario_scoreboard": [
+      {
+        "scenario_id": "scenario_mixed_mode",
+        "weighted_score": 5.6777,
+        "scenario_confidence": 0.4794,
+        "constrained_roles": [
+          "builder",
+          "operator"
+        ],
+        "primary_factors": [
+          "env_market_noise",
+          "env_review_delay",
+          "env_budget_constraint"
+        ],
+        "primary_external_actors": [],
+        "ecosystem_volatility": 0.0,
+        "primary_actor_response_kinds": [],
+        "score_range_label": "moderate"
+      },
+      {
+        "scenario_id": "scenario_service_first",
+        "weighted_score": 4.4091,
+        "scenario_confidence": 0.5553,
+        "constrained_roles": [
+          "operator"
+        ],
+        "primary_factors": [
+          "env_market_noise",
+          "env_review_delay"
+        ],
+        "primary_external_actors": [],
+        "ecosystem_volatility": 0.0,
+        "primary_actor_response_kinds": [],
+        "score_range_label": "moderate"
+      },
+      {
+        "scenario_id": "scenario_tool_first",
+        "weighted_score": 3.9984,
+        "scenario_confidence": 0.417,
+        "constrained_roles": [
+          "builder",
+          "tester",
+          "operator"
+        ],
+        "primary_factors": [
+          "env_review_delay",
+          "env_budget_constraint"
+        ],
+        "primary_external_actors": [],
+        "ecosystem_volatility": 0.0,
+        "primary_actor_response_kinds": [],
+        "score_range_label": "moderate"
+      }
+    ]
+  },
+  "decision_summary": {
+    "schema_version": "sim.v0.mission_control.decision_summary.1",
+    "simulation_id": "sim_branch_compare_001",
+    "evaluated_at": "2026-04-21T10:00:00+07:00",
+    "lineage": {
+      "source_packet_lineage_id": "lineage.packet.sim_branch_compare_001",
+      "result_lineage_id": "lineage.packet.sim_branch_compare_001.result"
+    },
+    "favored_scenario_id": "scenario_mixed_mode",
+    "ranking": [
+      "scenario_mixed_mode",
+      "scenario_service_first",
+      "scenario_tool_first"
+    ],
+    "decision_summary": {
+      "recommended_path": "scenario_mixed_mode",
+      "main_reason": "scenario_mixed_mode leads because Learning Value is its strongest weighted advantage under the declared scoring framework.",
+      "overall_confidence": 0.4839,
+      "confidence_label": "low"
+    },
+    "decision_anchors": {
+      "strongest_criterion": {
+        "criterion_id": "learning_value",
+        "criterion_label": "Learning Value",
+        "weighted_value": 1.58,
+        "rationale": "Learning value increases when the scenario is rich in interview, experiment, and validation moves."
+      },
+      "watch_criterion": {
+        "criterion_id": "operator_load",
+        "criterion_label": "Operator Load",
+        "value": 0.4,
+        "rationale": "Operator-load score is the inverse of expected attention and coordination burden."
+      }
+    },
+    "role_interaction": {
+      "primary_roles": [
+        "researcher",
+        "builder",
+        "operator"
+      ],
+      "constrained_roles": [
+        "builder",
+        "operator"
+      ],
+      "coordination_cost": 7.65,
+      "throughput_pressure": 7.3,
+      "review_bottleneck": "Operator is a likely review bottleneck under the copied-state load projection."
+    },
+    "environment_assessment": {
+      "primary_factors": [
+        "env_market_noise",
+        "env_review_delay",
+        "env_budget_constraint"
+      ],
+      "external_pressure_score": 4.6333,
+      "delay_risk_score": 7.05,
+      "market_signal_clarity": 5.45,
+      "uncertainty_penalty": 1.94
+    },
+    "external_actor_assessment": null,
+    "weighted_score_range": {
+      "low": 4.5398,
+      "expected": 5.6777,
+      "high": 6.8156,
+      "label": "moderate"
+    },
+    "projected_signal_window": {
+      "low": 23.2,
+      "expected": 35.7,
+      "high": 48.2,
+      "unit": "days",
+      "label": "moderate"
+    },
+    "phase_adaptation_overview": {
+      "applied_phase_count": 2,
+      "capped_phase_count": 0,
+      "queued_adjustments": [
+        {
+          "source_step_id": "scenario_mixed_mode.step_1",
+          "selected_branch_kind": "early_signal",
+          "adaptation_status": "applied",
+          "progress_delta": 0.3168,
+          "risk_delta": -0.1797,
+          "confidence_delta": 0.0207,
+          "selection_rationale": "Early-signal adaptation wins the neutral tie-break on projected net momentum."
+        },
+        {
+          "source_step_id": "scenario_mixed_mode.step_2",
+          "selected_branch_kind": "early_signal",
+          "adaptation_status": "applied",
+          "progress_delta": 0.3168,
+          "risk_delta": -0.1797,
+          "confidence_delta": 0.0207,
+          "selection_rationale": "Early-signal adaptation wins the neutral tie-break on projected net momentum."
+        }
+      ]
+    },
+    "branch_watchpoints": [
+      {
+        "step_id": "scenario_mixed_mode.step_3",
+        "phase_index": 3,
+        "step_label": "Prototype one repeatable internal tool from the service workflow",
+        "branch_kind": "assumption_failure",
+        "trigger": "If 'A mixed path will not create too much coordination drag for the operator.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+        "projected_risk": 4.9813,
+        "projected_confidence": 0.4053,
+        "recommended_adjustment": "Reduce delivery breadth and retest willingness-to-pay before scaling the offer."
+      },
+      {
+        "step_id": "scenario_mixed_mode.step_2",
+        "phase_index": 2,
+        "step_label": "Pilot a narrow manual service",
+        "branch_kind": "assumption_failure",
+        "trigger": "If 'A mixed path will not create too much coordination drag for the operator.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+        "projected_risk": 4.5793,
+        "projected_confidence": 0.3905,
+        "recommended_adjustment": "Reduce delivery breadth and retest willingness-to-pay before scaling the offer."
+      },
+      {
+        "step_id": "scenario_mixed_mode.step_1",
+        "phase_index": 1,
+        "step_label": "Run research interviews",
+        "branch_kind": "assumption_failure",
+        "trigger": "If 'A mixed path will not create too much coordination drag for the operator.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+        "projected_risk": 4.1773,
+        "projected_confidence": 0.3756,
+        "recommended_adjustment": "Re-open assumption review and run one narrower evidence loop before advancing."
+      }
+    ],
+    "missing_information": [
+      "Evidence for 'Prospects will pay for a narrow high-touch offer before a product exists.' could materially change the ranking.",
+      "Evidence for 'Users will adopt a prototype before receiving high-touch service support.' could materially change the ranking.",
+      "Evidence for 'The team can build a useful prototype quickly enough to preserve runway.' could materially change the ranking.",
+      "Evidence for 'A mixed path will not create too much coordination drag for the operator.' could materially change the ranking."
+    ],
+    "recommended_validation_step": {
+      "name": "Validate Mixed Mode weakest assumption",
+      "description": "Run a narrow buyer-conversation and paid-offer test against the favored scenario's core assumption.",
+      "why_this_next": "This next step reduces uncertainty around 'A mixed path will not create too much coordination drag for the operator.', which remains decision-critical."
+    }
+  },
+  "risk_review": {
+    "schema_version": "sim.v0.mission_control.risk_review.1",
+    "simulation_id": "sim_branch_compare_001",
+    "evaluated_at": "2026-04-21T10:00:00+07:00",
+    "lineage": {
+      "source_packet_lineage_id": "lineage.packet.sim_branch_compare_001",
+      "result_lineage_id": "lineage.packet.sim_branch_compare_001.result"
+    },
+    "confidence_band": {
+      "low": 0.417,
+      "high": 0.5553,
+      "overall_confidence": 0.4839,
+      "label": "low"
+    },
+    "scenario_risk_reviews": [
+      {
+        "scenario_id": "scenario_mixed_mode",
+        "weighted_score": 5.6777,
+        "scenario_confidence": 0.4794,
+        "primary_roles": [
+          "researcher",
+          "builder",
+          "operator"
+        ],
+        "constrained_roles": [
+          "builder",
+          "operator"
+        ],
+        "coordination_cost": 7.65,
+        "throughput_pressure": 7.3,
+        "review_bottleneck": "Operator is a likely review bottleneck under the copied-state load projection.",
+        "primary_factors": [
+          "env_market_noise",
+          "env_review_delay",
+          "env_budget_constraint"
+        ],
+        "external_pressure_score": 4.6333,
+        "delay_risk_score": 7.05,
+        "primary_external_actors": [],
+        "competition_pressure": 0.0,
+        "adoption_friction": 0.0,
+        "ecosystem_volatility": 0.0,
+        "actor_responses": [],
+        "interaction_kinds": [],
+        "relationship_edge_count": 0,
+        "support_edge_count": 0,
+        "pressure_edge_count": 0,
+        "highest_centrality_actor_ids": [],
+        "projected_signal_window": {
+          "low": 23.2,
+          "expected": 35.7,
+          "high": 48.2,
+          "unit": "days",
+          "label": "moderate"
+        },
+        "breaks_first": [
+          "Cross-role coordination breaks first if decisions stack up."
+        ],
+        "uncertainties": [
+          "Uncertainty remains high around: A mixed path will not create too much coordination drag for the operator.",
+          "Uncertainty remains high around: Service insights will translate cleanly into one reusable automation step."
+        ],
+        "lock_in_risks": [
+          "Major lock-in signals are limited in the current scenario description."
+        ],
+        "operator_attention_dependencies": [
+          "The scenario needs frequent operator review to stay on track.",
+          "Operator is a likely review bottleneck under the copied-state load projection."
+        ],
+        "fragile_points": [
+          "Assumption 'A mixed path will not create too much coordination drag for the operator.' is fragile due to high sensitivity.",
+          "Role throughput is fragile because constrained copied-state roles could slow the scenario."
+        ],
+        "bottlenecks": [
+          "limited operator attention",
+          "unclear go-to-market signal",
+          "Coordination overhead may slow decision-to-action loops."
+        ]
+      },
+      {
+        "scenario_id": "scenario_service_first",
+        "weighted_score": 4.4091,
+        "scenario_confidence": 0.5553,
+        "primary_roles": [
+          "strategist",
+          "researcher",
+          "operator"
+        ],
+        "constrained_roles": [
+          "operator"
+        ],
+        "coordination_cost": 7.1,
+        "throughput_pressure": 5.15,
+        "review_bottleneck": "Operator is a likely review bottleneck under the copied-state load projection.",
+        "primary_factors": [
+          "env_market_noise",
+          "env_review_delay"
+        ],
+        "external_pressure_score": 4.95,
+        "delay_risk_score": 5.05,
+        "primary_external_actors": [],
+        "competition_pressure": 0.0,
+        "adoption_friction": 0.0,
+        "ecosystem_volatility": 0.0,
+        "actor_responses": [],
+        "interaction_kinds": [],
+        "relationship_edge_count": 0,
+        "support_edge_count": 0,
+        "pressure_edge_count": 0,
+        "highest_centrality_actor_ids": [],
+        "projected_signal_window": {
+          "low": 21.55,
+          "expected": 33.15,
+          "high": 44.75,
+          "unit": "days",
+          "label": "moderate"
+        },
+        "breaks_first": [
+          "Operator throughput breaks first under sustained review pressure."
+        ],
+        "uncertainties": [
+          "Uncertainty remains high around: Prospects will pay for a narrow high-touch offer before a product exists."
+        ],
+        "lock_in_risks": [
+          "The plan contains platform/build choices that could reduce pivot speed."
+        ],
+        "operator_attention_dependencies": [
+          "The scenario needs frequent operator review to stay on track.",
+          "Operator is a likely review bottleneck under the copied-state load projection."
+        ],
+        "fragile_points": [
+          "Assumption 'Prospects will pay for a narrow high-touch offer before a product exists.' is fragile due to high sensitivity.",
+          "Role throughput is fragile because constrained copied-state roles could slow the scenario."
+        ],
+        "bottlenecks": [
+          "limited operator attention",
+          "unclear go-to-market signal",
+          "Operator attention is a likely gating bottleneck."
+        ]
+      },
+      {
+        "scenario_id": "scenario_tool_first",
+        "weighted_score": 3.9984,
+        "scenario_confidence": 0.417,
+        "primary_roles": [
+          "builder",
+          "tester",
+          "operator"
+        ],
+        "constrained_roles": [
+          "builder",
+          "tester",
+          "operator"
+        ],
+        "coordination_cost": 7.0,
+        "throughput_pressure": 8.55,
+        "review_bottleneck": "Tester is a likely review bottleneck under the copied-state load projection.",
+        "primary_factors": [
+          "env_review_delay",
+          "env_budget_constraint"
+        ],
+        "external_pressure_score": 4.65,
+        "delay_risk_score": 6.15,
+        "primary_external_actors": [],
+        "competition_pressure": 0.0,
+        "adoption_friction": 0.0,
+        "ecosystem_volatility": 0.0,
+        "actor_responses": [],
+        "interaction_kinds": [],
+        "relationship_edge_count": 0,
+        "support_edge_count": 0,
+        "pressure_edge_count": 0,
+        "highest_centrality_actor_ids": [],
+        "projected_signal_window": {
+          "low": 22.2,
+          "expected": 34.15,
+          "high": 46.1,
+          "unit": "days",
+          "label": "moderate"
+        },
+        "breaks_first": [
+          "Operator throughput breaks first under sustained review pressure.",
+          "Cross-role coordination breaks first if decisions stack up.",
+          "Budget runway breaks first if signal takes longer than expected."
+        ],
+        "uncertainties": [
+          "Uncertainty remains high around: Users will adopt a prototype before receiving high-touch service support.",
+          "Uncertainty remains high around: The team can build a useful prototype quickly enough to preserve runway."
+        ],
+        "lock_in_risks": [
+          "The plan contains platform/build choices that could reduce pivot speed."
+        ],
+        "operator_attention_dependencies": [
+          "The scenario needs frequent operator review to stay on track.",
+          "Tester is a likely review bottleneck under the copied-state load projection."
+        ],
+        "fragile_points": [
+          "Assumption 'Users will adopt a prototype before receiving high-touch service support.' is fragile due to high sensitivity.",
+          "Assumption 'The team can build a useful prototype quickly enough to preserve runway.' is fragile due to high sensitivity.",
+          "Role throughput is fragile because constrained copied-state roles could slow the scenario."
+        ],
+        "bottlenecks": [
+          "limited operator attention",
+          "unclear go-to-market signal"
+        ]
+      }
+    ],
+    "global_watchpoints": [
+      "The favored scenario still rests on moderate confidence assumptions.",
+      "scenario_mixed_mode confidence is 0.48.",
+      "scenario_service_first confidence is 0.56.",
+      "scenario_tool_first confidence is 0.42."
+    ]
+  },
+  "calibration_follow_up": {
+    "schema_version": "sim.v0.mission_control.calibration_follow_up.1",
+    "generated_at": "2026-05-20T11:00:00+07:00",
+    "lineage": {
+      "lineage_id": "calibration_report.sim_branch_compare_001",
+      "parent_lineage_id": "lineage.packet.sim_branch_compare_001.result",
+      "source_kind": "calibration_report",
+      "source_ref": "sim_branch_compare_001",
+      "source_result_lineage_ids": [
+        "lineage.packet.sim_branch_compare_001.result"
+      ]
+    },
+    "observed_records": 3,
+    "calibration_readiness": {
+      "status": "needs_attention",
+      "observed_coverage": 1.0,
+      "actor_response_coverage": 0.0,
+      "reasons": [
+        "Invalidated scenarios are still common enough to treat forecasts cautiously."
+      ]
+    },
+    "calibration_health": {
+      "mean_absolute_score_error": 0.5099,
+      "mean_absolute_evidence_gap": 0.1076,
+      "invalidated_rate": 0.3333,
+      "partial_rate": 0.3333
+    },
+    "actor_response_health": {
+      "observed_actor_response_records": 0,
+      "actor_response_kind_match_rate": 0.0,
+      "actor_response_timing_match_rate": 0.0,
+      "mean_actor_response_intensity_gap": 0.0
+    },
+    "mismatch_breakdown": {
+      "score_mismatch": {
+        "mean_absolute_error": 0.5099,
+        "worst_scenarios": [
+          {
+            "scenario_id": "scenario_tool_first",
+            "absolute_error": 1.0984
+          },
+          {
+            "scenario_id": "scenario_mixed_mode",
+            "absolute_error": 0.4223
+          }
+        ]
+      },
+      "evidence_mismatch": {
+        "mean_absolute_gap": 0.1076,
+        "worst_scenarios": [
+          {
+            "scenario_id": "scenario_mixed_mode",
+            "absolute_gap": 0.1406
+          },
+          {
+            "scenario_id": "scenario_tool_first",
+            "absolute_gap": 0.107
+          }
+        ]
+      },
+      "actor_response_mismatch": {
+        "observed_records": 0,
+        "mean_kind_match_rate": 0.0,
+        "mean_timing_match_rate": 0.0,
+        "mean_intensity_gap": 0.0,
+        "worst_scenarios": []
+      }
+    },
+    "priority_patterns": [
+      {
+        "pattern": "sensitivity:high",
+        "count": 2
+      },
+      {
+        "pattern": "type:market",
+        "count": 1
+      },
+      {
+        "pattern": "source:operator_judgment",
+        "count": 1
+      }
+    ],
+    "follow_up_actions": [
+      "Review invalidated scenarios before reusing similar branch assumptions.",
+      "Treat high-sensitivity assumptions as primary validation targets in future runs.",
+      "Cross-check operator-judgment assumptions with stronger external evidence before ranking scenarios."
+    ],
+    "review_targets": {
+      "worst_calibrated_scenarios": [
+        {
+          "scenario_id": "scenario_tool_first",
+          "outcome_status": "invalidated",
+          "score_delta": -1.0984,
+          "evidence_delta": -0.107
+        },
+        {
+          "scenario_id": "scenario_mixed_mode",
+          "outcome_status": "observed",
+          "score_delta": 0.4223,
+          "evidence_delta": 0.1406
+        }
+      ],
+      "best_calibrated_scenarios": [
+        {
+          "scenario_id": "scenario_service_first",
+          "outcome_status": "partial",
+          "score_delta": -0.0091,
+          "evidence_delta": -0.0753
+        },
+        {
+          "scenario_id": "scenario_mixed_mode",
+          "outcome_status": "observed",
+          "score_delta": 0.4223,
+          "evidence_delta": 0.1406
+        }
+      ]
+    }
+  },
+  "run_lineage_index": {
+    "schema_version": "sim.v0.run_lineage_index.1",
+    "simulation_id": "sim_branch_compare_001",
+    "decision_question": "Which path should we test next to get a credible market signal without overloading the operator?",
+    "goal": {
+      "goal_id": "goal_001",
+      "goal_statement": "Validate a sustainable research-driven business path.",
+      "time_horizon": "90d"
+    },
+    "packet_artifact": {
+      "schema_version": "sim.v0.packet.1",
+      "created_at": "2026-04-21T09:45:00+07:00",
+      "lineage_id": "lineage.packet.sim_branch_compare_001",
+      "source_kind": "simulation_packet",
+      "source_ref": "fixture:example_simulation_packet",
+      "copied_state_source": "directive_kernel_snapshot",
+      "kernel_snapshot_id": "ksnap_001"
+    },
+    "result_artifact": {
+      "schema_version": "sim.v0.result.1",
+      "simulator_version": "sim-layer.v0.1.0",
+      "evaluated_at": "2026-04-21T10:00:00+07:00",
+      "favored_scenario_id": "scenario_mixed_mode",
+      "overall_confidence": 0.4839,
+      "confidence_label": "low",
+      "lineage_id": "lineage.packet.sim_branch_compare_001.result",
+      "parent_lineage_id": "lineage.packet.sim_branch_compare_001",
+      "source_packet_lineage_id": "lineage.packet.sim_branch_compare_001"
+    },
+    "calibration_artifacts": {
+      "has_records": true,
+      "record_count": 3,
+      "observed_records": 3,
+      "status_counts": {
+        "observed": 1,
+        "partial": 1,
+        "invalidated": 1
+      },
+      "source_result_lineage_ids": [
+        "lineage.packet.sim_branch_compare_001.result"
+      ],
+      "report_available": true,
+      "report_generated_at": "2026-05-20T11:00:00+07:00",
+      "report_lineage_id": "calibration_report.sim_branch_compare_001",
+      "report_parent_lineage_id": "lineage.packet.sim_branch_compare_001.result"
+    },
+    "external_actor_summary": {
+      "has_external_actor_assessment": false,
+      "scenario_count_with_external_actor_assessment": 0,
+      "unique_actor_count": 0,
+      "unique_actor_ids": [],
+      "favored_scenario_id": "scenario_mixed_mode",
+      "favored_primary_actor_ids": [],
+      "favored_primary_response_kinds": [],
+      "favored_primary_interaction_kinds": [],
+      "favored_relationship_edge_count": 0,
+      "favored_support_edge_count": 0,
+      "favored_pressure_edge_count": 0,
+      "favored_highest_centrality_actor_ids": [],
+      "favored_competition_pressure": null,
+      "favored_adoption_friction": null,
+      "favored_ecosystem_support": null,
+      "favored_ecosystem_volatility": null,
+      "scenario_breakdown": [
+        {
+          "scenario_id": "scenario_mixed_mode",
+          "has_external_actor_assessment": false,
+          "primary_actor_ids": [],
+          "primary_response_kinds": [],
+          "primary_interaction_kinds": [],
+          "relationship_edge_count": 0,
+          "support_edge_count": 0,
+          "pressure_edge_count": 0,
+          "highest_centrality_actor_ids": []
+        },
+        {
+          "scenario_id": "scenario_service_first",
+          "has_external_actor_assessment": false,
+          "primary_actor_ids": [],
+          "primary_response_kinds": [],
+          "primary_interaction_kinds": [],
+          "relationship_edge_count": 0,
+          "support_edge_count": 0,
+          "pressure_edge_count": 0,
+          "highest_centrality_actor_ids": []
+        },
+        {
+          "scenario_id": "scenario_tool_first",
+          "has_external_actor_assessment": false,
+          "primary_actor_ids": [],
+          "primary_response_kinds": [],
+          "primary_interaction_kinds": [],
+          "relationship_edge_count": 0,
+          "support_edge_count": 0,
+          "pressure_edge_count": 0,
+          "highest_centrality_actor_ids": []
+        }
+      ]
+    },
+    "scenario_ranking": [
+      "scenario_mixed_mode",
+      "scenario_service_first",
+      "scenario_tool_first"
+    ],
+    "recommended_validation_step": {
+      "name": "Validate Mixed Mode weakest assumption",
+      "why_this_next": "This next step reduces uncertainty around 'A mixed path will not create too much coordination drag for the operator.', which remains decision-critical."
+    },
+    "lineage_chain": {
+      "packet_lineage_id": "lineage.packet.sim_branch_compare_001",
+      "result_lineage_id": "lineage.packet.sim_branch_compare_001.result",
+      "calibration_report_lineage_id": "calibration_report.sim_branch_compare_001"
+    }
+  }
+}

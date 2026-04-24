@@ -1,0 +1,27 @@
+{
+  "schema_version": "sim.v0.bundle_history_manifest.1",
+  "generated_at": "2026-05-20T11:05:00+07:00",
+  "inputs": {
+    "bundle_paths": [
+      "artifacts/goldens/example_mission_control_bundle.json",
+      "artifacts/goldens/example_alternative_mission_control_bundle.json"
+    ],
+    "bundle_count": 2
+  },
+  "outputs": {
+    "mission_control_history_view_path": "artifacts/goldens/example_mission_control_history_view.json",
+    "bundle_history_manifest_path": "artifacts/goldens/bundle_history_manifest.json"
+  },
+  "history_summary": {
+    "latest_simulation_id": "sim_branch_compare_002",
+    "latest_favored_scenario_id": "scenario_service_first",
+    "confidence_average": 0.5475,
+    "runs_with_external_actor_assessment": 1,
+    "top_trend_sections": [
+      "favored_scenarios",
+      "assumptions",
+      "external_actors",
+      "calibration"
+    ]
+  }
+}

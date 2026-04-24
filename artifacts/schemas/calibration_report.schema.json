@@ -1,0 +1,356 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CalibrationReport",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "lineage": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "lineage_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "parent_lineage_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_kind": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_result_lineage_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "lineage_id",
+        "parent_lineage_id",
+        "source_kind",
+        "source_ref",
+        "source_result_lineage_ids"
+      ]
+    },
+    "total_records": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "observed_records": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "status_counts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "metrics": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "mean_absolute_score_error": {
+          "type": "number",
+          "minimum": 0.0
+        },
+        "mean_absolute_evidence_gap": {
+          "type": "number",
+          "minimum": 0.0
+        },
+        "invalidated_rate": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "partial_rate": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "observed_actor_response_records": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "actor_response_kind_match_rate": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "actor_response_timing_match_rate": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "mean_actor_response_intensity_gap": {
+          "type": "number",
+          "minimum": 0.0
+        }
+      },
+      "required": [
+        "mean_absolute_score_error",
+        "mean_absolute_evidence_gap",
+        "invalidated_rate",
+        "partial_rate",
+        "observed_actor_response_records",
+        "actor_response_kind_match_rate",
+        "actor_response_timing_match_rate",
+        "mean_actor_response_intensity_gap"
+      ]
+    },
+    "calibration_readiness": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "ready",
+            "watch",
+            "needs_attention"
+          ]
+        },
+        "observed_coverage": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "actor_response_coverage": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "status",
+        "observed_coverage",
+        "actor_response_coverage",
+        "reasons"
+      ]
+    },
+    "mismatch_breakdown": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "score_mismatch": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "mean_absolute_error": {
+              "type": "number",
+              "minimum": 0.0
+            },
+            "worst_scenarios": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "scenario_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "absolute_error": {
+                    "type": "number",
+                    "minimum": 0.0
+                  }
+                },
+                "required": [
+                  "scenario_id",
+                  "absolute_error"
+                ]
+              }
+            }
+          },
+          "required": [
+            "mean_absolute_error",
+            "worst_scenarios"
+          ]
+        },
+        "evidence_mismatch": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "mean_absolute_gap": {
+              "type": "number",
+              "minimum": 0.0
+            },
+            "worst_scenarios": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "scenario_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "absolute_gap": {
+                    "type": "number",
+                    "minimum": 0.0
+                  }
+                },
+                "required": [
+                  "scenario_id",
+                  "absolute_gap"
+                ]
+              }
+            }
+          },
+          "required": [
+            "mean_absolute_gap",
+            "worst_scenarios"
+          ]
+        },
+        "actor_response_mismatch": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "observed_records": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "mean_kind_match_rate": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            },
+            "mean_timing_match_rate": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            },
+            "mean_intensity_gap": {
+              "type": "number",
+              "minimum": 0.0
+            },
+            "worst_scenarios": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "scenario_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "kind_match_rate": {
+                    "type": "number",
+                    "minimum": 0.0,
+                    "maximum": 1.0
+                  },
+                  "timing_match_rate": {
+                    "type": "number",
+                    "minimum": 0.0,
+                    "maximum": 1.0
+                  },
+                  "mean_intensity_gap": {
+                    "type": "number",
+                    "minimum": 0.0
+                  }
+                },
+                "required": [
+                  "scenario_id",
+                  "kind_match_rate",
+                  "timing_match_rate",
+                  "mean_intensity_gap"
+                ]
+              }
+            }
+          },
+          "required": [
+            "observed_records",
+            "mean_kind_match_rate",
+            "mean_timing_match_rate",
+            "mean_intensity_gap",
+            "worst_scenarios"
+          ]
+        }
+      },
+      "required": [
+        "score_mismatch",
+        "evidence_mismatch",
+        "actor_response_mismatch"
+      ]
+    },
+    "best_calibrated_scenarios": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "worst_calibrated_scenarios": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "recurring_miss_patterns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "pattern": {
+            "type": "string",
+            "minLength": 1
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "pattern",
+          "count"
+        ]
+      }
+    },
+    "recommendations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "generated_at",
+    "lineage",
+    "total_records",
+    "observed_records",
+    "status_counts",
+    "metrics",
+    "calibration_readiness",
+    "mismatch_breakdown",
+    "best_calibrated_scenarios",
+    "worst_calibrated_scenarios",
+    "recurring_miss_patterns",
+    "recommendations"
+  ]
+}

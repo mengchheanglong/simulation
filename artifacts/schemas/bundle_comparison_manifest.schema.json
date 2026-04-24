@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BundleComparisonManifest",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "inputs": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "bundle_paths": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 2
+        },
+        "bundle_count": {
+          "type": "integer",
+          "minimum": 2
+        },
+        "baseline_simulation_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "bundle_paths",
+        "bundle_count",
+        "baseline_simulation_id"
+      ]
+    },
+    "outputs": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "mission_control_bundle_comparison_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bundle_comparison_manifest_path": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "mission_control_bundle_comparison_path",
+        "bundle_comparison_manifest_path"
+      ]
+    },
+    "comparison_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "baseline_simulation_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "latest_simulation_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "favored_path_changed": {
+          "type": "boolean"
+        },
+        "confidence_delta_latest_vs_baseline": {
+          "type": "number"
+        },
+        "latest_high_sensitivity_assumption_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "latest_external_actor_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "changed_sections": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "baseline_simulation_id",
+        "latest_simulation_id",
+        "favored_path_changed",
+        "confidence_delta_latest_vs_baseline",
+        "latest_high_sensitivity_assumption_count",
+        "latest_external_actor_count",
+        "changed_sections"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "generated_at",
+    "inputs",
+    "outputs",
+    "comparison_summary"
+  ]
+}

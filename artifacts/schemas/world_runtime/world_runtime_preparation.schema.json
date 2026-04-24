@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WorldRuntimePreparation",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "simulation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "favored_scenario_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "runtime_budget": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cycle_limit": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "stress_note": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_bundle_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "preparation_summary": {
+      "type": "object"
+    },
+    "interventions": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "activation_sets": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "generated_at",
+    "simulation_id",
+    "favored_scenario_id",
+    "runtime_budget",
+    "cycle_limit",
+    "stress_note",
+    "source_bundle_ref",
+    "preparation_summary",
+    "interventions",
+    "activation_sets"
+  ]
+}

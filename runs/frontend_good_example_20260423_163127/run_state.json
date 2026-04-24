@@ -1,0 +1,13 @@
+{
+  "run_id": "frontend_good_example_20260423_163127",
+  "created_at": "2026-04-23T09:31:29.579677+00:00",
+  "status": "completed",
+  "packet_path": "C:\\Users\\User\\projects\\simulation\\runs\\frontend_good_example_20260423_163127\\packet.json",
+  "output_dir": "C:\\Users\\User\\projects\\simulation\\runs\\frontend_good_example_20260423_163127",
+  "with_calibration": true,
+  "enable_external_actors": false,
+  "updated_at": "2026-04-23T09:31:29.638911+00:00",
+  "started_at": "2026-04-23T09:31:29.582035+00:00",
+  "error": null,
+  "completed_at": "2026-04-23T09:31:29.621969+00:00"
+}

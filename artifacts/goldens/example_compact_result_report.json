@@ -1,0 +1,91 @@
+{
+  "schema_version": "sim.v0.result_report.compact.1",
+  "simulation_id": "sim_branch_compare_001",
+  "simulator_version": "sim-layer.v0.1.0",
+  "evaluated_at": "2026-04-21T10:00:00+07:00",
+  "lineage": {
+    "source_packet_lineage_id": "lineage.packet.sim_branch_compare_001",
+    "result_lineage_id": "lineage.packet.sim_branch_compare_001.result"
+  },
+  "favored_scenario_id": "scenario_mixed_mode",
+  "ranking": [
+    "scenario_mixed_mode",
+    "scenario_service_first",
+    "scenario_tool_first"
+  ],
+  "overall_confidence": 0.4839,
+  "confidence_label": "low",
+  "main_reason": "scenario_mixed_mode leads because Learning Value is its strongest weighted advantage under the declared scoring framework.",
+  "recommended_validation_step": {
+    "name": "Validate Mixed Mode weakest assumption",
+    "description": "Run a narrow buyer-conversation and paid-offer test against the favored scenario's core assumption.",
+    "why_this_next": "This next step reduces uncertainty around 'A mixed path will not create too much coordination drag for the operator.', which remains decision-critical."
+  },
+  "favored_uncertainty_range": {
+    "low": 4.5398,
+    "expected": 5.6777,
+    "high": 6.8156,
+    "label": "moderate"
+  },
+  "favored_projected_signal_window": {
+    "low": 23.2,
+    "expected": 35.7,
+    "high": 48.2,
+    "unit": "days",
+    "label": "moderate"
+  },
+  "scenario_scoreboard": [
+    {
+      "scenario_id": "scenario_mixed_mode",
+      "weighted_score": 5.6777,
+      "scenario_confidence": 0.4794,
+      "constrained_roles": [
+        "builder",
+        "operator"
+      ],
+      "primary_factors": [
+        "env_market_noise",
+        "env_review_delay",
+        "env_budget_constraint"
+      ],
+      "primary_external_actors": [],
+      "ecosystem_volatility": 0.0,
+      "primary_actor_response_kinds": [],
+      "score_range_label": "moderate"
+    },
+    {
+      "scenario_id": "scenario_service_first",
+      "weighted_score": 4.4091,
+      "scenario_confidence": 0.5553,
+      "constrained_roles": [
+        "operator"
+      ],
+      "primary_factors": [
+        "env_market_noise",
+        "env_review_delay"
+      ],
+      "primary_external_actors": [],
+      "ecosystem_volatility": 0.0,
+      "primary_actor_response_kinds": [],
+      "score_range_label": "moderate"
+    },
+    {
+      "scenario_id": "scenario_tool_first",
+      "weighted_score": 3.9984,
+      "scenario_confidence": 0.417,
+      "constrained_roles": [
+        "builder",
+        "tester",
+        "operator"
+      ],
+      "primary_factors": [
+        "env_review_delay",
+        "env_budget_constraint"
+      ],
+      "primary_external_actors": [],
+      "ecosystem_volatility": 0.0,
+      "primary_actor_response_kinds": [],
+      "score_range_label": "moderate"
+    }
+  ]
+}

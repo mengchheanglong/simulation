@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ExecutionRunState",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "simulation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "goal_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scenario_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "approved_for_handoff",
+        "outcome_recorded"
+      ]
+    },
+    "destination_system": {
+      "type": "string",
+      "minLength": 1
+    },
+    "validation_step_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "proposal_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "outcome_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "output_files": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "summary": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "schema_version",
+    "simulation_id",
+    "goal_id",
+    "scenario_id",
+    "status",
+    "destination_system",
+    "validation_step_name",
+    "proposal_ref",
+    "outcome_ref",
+    "output_files",
+    "summary"
+  ]
+}

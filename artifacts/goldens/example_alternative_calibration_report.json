@@ -1,0 +1,116 @@
+{
+  "schema_version": "sim.v0.calibration_report.1",
+  "generated_at": "2026-05-20T11:05:00+07:00",
+  "lineage": {
+    "lineage_id": "calibration_report.sim_branch_compare_002",
+    "parent_lineage_id": "lineage.packet.sim_branch_compare_001.result",
+    "source_kind": "calibration_report",
+    "source_ref": "sim_branch_compare_002",
+    "source_result_lineage_ids": [
+      "lineage.packet.sim_branch_compare_002.result"
+    ]
+  },
+  "total_records": 3,
+  "observed_records": 3,
+  "status_counts": {
+    "observed": 1,
+    "partial": 1,
+    "invalidated": 1
+  },
+  "metrics": {
+    "mean_absolute_score_error": 0.8124,
+    "mean_absolute_evidence_gap": 0.2011,
+    "invalidated_rate": 0.3333,
+    "partial_rate": 0.3333,
+    "observed_actor_response_records": 2,
+    "actor_response_kind_match_rate": 0.75,
+    "actor_response_timing_match_rate": 0.5,
+    "mean_actor_response_intensity_gap": 0.95
+  },
+  "calibration_readiness": {
+    "status": "watch",
+    "observed_coverage": 1.0,
+    "actor_response_coverage": 0.6667,
+    "reasons": [
+      "Calibration is usable, but still benefits from more observed outcomes before broad reuse."
+    ]
+  },
+  "mismatch_breakdown": {
+    "score_mismatch": {
+      "mean_absolute_error": 0.8124,
+      "worst_scenarios": [
+        {
+          "scenario_id": "scenario_service_first",
+          "absolute_error": 1.1022
+        },
+        {
+          "scenario_id": "scenario_tool_first",
+          "absolute_error": 0.9214
+        }
+      ]
+    },
+    "evidence_mismatch": {
+      "mean_absolute_gap": 0.2011,
+      "worst_scenarios": [
+        {
+          "scenario_id": "scenario_tool_first",
+          "absolute_gap": 0.3021
+        },
+        {
+          "scenario_id": "scenario_service_first",
+          "absolute_gap": 0.1885
+        }
+      ]
+    },
+    "actor_response_mismatch": {
+      "observed_records": 2,
+      "mean_kind_match_rate": 0.75,
+      "mean_timing_match_rate": 0.5,
+      "mean_intensity_gap": 0.95,
+      "worst_scenarios": [
+        {
+          "scenario_id": "scenario_tool_first",
+          "kind_match_rate": 0.5,
+          "timing_match_rate": 0.0,
+          "mean_intensity_gap": 1.4
+        },
+        {
+          "scenario_id": "scenario_mixed_mode",
+          "kind_match_rate": 1.0,
+          "timing_match_rate": 1.0,
+          "mean_intensity_gap": 0.5
+        }
+      ]
+    }
+  },
+  "best_calibrated_scenarios": [
+    {
+      "scenario_id": "scenario_mixed_mode",
+      "outcome_status": "observed",
+      "score_delta": -0.3124,
+      "evidence_delta": -0.0811
+    }
+  ],
+  "worst_calibrated_scenarios": [
+    {
+      "scenario_id": "scenario_tool_first",
+      "outcome_status": "partial",
+      "score_delta": -1.1022,
+      "evidence_delta": -0.3021
+    }
+  ],
+  "recurring_miss_patterns": [
+    {
+      "pattern": "type:market",
+      "count": 2
+    },
+    {
+      "pattern": "actor_response:timing_mismatch",
+      "count": 1
+    }
+  ],
+  "recommendations": [
+    "Increase direct market testing when market assumptions dominate calibration misses.",
+    "Re-check timing assumptions for external actor reactions before treating timing forecasts as stable."
+  ]
+}

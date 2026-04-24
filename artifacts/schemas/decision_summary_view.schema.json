@@ -1,0 +1,531 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DecisionSummaryView",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "simulation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evaluated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "lineage": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "source_packet_lineage_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "result_lineage_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "source_packet_lineage_id",
+        "result_lineage_id"
+      ]
+    },
+    "favored_scenario_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ranking": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "decision_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "recommended_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "main_reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "overall_confidence": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "confidence_label": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "recommended_path",
+        "main_reason",
+        "overall_confidence",
+        "confidence_label"
+      ]
+    },
+    "decision_anchors": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "strongest_criterion": {
+          "type": "object"
+        },
+        "watch_criterion": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "strongest_criterion",
+        "watch_criterion"
+      ]
+    },
+    "role_interaction": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "primary_roles": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "constrained_roles": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "coordination_cost": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 10.0
+        },
+        "throughput_pressure": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 10.0
+        },
+        "review_bottleneck": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "primary_roles",
+        "constrained_roles",
+        "coordination_cost",
+        "throughput_pressure",
+        "review_bottleneck"
+      ]
+    },
+    "environment_assessment": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "primary_factors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "external_pressure_score": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 10.0
+        },
+        "delay_risk_score": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 10.0
+        },
+        "market_signal_clarity": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 10.0
+        },
+        "uncertainty_penalty": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 10.0
+        }
+      },
+      "required": [
+        "primary_factors",
+        "external_pressure_score",
+        "delay_risk_score",
+        "market_signal_clarity",
+        "uncertainty_penalty"
+      ]
+    },
+    "external_actor_assessment": {
+      "anyOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "primary_actors": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "competition_pressure": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 10.0
+            },
+            "adoption_friction": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 10.0
+            },
+            "ecosystem_support": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 10.0
+            },
+            "ecosystem_volatility": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 10.0
+            },
+            "actor_responses": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "actor_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "actor_label": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "response_kind": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "effect_direction": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "response_timing": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "response_intensity": {
+                    "type": "number",
+                    "minimum": 0.0,
+                    "maximum": 10.0
+                  }
+                },
+                "required": [
+                  "actor_id",
+                  "actor_label",
+                  "response_kind",
+                  "effect_direction",
+                  "response_timing",
+                  "response_intensity"
+                ]
+              }
+            },
+            "interaction_cycle_kinds": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "relationship_edge_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "support_edge_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "pressure_edge_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "highest_centrality_actor_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "relationship_kinds": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "primary_actors",
+            "competition_pressure",
+            "adoption_friction",
+            "ecosystem_support",
+            "ecosystem_volatility",
+            "actor_responses",
+            "interaction_cycle_kinds",
+            "relationship_edge_count",
+            "support_edge_count",
+            "pressure_edge_count",
+            "highest_centrality_actor_ids",
+            "relationship_kinds"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "weighted_score_range": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "low": {
+          "type": "number"
+        },
+        "expected": {
+          "type": "number"
+        },
+        "high": {
+          "type": "number"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "low",
+        "expected",
+        "high",
+        "label"
+      ]
+    },
+    "projected_signal_window": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "low": {
+          "type": "number"
+        },
+        "expected": {
+          "type": "number"
+        },
+        "high": {
+          "type": "number"
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "low",
+        "expected",
+        "high",
+        "unit",
+        "label"
+      ]
+    },
+    "phase_adaptation_overview": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "applied_phase_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "capped_phase_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "queued_adjustments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "source_step_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "selected_branch_kind": {
+                "type": "string",
+                "enum": [
+                  "early_signal",
+                  "assumption_failure"
+                ]
+              },
+              "adaptation_status": {
+                "type": "string",
+                "enum": [
+                  "none",
+                  "applied",
+                  "capped"
+                ]
+              },
+              "progress_delta": {
+                "type": "number",
+                "minimum": -1.0,
+                "maximum": 1.0
+              },
+              "risk_delta": {
+                "type": "number",
+                "minimum": -1.0,
+                "maximum": 1.0
+              },
+              "confidence_delta": {
+                "type": "number",
+                "minimum": -0.2,
+                "maximum": 0.2
+              },
+              "selection_rationale": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "source_step_id",
+              "selected_branch_kind",
+              "adaptation_status",
+              "progress_delta",
+              "risk_delta",
+              "confidence_delta",
+              "selection_rationale"
+            ]
+          }
+        }
+      },
+      "required": [
+        "applied_phase_count",
+        "capped_phase_count",
+        "queued_adjustments"
+      ]
+    },
+    "branch_watchpoints": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "step_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "phase_index": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "step_label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "branch_kind": {
+            "type": "string",
+            "enum": [
+              "early_signal",
+              "assumption_failure"
+            ]
+          },
+          "trigger": {
+            "type": "string",
+            "minLength": 1
+          },
+          "projected_risk": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 10.0
+          },
+          "projected_confidence": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 1.0
+          },
+          "recommended_adjustment": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "step_id",
+          "phase_index",
+          "step_label",
+          "branch_kind",
+          "trigger",
+          "projected_risk",
+          "projected_confidence",
+          "recommended_adjustment"
+        ]
+      }
+    },
+    "missing_information": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "recommended_validation_step": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "why_this_next": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "name",
+        "description",
+        "why_this_next"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "simulation_id",
+    "evaluated_at",
+    "lineage",
+    "favored_scenario_id",
+    "ranking",
+    "decision_summary",
+    "decision_anchors",
+    "role_interaction",
+    "environment_assessment",
+    "external_actor_assessment",
+    "weighted_score_range",
+    "projected_signal_window",
+    "phase_adaptation_overview",
+    "branch_watchpoints",
+    "missing_information",
+    "recommended_validation_step"
+  ]
+}

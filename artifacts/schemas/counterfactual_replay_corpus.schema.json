@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CounterfactualReplayCorpus",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "corpus_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "case_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "favored_path_change_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "actor_enabled_case_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "case_count",
+        "favored_path_change_count",
+        "actor_enabled_case_count"
+      ]
+    },
+    "replay_cases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "case_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "baseline_simulation_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "latest_simulation_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "baseline_favored_scenario_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "latest_favored_scenario_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "favored_path_changed": {
+            "type": "boolean"
+          },
+          "confidence_delta": {
+            "type": "number"
+          },
+          "changed_sections": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "learning_priority": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "case_id",
+          "baseline_simulation_id",
+          "latest_simulation_id",
+          "baseline_favored_scenario_id",
+          "latest_favored_scenario_id",
+          "favored_path_changed",
+          "confidence_delta",
+          "changed_sections",
+          "learning_priority"
+        ]
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "generated_at",
+    "corpus_summary",
+    "replay_cases"
+  ]
+}

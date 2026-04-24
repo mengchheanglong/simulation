@@ -1,0 +1,1213 @@
+{
+  "schema_version": "sim.v0.result.1",
+  "simulator_version": "sim-layer.v0.1.0",
+  "simulation_id": "sim_branch_compare_001",
+  "evaluated_at": "2026-04-21T10:00:00+07:00",
+  "scenario_results": [
+    {
+      "scenario_id": "scenario_mixed_mode",
+      "assumptions": [
+        {
+          "assumption_id": "c1",
+          "statement": "A mixed path will not create too much coordination drag for the operator.",
+          "type": "coordination",
+          "confidence": 0.55,
+          "sensitivity": "high",
+          "source_ref": null,
+          "source_type": null
+        },
+        {
+          "assumption_id": "c2",
+          "statement": "Service insights will translate cleanly into one reusable automation step.",
+          "type": "learning",
+          "confidence": 0.64,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": "historical_run"
+        }
+      ],
+      "scores": [
+        {
+          "criterion_id": "progress",
+          "criterion_label": "Expected Progress",
+          "value": 5.4606,
+          "weighted_value": 1.3652,
+          "rationale": "Progress combines assumption strength, learning speed, leverage, downside control, role throughput drag, and environment pressure."
+        },
+        {
+          "criterion_id": "time_to_signal",
+          "criterion_label": "Time to Signal",
+          "value": 7.2565,
+          "weighted_value": 1.4513,
+          "rationale": "Time-to-signal is estimated from plan words plus copied-state coordination friction and delay pressure."
+        },
+        {
+          "criterion_id": "learning_value",
+          "criterion_label": "Learning Value",
+          "value": 7.9,
+          "weighted_value": 1.58,
+          "rationale": "Learning value increases when the scenario is rich in interview, experiment, and validation moves."
+        },
+        {
+          "criterion_id": "reversibility",
+          "criterion_label": "Reversibility",
+          "value": 9.5,
+          "weighted_value": 0.95,
+          "rationale": "Reversibility rewards narrow, pilot-like plans and penalizes lock-in heavy moves."
+        },
+        {
+          "criterion_id": "operator_load",
+          "criterion_label": "Operator Load",
+          "value": 0.4,
+          "weighted_value": 0.06,
+          "rationale": "Operator-load score is the inverse of expected attention and coordination burden."
+        },
+        {
+          "criterion_id": "risk_exposure",
+          "criterion_label": "Risk Exposure",
+          "value": 2.712,
+          "weighted_value": 0.2712,
+          "rationale": "Risk exposure is derived from burden, assumption fragility, lock-in indicators, and external pressure."
+        }
+      ],
+      "weighted_score": 5.6777,
+      "scenario_confidence": 0.4794,
+      "upside": [
+        "Reversibility looks strong because the scenario scores 9.5/10 on this criterion.",
+        "Learning Value looks strong because the scenario scores 7.9/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 0.4/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 2.7/10 on this criterion."
+      ],
+      "bottlenecks": [
+        "limited operator attention",
+        "unclear go-to-market signal",
+        "Coordination overhead may slow decision-to-action loops."
+      ],
+      "fragile_points": [
+        "Assumption 'A mixed path will not create too much coordination drag for the operator.' is fragile due to high sensitivity.",
+        "Role throughput is fragile because constrained copied-state roles could slow the scenario."
+      ],
+      "hidden_dependencies": [
+        "This scenario depends on smooth role handoffs inside the kernel projection."
+      ],
+      "second_order_effects": [
+        "Early service work may sharpen future product scope through direct demand feedback.",
+        "Tool-building may increase leverage later but can delay the first external signal.",
+        "Research-heavy motion may improve decision quality while increasing option volume.",
+        "Delay-heavy conditions may stretch the time between action and interpretable signal."
+      ],
+      "risk_map": {
+        "breaks_first": [
+          "Cross-role coordination breaks first if decisions stack up."
+        ],
+        "uncertainties": [
+          "Uncertainty remains high around: A mixed path will not create too much coordination drag for the operator.",
+          "Uncertainty remains high around: Service insights will translate cleanly into one reusable automation step."
+        ],
+        "operator_attention_dependencies": [
+          "The scenario needs frequent operator review to stay on track.",
+          "Operator is a likely review bottleneck under the copied-state load projection."
+        ],
+        "lock_in_risks": [
+          "Major lock-in signals are limited in the current scenario description."
+        ],
+        "reversibility_risks": [
+          "The scenario remains reasonably reversible under early evidence."
+        ]
+      },
+      "role_interaction": {
+        "primary_roles": [
+          "researcher",
+          "builder",
+          "operator"
+        ],
+        "constrained_roles": [
+          "builder",
+          "operator"
+        ],
+        "coordination_cost": 7.65,
+        "throughput_pressure": 7.3,
+        "review_bottleneck": "Operator is a likely review bottleneck under the copied-state load projection.",
+        "interaction_notes": [
+          "Research-to-build handoffs matter in this scenario.",
+          "Constrained roles: Builder, Operator.",
+          "Coordination cost is materially high relative to the current org projection."
+        ]
+      },
+      "environment_assessment": {
+        "primary_factors": [
+          "env_market_noise",
+          "env_review_delay",
+          "env_budget_constraint"
+        ],
+        "external_pressure_score": 4.6333,
+        "delay_risk_score": 7.05,
+        "market_signal_clarity": 5.45,
+        "uncertainty_penalty": 1.94,
+        "assessment_notes": [
+          "Market-facing conditions materially affect this scenario.",
+          "Time-delay conditions can shift when evidence arrives.",
+          "Delay risk is materially elevated in the copied environment projection."
+        ]
+      },
+      "weighted_score_range": {
+        "low": 4.5398,
+        "expected": 5.6777,
+        "high": 6.8156,
+        "unit": "weighted_score",
+        "label": "moderate",
+        "notes": [
+          "Range widens when copied-state constraints and uncertainty penalties are higher.",
+          "This is a deterministic uncertainty band, not a probabilistic forecast."
+        ]
+      },
+      "projected_signal_window": {
+        "low": 23.2,
+        "expected": 35.7,
+        "high": 48.2,
+        "unit": "days",
+        "label": "moderate",
+        "notes": [
+          "Signal timing reflects plan length plus copied-state coordination and delay pressure.",
+          "High-end timing assumes slower evidence loops under friction."
+        ]
+      },
+      "progression_steps": [
+        {
+          "step_id": "scenario_mixed_mode.step_1",
+          "label": "Run research interviews",
+          "phase_index": 1,
+          "timing_range": {
+            "low": 7.73,
+            "expected": 11.9,
+            "high": 16.07,
+            "unit": "days",
+            "label": "projected_step_window",
+            "notes": [
+              "Step timing is cumulative and deterministic from the scenario progression model."
+            ]
+          },
+          "gating_factor": "market feedback quality",
+          "uncertainty_note": "Operator is a likely review bottleneck under the copied-state load projection."
+        },
+        {
+          "step_id": "scenario_mixed_mode.step_2",
+          "label": "Pilot a narrow manual service",
+          "phase_index": 2,
+          "timing_range": {
+            "low": 15.47,
+            "expected": 23.8,
+            "high": 32.13,
+            "unit": "days",
+            "label": "projected_step_window",
+            "notes": [
+              "Step timing is cumulative and deterministic from the scenario progression model."
+            ]
+          },
+          "gating_factor": "constrained role throughput",
+          "uncertainty_note": "Evidence quality at this step can shift the later ranking materially."
+        },
+        {
+          "step_id": "scenario_mixed_mode.step_3",
+          "label": "Prototype one repeatable internal tool from the service workflow",
+          "phase_index": 3,
+          "timing_range": {
+            "low": 23.2,
+            "expected": 35.7,
+            "high": 48.2,
+            "unit": "days",
+            "label": "projected_step_window",
+            "notes": [
+              "Step timing is cumulative and deterministic from the scenario progression model."
+            ]
+          },
+          "gating_factor": "build throughput under review and delay pressure",
+          "uncertainty_note": "Operator is a likely review bottleneck under the copied-state load projection."
+        }
+      ],
+      "shadow_execution_trace": [
+        {
+          "step_id": "scenario_mixed_mode.step_1",
+          "label": "Run research interviews",
+          "phase_index": 1,
+          "step_type": "research",
+          "cumulative_progress": 0.8683,
+          "cumulative_learning": 1.818,
+          "cumulative_risk": 3.1457,
+          "cumulative_decision_debt": 1.8575,
+          "confidence_after_step": 0.5036,
+          "signal_reached": false,
+          "phase_adaptation_status": "none",
+          "branch_selected_adjustment": {
+            "source_step_id": "scenario_mixed_mode.step_1",
+            "selected_branch_kind": "early_signal",
+            "adaptation_status": "applied",
+            "next_step_modifier": {
+              "progress_delta": 0.3168,
+              "learning_delta": 0.2617,
+              "risk_delta": -0.1797,
+              "decision_debt_delta": -0.1885,
+              "confidence_delta": 0.0207,
+              "rationale": "Next phase receives a bounded carryover from the early_signal branch projection."
+            },
+            "selection_rationale": "Early-signal adaptation wins the neutral tie-break on projected net momentum."
+          },
+          "branch_outcomes": [
+            {
+              "branch_kind": "early_signal",
+              "trigger": "If 'Run research interviews' resolves uncertainty materially faster than the expected 11.9 days, branch into focused validation.",
+              "projected_progress": 1.9243,
+              "projected_learning": 2.6905,
+              "projected_risk": 2.6322,
+              "projected_decision_debt": 1.319,
+              "projected_confidence": 0.5863,
+              "recommended_adjustment": "Tighten scope and run an external validation loop before broadening the plan."
+            },
+            {
+              "branch_kind": "assumption_failure",
+              "trigger": "If 'A mixed path will not create too much coordination drag for the operator.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+              "projected_progress": 0.0,
+              "projected_learning": 2.2795,
+              "projected_risk": 4.1773,
+              "projected_decision_debt": 2.8895,
+              "projected_confidence": 0.3756,
+              "recommended_adjustment": "Re-open assumption review and run one narrower evidence loop before advancing."
+            }
+          ],
+          "notes": [
+            "Step type: research.",
+            "Operator is a likely review bottleneck under the copied-state load projection.",
+            "Constrained roles can slow this phase.",
+            "Delay pressure can widen this phase's timing window."
+          ]
+        },
+        {
+          "step_id": "scenario_mixed_mode.step_2",
+          "label": "Pilot a narrow manual service",
+          "phase_index": 2,
+          "step_type": "service",
+          "cumulative_progress": 2.5935,
+          "cumulative_learning": 3.2797,
+          "cumulative_risk": 3.5476,
+          "cumulative_decision_debt": 2.251,
+          "confidence_after_step": 0.5185,
+          "signal_reached": false,
+          "phase_adaptation_status": "applied",
+          "branch_selected_adjustment": {
+            "source_step_id": "scenario_mixed_mode.step_2",
+            "selected_branch_kind": "early_signal",
+            "adaptation_status": "applied",
+            "next_step_modifier": {
+              "progress_delta": 0.3168,
+              "learning_delta": 0.2617,
+              "risk_delta": -0.1797,
+              "decision_debt_delta": -0.1885,
+              "confidence_delta": 0.0207,
+              "rationale": "Next phase receives a bounded carryover from the early_signal branch projection."
+            },
+            "selection_rationale": "Early-signal adaptation wins the neutral tie-break on projected net momentum."
+          },
+          "branch_outcomes": [
+            {
+              "branch_kind": "early_signal",
+              "trigger": "If 'Pilot a narrow manual service' resolves uncertainty materially faster than the expected 23.8 days, branch into focused validation.",
+              "projected_progress": 3.6495,
+              "projected_learning": 4.1522,
+              "projected_risk": 3.0341,
+              "projected_decision_debt": 1.7125,
+              "projected_confidence": 0.6012,
+              "recommended_adjustment": "Convert the early signal into one narrow repeatable offer before adding more delivery paths."
+            },
+            {
+              "branch_kind": "assumption_failure",
+              "trigger": "If 'A mixed path will not create too much coordination drag for the operator.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+              "projected_progress": 1.3855,
+              "projected_learning": 3.7412,
+              "projected_risk": 4.5793,
+              "projected_decision_debt": 3.283,
+              "projected_confidence": 0.3905,
+              "recommended_adjustment": "Reduce delivery breadth and retest willingness-to-pay before scaling the offer."
+            }
+          ],
+          "notes": [
+            "Step type: service.",
+            "Evidence quality at this step can shift the later ranking materially.",
+            "Adaptive carryover (applied) applied from scenario_mixed_mode.step_1 via early_signal.",
+            "Constrained roles can slow this phase.",
+            "Delay pressure can widen this phase's timing window."
+          ]
+        },
+        {
+          "step_id": "scenario_mixed_mode.step_3",
+          "label": "Prototype one repeatable internal tool from the service workflow",
+          "phase_index": 3,
+          "step_type": "service",
+          "cumulative_progress": 4.3186,
+          "cumulative_learning": 4.7414,
+          "cumulative_risk": 3.9496,
+          "cumulative_decision_debt": 2.6445,
+          "confidence_after_step": 0.5333,
+          "signal_reached": true,
+          "phase_adaptation_status": "applied",
+          "branch_selected_adjustment": null,
+          "branch_outcomes": [
+            {
+              "branch_kind": "early_signal",
+              "trigger": "If this phase reaches a stronger-than-expected internal signal, narrow the path and validate externally.",
+              "projected_progress": 5.3746,
+              "projected_learning": 5.6139,
+              "projected_risk": 3.4361,
+              "projected_decision_debt": 2.106,
+              "projected_confidence": 0.616,
+              "recommended_adjustment": "Convert the early signal into one narrow repeatable offer before adding more delivery paths."
+            },
+            {
+              "branch_kind": "assumption_failure",
+              "trigger": "If 'A mixed path will not create too much coordination drag for the operator.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+              "projected_progress": 3.1106,
+              "projected_learning": 5.2029,
+              "projected_risk": 4.9813,
+              "projected_decision_debt": 3.6765,
+              "projected_confidence": 0.4053,
+              "recommended_adjustment": "Reduce delivery breadth and retest willingness-to-pay before scaling the offer."
+            }
+          ],
+          "notes": [
+            "Step type: service.",
+            "Operator is a likely review bottleneck under the copied-state load projection.",
+            "Adaptive carryover (applied) applied from scenario_mixed_mode.step_2 via early_signal.",
+            "Constrained roles can slow this phase.",
+            "Delay pressure can widen this phase's timing window.",
+            "This phase reaches a meaningful internal signal threshold."
+          ]
+        }
+      ],
+      "external_actor_assessment": null
+    },
+    {
+      "scenario_id": "scenario_service_first",
+      "assumptions": [
+        {
+          "assumption_id": "a1",
+          "statement": "Prospects will pay for a narrow high-touch offer before a product exists.",
+          "type": "market",
+          "confidence": 0.62,
+          "sensitivity": "high",
+          "source_ref": "customer_interviews_apr_2026",
+          "source_type": "interview"
+        },
+        {
+          "assumption_id": "a2",
+          "statement": "The operator can sustain delivery and learning loops for one narrow service lane.",
+          "type": "resource",
+          "confidence": 0.68,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": "operator_judgment"
+        }
+      ],
+      "scores": [
+        {
+          "criterion_id": "progress",
+          "criterion_label": "Expected Progress",
+          "value": 5.412,
+          "weighted_value": 1.353,
+          "rationale": "Progress combines assumption strength, learning speed, leverage, downside control, role throughput drag, and environment pressure."
+        },
+        {
+          "criterion_id": "time_to_signal",
+          "criterion_label": "Time to Signal",
+          "value": 4.5925,
+          "weighted_value": 0.9185,
+          "rationale": "Time-to-signal is estimated from plan words plus copied-state coordination friction and delay pressure."
+        },
+        {
+          "criterion_id": "learning_value",
+          "criterion_label": "Learning Value",
+          "value": 5.9,
+          "weighted_value": 1.18,
+          "rationale": "Learning value increases when the scenario is rich in interview, experiment, and validation moves."
+        },
+        {
+          "criterion_id": "reversibility",
+          "criterion_label": "Reversibility",
+          "value": 6.0,
+          "weighted_value": 0.6,
+          "rationale": "Reversibility rewards narrow, pilot-like plans and penalizes lock-in heavy moves."
+        },
+        {
+          "criterion_id": "operator_load",
+          "criterion_label": "Operator Load",
+          "value": 0.0,
+          "weighted_value": 0.0,
+          "rationale": "Operator-load score is the inverse of expected attention and coordination burden."
+        },
+        {
+          "criterion_id": "risk_exposure",
+          "criterion_label": "Risk Exposure",
+          "value": 3.576,
+          "weighted_value": 0.3576,
+          "rationale": "Risk exposure is derived from burden, assumption fragility, lock-in indicators, and external pressure."
+        }
+      ],
+      "weighted_score": 4.4091,
+      "scenario_confidence": 0.5553,
+      "upside": [
+        "Reversibility looks strong because the scenario scores 6.0/10 on this criterion.",
+        "Learning Value looks strong because the scenario scores 5.9/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 0.0/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.6/10 on this criterion."
+      ],
+      "bottlenecks": [
+        "limited operator attention",
+        "unclear go-to-market signal",
+        "Operator attention is a likely gating bottleneck."
+      ],
+      "fragile_points": [
+        "Assumption 'Prospects will pay for a narrow high-touch offer before a product exists.' is fragile due to high sensitivity.",
+        "Role throughput is fragile because constrained copied-state roles could slow the scenario."
+      ],
+      "hidden_dependencies": [
+        "This scenario depends on sustained operator review bandwidth.",
+        "The scenario depends on operator judgment remaining accurate for assumption 'a2'."
+      ],
+      "second_order_effects": [
+        "Early service work may sharpen future product scope through direct demand feedback.",
+        "Tool-building may increase leverage later but can delay the first external signal.",
+        "Research-heavy motion may improve decision quality while increasing option volume."
+      ],
+      "risk_map": {
+        "breaks_first": [
+          "Operator throughput breaks first under sustained review pressure."
+        ],
+        "uncertainties": [
+          "Uncertainty remains high around: Prospects will pay for a narrow high-touch offer before a product exists."
+        ],
+        "operator_attention_dependencies": [
+          "The scenario needs frequent operator review to stay on track.",
+          "Operator is a likely review bottleneck under the copied-state load projection."
+        ],
+        "lock_in_risks": [
+          "The plan contains platform/build choices that could reduce pivot speed."
+        ],
+        "reversibility_risks": [
+          "The scenario remains reasonably reversible under early evidence."
+        ]
+      },
+      "role_interaction": {
+        "primary_roles": [
+          "strategist",
+          "researcher",
+          "operator"
+        ],
+        "constrained_roles": [
+          "operator"
+        ],
+        "coordination_cost": 7.1,
+        "throughput_pressure": 5.15,
+        "review_bottleneck": "Operator is a likely review bottleneck under the copied-state load projection.",
+        "interaction_notes": [
+          "Strategy and operator review loops can become a coordination gate.",
+          "Constrained roles: Operator.",
+          "Coordination cost is materially high relative to the current org projection."
+        ]
+      },
+      "environment_assessment": {
+        "primary_factors": [
+          "env_market_noise",
+          "env_review_delay"
+        ],
+        "external_pressure_score": 4.95,
+        "delay_risk_score": 5.05,
+        "market_signal_clarity": 7.1,
+        "uncertainty_penalty": 1.11,
+        "assessment_notes": [
+          "Market-facing conditions materially affect this scenario.",
+          "Time-delay conditions can shift when evidence arrives."
+        ]
+      },
+      "weighted_score_range": {
+        "low": 3.561,
+        "expected": 4.4091,
+        "high": 5.2572,
+        "unit": "weighted_score",
+        "label": "moderate",
+        "notes": [
+          "Range widens when copied-state constraints and uncertainty penalties are higher.",
+          "This is a deterministic uncertainty band, not a probabilistic forecast."
+        ]
+      },
+      "projected_signal_window": {
+        "low": 21.55,
+        "expected": 33.15,
+        "high": 44.75,
+        "unit": "days",
+        "label": "moderate",
+        "notes": [
+          "Signal timing reflects plan length plus copied-state coordination and delay pressure.",
+          "High-end timing assumes slower evidence loops under friction."
+        ]
+      },
+      "progression_steps": [
+        {
+          "step_id": "scenario_service_first.step_1",
+          "label": "Interview target buyers",
+          "phase_index": 1,
+          "timing_range": {
+            "low": 7.18,
+            "expected": 11.05,
+            "high": 14.92,
+            "unit": "days",
+            "label": "projected_step_window",
+            "notes": [
+              "Step timing is cumulative and deterministic from the scenario progression model."
+            ]
+          },
+          "gating_factor": "market feedback quality",
+          "uncertainty_note": "Operator is a likely review bottleneck under the copied-state load projection."
+        },
+        {
+          "step_id": "scenario_service_first.step_2",
+          "label": "Offer one narrow service",
+          "phase_index": 2,
+          "timing_range": {
+            "low": 14.37,
+            "expected": 22.1,
+            "high": 29.83,
+            "unit": "days",
+            "label": "projected_step_window",
+            "notes": [
+              "Step timing is cumulative and deterministic from the scenario progression model."
+            ]
+          },
+          "gating_factor": "market feedback quality",
+          "uncertainty_note": "Operator is a likely review bottleneck under the copied-state load projection."
+        },
+        {
+          "step_id": "scenario_service_first.step_3",
+          "label": "Use delivery learnings to shape a repeatable tool",
+          "phase_index": 3,
+          "timing_range": {
+            "low": 21.55,
+            "expected": 33.15,
+            "high": 44.75,
+            "unit": "days",
+            "label": "projected_step_window",
+            "notes": [
+              "Step timing is cumulative and deterministic from the scenario progression model."
+            ]
+          },
+          "gating_factor": "build throughput under review and delay pressure",
+          "uncertainty_note": "Operator is a likely review bottleneck under the copied-state load projection."
+        }
+      ],
+      "shadow_execution_trace": [
+        {
+          "step_id": "scenario_service_first.step_1",
+          "label": "Interview target buyers",
+          "phase_index": 1,
+          "step_type": "research",
+          "cumulative_progress": 0.8525,
+          "cumulative_learning": 1.898,
+          "cumulative_risk": 2.7745,
+          "cumulative_decision_debt": 1.5575,
+          "confidence_after_step": 0.592,
+          "signal_reached": false,
+          "phase_adaptation_status": "none",
+          "branch_selected_adjustment": {
+            "source_step_id": "scenario_service_first.step_1",
+            "selected_branch_kind": "early_signal",
+            "adaptation_status": "applied",
+            "next_step_modifier": {
+              "progress_delta": 0.3684,
+              "learning_delta": 0.2865,
+              "risk_delta": -0.1971,
+              "decision_debt_delta": -0.2095,
+              "confidence_delta": 0.0231,
+              "rationale": "Next phase receives a bounded carryover from the early_signal branch projection."
+            },
+            "selection_rationale": "Early-signal adaptation wins the neutral tie-break on projected net momentum."
+          },
+          "branch_outcomes": [
+            {
+              "branch_kind": "early_signal",
+              "trigger": "If 'Interview target buyers' produces buyer evidence earlier than the expected 11.05 days, treat it as an early-signal branch.",
+              "projected_progress": 2.0805,
+              "projected_learning": 2.853,
+              "projected_risk": 2.2115,
+              "projected_decision_debt": 0.959,
+              "projected_confidence": 0.6846,
+              "recommended_adjustment": "Tighten scope and run an external validation loop before broadening the plan."
+            },
+            {
+              "branch_kind": "assumption_failure",
+              "trigger": "If 'Prospects will pay for a narrow high-touch offer before a product exists.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+              "projected_progress": 0.0,
+              "projected_learning": 2.2995,
+              "projected_risk": 3.822,
+              "projected_decision_debt": 2.5095,
+              "projected_confidence": 0.4668,
+              "recommended_adjustment": "Re-open assumption review and run one narrower evidence loop before advancing."
+            }
+          ],
+          "notes": [
+            "Step type: research.",
+            "Operator is a likely review bottleneck under the copied-state load projection.",
+            "Constrained roles can slow this phase."
+          ]
+        },
+        {
+          "step_id": "scenario_service_first.step_2",
+          "label": "Offer one narrow service",
+          "phase_index": 2,
+          "step_type": "service",
+          "cumulative_progress": 2.6934,
+          "cumulative_learning": 3.3845,
+          "cumulative_risk": 3.1749,
+          "cumulative_decision_debt": 1.85,
+          "confidence_after_step": 0.6218,
+          "signal_reached": false,
+          "phase_adaptation_status": "applied",
+          "branch_selected_adjustment": {
+            "source_step_id": "scenario_service_first.step_2",
+            "selected_branch_kind": "early_signal",
+            "adaptation_status": "applied",
+            "next_step_modifier": {
+              "progress_delta": 0.3684,
+              "learning_delta": 0.2865,
+              "risk_delta": -0.1971,
+              "decision_debt_delta": -0.2095,
+              "confidence_delta": 0.0232,
+              "rationale": "Next phase receives a bounded carryover from the early_signal branch projection."
+            },
+            "selection_rationale": "Early-signal adaptation wins the neutral tie-break on projected net momentum."
+          },
+          "branch_outcomes": [
+            {
+              "branch_kind": "early_signal",
+              "trigger": "If 'Offer one narrow service' produces buyer evidence earlier than the expected 22.1 days, treat it as an early-signal branch.",
+              "projected_progress": 3.9214,
+              "projected_learning": 4.3395,
+              "projected_risk": 2.6119,
+              "projected_decision_debt": 1.2515,
+              "projected_confidence": 0.7144,
+              "recommended_adjustment": "Convert the early signal into one narrow repeatable offer before adding more delivery paths."
+            },
+            {
+              "branch_kind": "assumption_failure",
+              "trigger": "If 'Prospects will pay for a narrow high-touch offer before a product exists.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+              "projected_progress": 1.5064,
+              "projected_learning": 3.786,
+              "projected_risk": 4.2224,
+              "projected_decision_debt": 2.802,
+              "projected_confidence": 0.4966,
+              "recommended_adjustment": "Reduce delivery breadth and retest willingness-to-pay before scaling the offer."
+            }
+          ],
+          "notes": [
+            "Step type: service.",
+            "Operator is a likely review bottleneck under the copied-state load projection.",
+            "Adaptive carryover (applied) applied from scenario_service_first.step_1 via early_signal.",
+            "Constrained roles can slow this phase."
+          ]
+        },
+        {
+          "step_id": "scenario_service_first.step_3",
+          "label": "Use delivery learnings to shape a repeatable tool",
+          "phase_index": 3,
+          "step_type": "service",
+          "cumulative_progress": 4.5343,
+          "cumulative_learning": 4.871,
+          "cumulative_risk": 3.5753,
+          "cumulative_decision_debt": 2.1425,
+          "confidence_after_step": 0.6517,
+          "signal_reached": true,
+          "phase_adaptation_status": "applied",
+          "branch_selected_adjustment": null,
+          "branch_outcomes": [
+            {
+              "branch_kind": "early_signal",
+              "trigger": "If this phase reaches a stronger-than-expected internal signal, narrow the path and validate externally.",
+              "projected_progress": 5.7623,
+              "projected_learning": 5.826,
+              "projected_risk": 3.0123,
+              "projected_decision_debt": 1.544,
+              "projected_confidence": 0.7443,
+              "recommended_adjustment": "Convert the early signal into one narrow repeatable offer before adding more delivery paths."
+            },
+            {
+              "branch_kind": "assumption_failure",
+              "trigger": "If 'Prospects will pay for a narrow high-touch offer before a product exists.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+              "projected_progress": 3.3473,
+              "projected_learning": 5.2725,
+              "projected_risk": 4.6228,
+              "projected_decision_debt": 3.0945,
+              "projected_confidence": 0.5265,
+              "recommended_adjustment": "Reduce delivery breadth and retest willingness-to-pay before scaling the offer."
+            }
+          ],
+          "notes": [
+            "Step type: service.",
+            "Operator is a likely review bottleneck under the copied-state load projection.",
+            "Adaptive carryover (applied) applied from scenario_service_first.step_2 via early_signal.",
+            "Constrained roles can slow this phase.",
+            "This phase reaches a meaningful internal signal threshold."
+          ]
+        }
+      ],
+      "external_actor_assessment": null
+    },
+    {
+      "scenario_id": "scenario_tool_first",
+      "assumptions": [
+        {
+          "assumption_id": "b1",
+          "statement": "Users will adopt a prototype before receiving high-touch service support.",
+          "type": "market",
+          "confidence": 0.49,
+          "sensitivity": "high",
+          "source_ref": null,
+          "source_type": "operator_judgment"
+        },
+        {
+          "assumption_id": "b2",
+          "statement": "The team can build a useful prototype quickly enough to preserve runway.",
+          "type": "timing",
+          "confidence": 0.57,
+          "sensitivity": "high",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "scores": [
+        {
+          "criterion_id": "progress",
+          "criterion_label": "Expected Progress",
+          "value": 3.9352,
+          "weighted_value": 0.9838,
+          "rationale": "Progress combines assumption strength, learning speed, leverage, downside control, role throughput drag, and environment pressure."
+        },
+        {
+          "criterion_id": "time_to_signal",
+          "criterion_label": "Time to Signal",
+          "value": 3.6335,
+          "weighted_value": 0.7267,
+          "rationale": "Time-to-signal is estimated from plan words plus copied-state coordination friction and delay pressure."
+        },
+        {
+          "criterion_id": "learning_value",
+          "criterion_label": "Learning Value",
+          "value": 6.3,
+          "weighted_value": 1.26,
+          "rationale": "Learning value increases when the scenario is rich in interview, experiment, and validation moves."
+        },
+        {
+          "criterion_id": "reversibility",
+          "criterion_label": "Reversibility",
+          "value": 6.9,
+          "weighted_value": 0.69,
+          "rationale": "Reversibility rewards narrow, pilot-like plans and penalizes lock-in heavy moves."
+        },
+        {
+          "criterion_id": "operator_load",
+          "criterion_label": "Operator Load",
+          "value": 1.25,
+          "weighted_value": 0.1875,
+          "rationale": "Operator-load score is the inverse of expected attention and coordination burden."
+        },
+        {
+          "criterion_id": "risk_exposure",
+          "criterion_label": "Risk Exposure",
+          "value": 1.504,
+          "weighted_value": 0.1504,
+          "rationale": "Risk exposure is derived from burden, assumption fragility, lock-in indicators, and external pressure."
+        }
+      ],
+      "weighted_score": 3.9984,
+      "scenario_confidence": 0.417,
+      "upside": [
+        "Reversibility looks strong because the scenario scores 6.9/10 on this criterion.",
+        "Learning Value looks strong because the scenario scores 6.3/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 1.2/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 1.5/10 on this criterion."
+      ],
+      "bottlenecks": [
+        "limited operator attention",
+        "unclear go-to-market signal"
+      ],
+      "fragile_points": [
+        "Assumption 'Users will adopt a prototype before receiving high-touch service support.' is fragile due to high sensitivity.",
+        "Assumption 'The team can build a useful prototype quickly enough to preserve runway.' is fragile due to high sensitivity.",
+        "Role throughput is fragile because constrained copied-state roles could slow the scenario."
+      ],
+      "hidden_dependencies": [
+        "The scenario depends on operator judgment remaining accurate for assumption 'b1'."
+      ],
+      "second_order_effects": [
+        "Early service work may sharpen future product scope through direct demand feedback.",
+        "Tool-building may increase leverage later but can delay the first external signal.",
+        "Delay-heavy conditions may stretch the time between action and interpretable signal."
+      ],
+      "risk_map": {
+        "breaks_first": [
+          "Operator throughput breaks first under sustained review pressure.",
+          "Cross-role coordination breaks first if decisions stack up.",
+          "Budget runway breaks first if signal takes longer than expected."
+        ],
+        "uncertainties": [
+          "Uncertainty remains high around: Users will adopt a prototype before receiving high-touch service support.",
+          "Uncertainty remains high around: The team can build a useful prototype quickly enough to preserve runway."
+        ],
+        "operator_attention_dependencies": [
+          "The scenario needs frequent operator review to stay on track.",
+          "Tester is a likely review bottleneck under the copied-state load projection."
+        ],
+        "lock_in_risks": [
+          "The plan contains platform/build choices that could reduce pivot speed."
+        ],
+        "reversibility_risks": [
+          "The scenario remains reasonably reversible under early evidence."
+        ]
+      },
+      "role_interaction": {
+        "primary_roles": [
+          "builder",
+          "tester",
+          "operator"
+        ],
+        "constrained_roles": [
+          "builder",
+          "tester",
+          "operator"
+        ],
+        "coordination_cost": 7.0,
+        "throughput_pressure": 8.55,
+        "review_bottleneck": "Tester is a likely review bottleneck under the copied-state load projection.",
+        "interaction_notes": [
+          "Testing and validation roles can slow unsafe commitments while improving evidence quality.",
+          "Constrained roles: Builder, Tester, Operator.",
+          "Coordination cost is materially high relative to the current org projection."
+        ]
+      },
+      "environment_assessment": {
+        "primary_factors": [
+          "env_review_delay",
+          "env_budget_constraint"
+        ],
+        "external_pressure_score": 4.65,
+        "delay_risk_score": 6.15,
+        "market_signal_clarity": 5.0,
+        "uncertainty_penalty": 1.4,
+        "assessment_notes": [
+          "Time-delay conditions can shift when evidence arrives.",
+          "Delay risk is materially elevated in the copied environment projection."
+        ]
+      },
+      "weighted_score_range": {
+        "low": 2.7399,
+        "expected": 3.9984,
+        "high": 5.2569,
+        "unit": "weighted_score",
+        "label": "moderate",
+        "notes": [
+          "Range widens when copied-state constraints and uncertainty penalties are higher.",
+          "This is a deterministic uncertainty band, not a probabilistic forecast."
+        ]
+      },
+      "projected_signal_window": {
+        "low": 22.2,
+        "expected": 34.15,
+        "high": 46.1,
+        "unit": "days",
+        "label": "moderate",
+        "notes": [
+          "Signal timing reflects plan length plus copied-state coordination and delay pressure.",
+          "High-end timing assumes slower evidence loops under friction."
+        ]
+      },
+      "progression_steps": [
+        {
+          "step_id": "scenario_tool_first.step_1",
+          "label": "Define one repeatable workflow",
+          "phase_index": 1,
+          "timing_range": {
+            "low": 7.4,
+            "expected": 11.38,
+            "high": 15.37,
+            "unit": "days",
+            "label": "projected_step_window",
+            "notes": [
+              "Step timing is cumulative and deterministic from the scenario progression model."
+            ]
+          },
+          "gating_factor": "constrained role throughput",
+          "uncertainty_note": "Tester is a likely review bottleneck under the copied-state load projection."
+        },
+        {
+          "step_id": "scenario_tool_first.step_2",
+          "label": "Build a thin-slice automation prototype",
+          "phase_index": 2,
+          "timing_range": {
+            "low": 14.8,
+            "expected": 22.77,
+            "high": 30.73,
+            "unit": "days",
+            "label": "projected_step_window",
+            "notes": [
+              "Step timing is cumulative and deterministic from the scenario progression model."
+            ]
+          },
+          "gating_factor": "build throughput under review and delay pressure",
+          "uncertainty_note": "Tester is a likely review bottleneck under the copied-state load projection."
+        },
+        {
+          "step_id": "scenario_tool_first.step_3",
+          "label": "Test the prototype with a small user cohort",
+          "phase_index": 3,
+          "timing_range": {
+            "low": 22.2,
+            "expected": 34.15,
+            "high": 46.1,
+            "unit": "days",
+            "label": "projected_step_window",
+            "notes": [
+              "Step timing is cumulative and deterministic from the scenario progression model."
+            ]
+          },
+          "gating_factor": "build throughput under review and delay pressure",
+          "uncertainty_note": "Evidence quality at this step can shift the later ranking materially."
+        }
+      ],
+      "shadow_execution_trace": [
+        {
+          "step_id": "scenario_tool_first.step_1",
+          "label": "Define one repeatable workflow",
+          "phase_index": 1,
+          "step_type": "general",
+          "cumulative_progress": 0.7675,
+          "cumulative_learning": 0.754,
+          "cumulative_risk": 3.4215,
+          "cumulative_decision_debt": 2.2685,
+          "confidence_after_step": 0.3928,
+          "signal_reached": false,
+          "phase_adaptation_status": "none",
+          "branch_selected_adjustment": {
+            "source_step_id": "scenario_tool_first.step_1",
+            "selected_branch_kind": "assumption_failure",
+            "adaptation_status": "applied",
+            "next_step_modifier": {
+              "progress_delta": -0.2302,
+              "learning_delta": 0.1303,
+              "risk_delta": 0.3614,
+              "decision_debt_delta": 0.3486,
+              "confidence_delta": -0.0326,
+              "rationale": "Next phase receives a bounded carryover from the assumption_failure branch projection."
+            },
+            "selection_rationale": "Defensive adaptation is selected because risk, debt, or confidence crossed a control threshold."
+          },
+          "branch_outcomes": [
+            {
+              "branch_kind": "early_signal",
+              "trigger": "If 'Define one repeatable workflow' resolves uncertainty materially faster than the expected 11.38 days, branch into focused validation.",
+              "projected_progress": 1.7475,
+              "projected_learning": 1.604,
+              "projected_risk": 2.9215,
+              "projected_decision_debt": 1.703,
+              "projected_confidence": 0.4728,
+              "recommended_adjustment": "Freeze scope and validate the strongest signal before committing more build effort."
+            },
+            {
+              "branch_kind": "assumption_failure",
+              "trigger": "If 'Users will adopt a prototype before receiving high-touch service support.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+              "projected_progress": 0.0,
+              "projected_learning": 1.1885,
+              "projected_risk": 4.454,
+              "projected_decision_debt": 3.2645,
+              "projected_confidence": 0.2624,
+              "recommended_adjustment": "Re-open assumption review and run one narrower evidence loop before advancing."
+            }
+          ],
+          "notes": [
+            "Step type: general.",
+            "Tester is a likely review bottleneck under the copied-state load projection.",
+            "Constrained roles can slow this phase.",
+            "Delay pressure can widen this phase's timing window."
+          ]
+        },
+        {
+          "step_id": "scenario_tool_first.step_2",
+          "label": "Build a thin-slice automation prototype",
+          "phase_index": 2,
+          "step_type": "build",
+          "cumulative_progress": 1.5513,
+          "cumulative_learning": 1.7843,
+          "cumulative_risk": 4.4654,
+          "cumulative_decision_debt": 3.2131,
+          "confidence_after_step": 0.336,
+          "signal_reached": false,
+          "phase_adaptation_status": "applied",
+          "branch_selected_adjustment": {
+            "source_step_id": "scenario_tool_first.step_2",
+            "selected_branch_kind": "assumption_failure",
+            "adaptation_status": "applied",
+            "next_step_modifier": {
+              "progress_delta": -0.3747,
+              "learning_delta": 0.1303,
+              "risk_delta": 0.3614,
+              "decision_debt_delta": 0.3486,
+              "confidence_delta": -0.0326,
+              "rationale": "Next phase receives a bounded carryover from the assumption_failure branch projection."
+            },
+            "selection_rationale": "Defensive adaptation is selected because risk, debt, or confidence crossed a control threshold."
+          },
+          "branch_outcomes": [
+            {
+              "branch_kind": "early_signal",
+              "trigger": "If 'Build a thin-slice automation prototype' resolves uncertainty materially faster than the expected 22.77 days, branch into focused validation.",
+              "projected_progress": 2.5313,
+              "projected_learning": 2.6343,
+              "projected_risk": 3.9654,
+              "projected_decision_debt": 2.6476,
+              "projected_confidence": 0.416,
+              "recommended_adjustment": "Freeze scope and validate the strongest signal before committing more build effort."
+            },
+            {
+              "branch_kind": "assumption_failure",
+              "trigger": "If 'Users will adopt a prototype before receiving high-touch service support.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+              "projected_progress": 0.3023,
+              "projected_learning": 2.2188,
+              "projected_risk": 5.4979,
+              "projected_decision_debt": 4.2091,
+              "projected_confidence": 0.2056,
+              "recommended_adjustment": "Pause deeper build-out and retest the weakest assumption with a thinner manual path."
+            }
+          ],
+          "notes": [
+            "Step type: build.",
+            "Tester is a likely review bottleneck under the copied-state load projection.",
+            "Adaptive carryover (applied) applied from scenario_tool_first.step_1 via assumption_failure.",
+            "Constrained roles can slow this phase.",
+            "Delay pressure can widen this phase's timing window."
+          ]
+        },
+        {
+          "step_id": "scenario_tool_first.step_3",
+          "label": "Test the prototype with a small user cohort",
+          "phase_index": 3,
+          "step_type": "build",
+          "cumulative_progress": 2.1906,
+          "cumulative_learning": 2.8146,
+          "cumulative_risk": 5.5093,
+          "cumulative_decision_debt": 4.1577,
+          "confidence_after_step": 0.2792,
+          "signal_reached": false,
+          "phase_adaptation_status": "applied",
+          "branch_selected_adjustment": null,
+          "branch_outcomes": [
+            {
+              "branch_kind": "early_signal",
+              "trigger": "If 'Test the prototype with a small user cohort' resolves uncertainty materially faster than the expected 34.15 days, branch into focused validation.",
+              "projected_progress": 3.1706,
+              "projected_learning": 3.6646,
+              "projected_risk": 5.0093,
+              "projected_decision_debt": 3.5922,
+              "projected_confidence": 0.3592,
+              "recommended_adjustment": "Freeze scope and validate the strongest signal before committing more build effort."
+            },
+            {
+              "branch_kind": "assumption_failure",
+              "trigger": "If 'Users will adopt a prototype before receiving high-touch service support.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+              "projected_progress": 0.9416,
+              "projected_learning": 3.2491,
+              "projected_risk": 6.5418,
+              "projected_decision_debt": 5.1537,
+              "projected_confidence": 0.1488,
+              "recommended_adjustment": "Pause deeper build-out and retest the weakest assumption with a thinner manual path."
+            }
+          ],
+          "notes": [
+            "Step type: build.",
+            "Evidence quality at this step can shift the later ranking materially.",
+            "Adaptive carryover (applied) applied from scenario_tool_first.step_2 via assumption_failure.",
+            "Constrained roles can slow this phase.",
+            "Delay pressure can widen this phase's timing window."
+          ]
+        }
+      ],
+      "external_actor_assessment": null
+    }
+  ],
+  "comparison": {
+    "ranking": [
+      "scenario_mixed_mode",
+      "scenario_service_first",
+      "scenario_tool_first"
+    ],
+    "favored_scenario_id": "scenario_mixed_mode",
+    "main_reason": "scenario_mixed_mode leads because Learning Value is its strongest weighted advantage under the declared scoring framework.",
+    "confidence_notes": [
+      "The favored scenario still rests on moderate confidence assumptions.",
+      "scenario_mixed_mode confidence is 0.48.",
+      "scenario_service_first confidence is 0.56.",
+      "scenario_tool_first confidence is 0.42."
+    ],
+    "missing_information": [
+      "Evidence for 'Prospects will pay for a narrow high-touch offer before a product exists.' could materially change the ranking.",
+      "Evidence for 'Users will adopt a prototype before receiving high-touch service support.' could materially change the ranking.",
+      "Evidence for 'The team can build a useful prototype quickly enough to preserve runway.' could materially change the ranking.",
+      "Evidence for 'A mixed path will not create too much coordination drag for the operator.' could materially change the ranking."
+    ]
+  },
+  "recommended_validation_step": {
+    "name": "Validate Mixed Mode weakest assumption",
+    "description": "Run a narrow buyer-conversation and paid-offer test against the favored scenario's core assumption.",
+    "why_this_next": "This next step reduces uncertainty around 'A mixed path will not create too much coordination drag for the operator.', which remains decision-critical.",
+    "success_signal": "At least one target user accepts the narrow offer or gives strong buying evidence.",
+    "failure_signal": "Target users reject the offer or the problem intensity appears too weak to monetize."
+  },
+  "confidence_band": {
+    "low": 0.417,
+    "high": 0.5553,
+    "overall_confidence": 0.4839,
+    "label": "low",
+    "notes": [
+      "Confidence is derived from explicit assumption confidence plus review-pressure penalties.",
+      "This band expresses model certainty, not real-world truth."
+    ]
+  },
+  "reasoning_basis": [
+    "Explicit goal packet",
+    "Read-only kernel snapshot",
+    "Copied-state role projections when provided",
+    "Declared scoring framework",
+    "Explicit scenario and shared assumptions",
+    "Deterministic heuristic branch comparison"
+  ],
+  "run_metadata": {
+    "created_at": "2026-04-21T09:45:00+07:00",
+    "purpose": "branch_comparison",
+    "notes": [
+      "Initial Simulation Layer v0 packet fixture"
+    ],
+    "random_seed": null,
+    "lineage": {
+      "lineage_id": "lineage.run_metadata.sim_branch_compare_001",
+      "parent_lineage_id": "lineage.packet.sim_branch_compare_001",
+      "source_kind": "run_metadata",
+      "source_ref": "fixtures.build_example_simulation_packet"
+    }
+  },
+  "source_packet_lineage_id": "lineage.packet.sim_branch_compare_001",
+  "lineage": {
+    "lineage_id": "lineage.packet.sim_branch_compare_001.result",
+    "parent_lineage_id": "lineage.packet.sim_branch_compare_001",
+    "source_kind": "simulation_result",
+    "source_ref": "sim_branch_compare_001"
+  }
+}

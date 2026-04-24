@@ -1,0 +1,111 @@
+{
+  "schema_version": "sim.v0.calibration_history_view.1",
+  "generated_at": "2026-05-20T11:05:00+07:00",
+  "report_count": 2,
+  "simulation_ids": [
+    "sim_branch_compare_001",
+    "sim_branch_compare_002"
+  ],
+  "readiness_summary": {
+    "status_counts": {
+      "needs_attention": 1,
+      "watch": 1
+    },
+    "latest_status": "watch",
+    "status_changed": true,
+    "latest_reasons": [
+      "Calibration is usable, but still benefits from more observed outcomes before broad reuse."
+    ]
+  },
+  "metric_trends": {
+    "mean_absolute_score_error_summary": {
+      "low": 0.5099,
+      "high": 0.8124,
+      "latest": 0.8124,
+      "average": 0.6612,
+      "delta_latest_vs_first": 0.3025,
+      "direction": "increasing"
+    },
+    "mean_absolute_evidence_gap_summary": {
+      "low": 0.1076,
+      "high": 0.2011,
+      "latest": 0.2011,
+      "average": 0.1543,
+      "delta_latest_vs_first": 0.0935,
+      "direction": "stable"
+    },
+    "actor_response_kind_match_rate_summary": {
+      "low": 0.75,
+      "high": 0.75,
+      "latest": 0.75,
+      "average": 0.75,
+      "delta_latest_vs_first": 0.0,
+      "direction": "stable"
+    },
+    "actor_response_timing_match_rate_summary": {
+      "low": 0.5,
+      "high": 0.5,
+      "latest": 0.5,
+      "average": 0.5,
+      "delta_latest_vs_first": 0.0,
+      "direction": "stable"
+    },
+    "mean_actor_response_intensity_gap_summary": {
+      "low": 0.95,
+      "high": 0.95,
+      "latest": 0.95,
+      "average": 0.95,
+      "delta_latest_vs_first": 0.0,
+      "direction": "stable"
+    }
+  },
+  "recurring_pattern_totals": [
+    {
+      "pattern": "type:market",
+      "count": 3
+    },
+    {
+      "pattern": "sensitivity:high",
+      "count": 2
+    },
+    {
+      "pattern": "source:operator_judgment",
+      "count": 1
+    },
+    {
+      "pattern": "type:timing",
+      "count": 1
+    },
+    {
+      "pattern": "actor_response:timing_mismatch",
+      "count": 1
+    }
+  ],
+  "learning_priorities": [
+    "Increase direct market testing when market assumptions dominate calibration misses.",
+    "Review invalidated scenarios before reusing similar branch assumptions.",
+    "Treat high-sensitivity assumptions as primary validation targets in future runs."
+  ],
+  "report_summaries": [
+    {
+      "simulation_id": "sim_branch_compare_001",
+      "generated_at": "2026-05-20T11:00:00+07:00",
+      "readiness_status": "needs_attention",
+      "observed_records": 3,
+      "mean_absolute_score_error": 0.5099,
+      "mean_absolute_evidence_gap": 0.1076,
+      "observed_actor_response_records": 0,
+      "top_recurring_pattern": "sensitivity:high"
+    },
+    {
+      "simulation_id": "sim_branch_compare_002",
+      "generated_at": "2026-05-20T11:05:00+07:00",
+      "readiness_status": "watch",
+      "observed_records": 3,
+      "mean_absolute_score_error": 0.8124,
+      "mean_absolute_evidence_gap": 0.2011,
+      "observed_actor_response_records": 2,
+      "top_recurring_pattern": "type:market"
+    }
+  ]
+}

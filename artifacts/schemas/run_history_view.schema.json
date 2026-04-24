@@ -1,0 +1,434 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RunHistoryView",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "total_runs": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "simulation_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "favored_scenario_trend": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "scenario_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "scenario_id",
+          "count"
+        ]
+      }
+    },
+    "confidence_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "low": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "high": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "latest": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "average": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        }
+      },
+      "required": [
+        "low",
+        "high",
+        "latest",
+        "average"
+      ]
+    },
+    "calibration_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "runs_with_records": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "runs_with_reports": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "total_observed_records": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "runs_with_records",
+        "runs_with_reports",
+        "total_observed_records"
+      ]
+    },
+    "external_actor_trend": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "runs_with_external_actor_assessment": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unique_actor_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "latest_favored_actor_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "latest_highest_centrality_actor_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "relationship_edge_count_summary": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "low": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "high": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "latest": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "average": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "delta_latest_vs_first": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "direction": {
+              "type": "string",
+              "enum": [
+                "increasing",
+                "decreasing",
+                "stable",
+                "unavailable"
+              ]
+            }
+          },
+          "required": [
+            "low",
+            "high",
+            "latest",
+            "average",
+            "delta_latest_vs_first",
+            "direction"
+          ]
+        },
+        "competition_pressure_summary": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "low": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "high": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "latest": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "average": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "delta_latest_vs_first": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "direction": {
+              "type": "string",
+              "enum": [
+                "increasing",
+                "decreasing",
+                "stable",
+                "unavailable"
+              ]
+            }
+          },
+          "required": [
+            "low",
+            "high",
+            "latest",
+            "average",
+            "delta_latest_vs_first",
+            "direction"
+          ]
+        },
+        "adoption_friction_summary": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "low": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "high": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "latest": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "average": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "delta_latest_vs_first": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "direction": {
+              "type": "string",
+              "enum": [
+                "increasing",
+                "decreasing",
+                "stable",
+                "unavailable"
+              ]
+            }
+          },
+          "required": [
+            "low",
+            "high",
+            "latest",
+            "average",
+            "delta_latest_vs_first",
+            "direction"
+          ]
+        },
+        "ecosystem_support_summary": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "low": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "high": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "latest": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "average": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "delta_latest_vs_first": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "direction": {
+              "type": "string",
+              "enum": [
+                "increasing",
+                "decreasing",
+                "stable",
+                "unavailable"
+              ]
+            }
+          },
+          "required": [
+            "low",
+            "high",
+            "latest",
+            "average",
+            "delta_latest_vs_first",
+            "direction"
+          ]
+        }
+      },
+      "required": [
+        "runs_with_external_actor_assessment",
+        "unique_actor_ids",
+        "latest_favored_actor_ids",
+        "latest_highest_centrality_actor_ids",
+        "relationship_edge_count_summary",
+        "competition_pressure_summary",
+        "adoption_friction_summary",
+        "ecosystem_support_summary"
+      ]
+    },
+    "run_summaries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "simulation_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evaluated_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "packet_lineage_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "result_lineage_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "calibration_report_lineage_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "favored_scenario_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "overall_confidence": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 1.0
+          },
+          "confidence_label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "observed_records": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "external_actor_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "favored_primary_actor_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "simulation_id",
+          "evaluated_at",
+          "packet_lineage_id",
+          "result_lineage_id",
+          "calibration_report_lineage_id",
+          "favored_scenario_id",
+          "overall_confidence",
+          "confidence_label",
+          "observed_records",
+          "external_actor_count",
+          "favored_primary_actor_ids"
+        ]
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "generated_at",
+    "total_runs",
+    "simulation_ids",
+    "favored_scenario_trend",
+    "confidence_summary",
+    "calibration_summary",
+    "external_actor_trend",
+    "run_summaries"
+  ]
+}

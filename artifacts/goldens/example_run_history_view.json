@@ -1,0 +1,86 @@
+{
+  "schema_version": "sim.v0.run_history_view.1",
+  "generated_at": "2026-05-20T11:05:00+07:00",
+  "total_runs": 1,
+  "simulation_ids": [
+    "sim_branch_compare_001"
+  ],
+  "favored_scenario_trend": [
+    {
+      "scenario_id": "scenario_mixed_mode",
+      "count": 1
+    }
+  ],
+  "confidence_summary": {
+    "low": 0.4839,
+    "high": 0.4839,
+    "latest": 0.4839,
+    "average": 0.4839
+  },
+  "calibration_summary": {
+    "runs_with_records": 1,
+    "runs_with_reports": 1,
+    "total_observed_records": 3
+  },
+  "external_actor_trend": {
+    "runs_with_external_actor_assessment": 0,
+    "unique_actor_ids": [],
+    "latest_favored_actor_ids": [],
+    "latest_highest_centrality_actor_ids": [],
+    "relationship_edge_count_summary": {
+      "low": null,
+      "high": null,
+      "latest": null,
+      "average": null,
+      "delta_latest_vs_first": null,
+      "direction": "unavailable"
+    },
+    "competition_pressure_summary": {
+      "low": null,
+      "high": null,
+      "latest": null,
+      "average": null,
+      "delta_latest_vs_first": null,
+      "direction": "unavailable"
+    },
+    "adoption_friction_summary": {
+      "low": null,
+      "high": null,
+      "latest": null,
+      "average": null,
+      "delta_latest_vs_first": null,
+      "direction": "unavailable"
+    },
+    "ecosystem_support_summary": {
+      "low": null,
+      "high": null,
+      "latest": null,
+      "average": null,
+      "delta_latest_vs_first": null,
+      "direction": "unavailable"
+    },
+    "ecosystem_volatility_summary": {
+      "low": null,
+      "high": null,
+      "latest": null,
+      "average": null,
+      "delta_latest_vs_first": null,
+      "direction": "unavailable"
+    }
+  },
+  "run_summaries": [
+    {
+      "simulation_id": "sim_branch_compare_001",
+      "evaluated_at": "2026-04-21T10:00:00+07:00",
+      "packet_lineage_id": "lineage.packet.sim_branch_compare_001",
+      "result_lineage_id": "lineage.packet.sim_branch_compare_001.result",
+      "calibration_report_lineage_id": "calibration_report.sim_branch_compare_001",
+      "favored_scenario_id": "scenario_mixed_mode",
+      "overall_confidence": 0.4839,
+      "confidence_label": "low",
+      "observed_records": 3,
+      "external_actor_count": 0,
+      "favored_primary_actor_ids": []
+    }
+  ]
+}

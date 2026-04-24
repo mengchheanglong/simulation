@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WorldRuntimeReport",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "simulation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "favored_scenario_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "runtime_budget": {
+      "type": "string",
+      "minLength": 1
+    },
+    "report_summary": {
+      "type": "object"
+    },
+    "key_runtime_observations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "generated_at",
+    "simulation_id",
+    "favored_scenario_id",
+    "runtime_budget",
+    "report_summary",
+    "key_runtime_observations"
+  ]
+}

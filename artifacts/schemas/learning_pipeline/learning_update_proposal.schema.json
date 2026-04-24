@@ -1,0 +1,311 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LearningUpdateProposal",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "stable",
+        "watch",
+        "review_required"
+      ]
+    },
+    "latest_readiness_status": {
+      "type": "string",
+      "enum": [
+        "ready",
+        "watch",
+        "needs_attention"
+      ]
+    },
+    "learning_priorities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "source_inputs": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "calibration_history_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scoring_config_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "decision_review_policy_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "counterfactual_replay_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "calibration_history_ref",
+        "scoring_config_ref",
+        "decision_review_policy_ref",
+        "counterfactual_replay_ref"
+      ]
+    },
+    "counterfactual_replay_summary": {
+      "anyOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "case_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "favored_path_change_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "top_changed_sections": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "top_learning_signals": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "case_count",
+            "favored_path_change_count",
+            "top_changed_sections",
+            "top_learning_signals"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "scoring_config_patch": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "ConfigPatchProposal",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target_config": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "no_change",
+            "proposed"
+          ]
+        },
+        "urgency": {
+          "type": "string",
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ]
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "proposed_changes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "config_path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "action": {
+                "type": "string",
+                "enum": [
+                  "review",
+                  "tighten",
+                  "loosen",
+                  "inspect"
+                ]
+              },
+              "suggested_direction": {
+                "type": "string",
+                "enum": [
+                  "increase",
+                  "decrease",
+                  "inspect",
+                  "stabilize"
+                ]
+              },
+              "current_value": {},
+              "rationale": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "config_path",
+              "action",
+              "suggested_direction",
+              "current_value",
+              "rationale"
+            ]
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "target_config",
+        "status",
+        "urgency",
+        "reasons",
+        "proposed_changes"
+      ]
+    },
+    "decision_review_policy_patch": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "ConfigPatchProposal",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target_config": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "no_change",
+            "proposed"
+          ]
+        },
+        "urgency": {
+          "type": "string",
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ]
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "proposed_changes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "config_path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "action": {
+                "type": "string",
+                "enum": [
+                  "review",
+                  "tighten",
+                  "loosen",
+                  "inspect"
+                ]
+              },
+              "suggested_direction": {
+                "type": "string",
+                "enum": [
+                  "increase",
+                  "decrease",
+                  "inspect",
+                  "stabilize"
+                ]
+              },
+              "current_value": {},
+              "rationale": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "config_path",
+              "action",
+              "suggested_direction",
+              "current_value",
+              "rationale"
+            ]
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "target_config",
+        "status",
+        "urgency",
+        "reasons",
+        "proposed_changes"
+      ]
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "generated_at",
+    "status",
+    "latest_readiness_status",
+    "learning_priorities",
+    "source_inputs",
+    "counterfactual_replay_summary",
+    "scoring_config_patch",
+    "decision_review_policy_patch",
+    "notes"
+  ]
+}

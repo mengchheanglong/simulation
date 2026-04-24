@@ -1,0 +1,131 @@
+{
+  "schema_version": "sim.v0.mission_control.decision_summary.1",
+  "simulation_id": "sim_minimal_branch_compare_001",
+  "evaluated_at": "2026-04-23T09:31:29.608456+00:00",
+  "lineage": {
+    "source_packet_lineage_id": "lineage.packet.sim_minimal_branch_compare_001",
+    "result_lineage_id": "lineage.packet.sim_minimal_branch_compare_001.result"
+  },
+  "favored_scenario_id": "scenario_service_probe",
+  "ranking": [
+    "scenario_service_probe",
+    "scenario_tool_probe"
+  ],
+  "decision_summary": {
+    "recommended_path": "scenario_service_probe",
+    "main_reason": "scenario_service_probe leads because Time to Signal is its strongest weighted advantage under the declared scoring framework.",
+    "overall_confidence": 0.5983,
+    "confidence_label": "low"
+  },
+  "decision_anchors": {
+    "strongest_criterion": {
+      "criterion_id": "time_to_signal",
+      "criterion_label": "Time to Signal",
+      "weighted_value": 1.6998,
+      "rationale": "Time-to-signal is estimated from plan words plus copied-state coordination friction and delay pressure."
+    },
+    "watch_criterion": {
+      "criterion_id": "operator_load",
+      "criterion_label": "Operator Load",
+      "value": 2.65,
+      "rationale": "Operator-load score is the inverse of expected attention and coordination burden."
+    }
+  },
+  "role_interaction": {
+    "primary_roles": [
+      "researcher",
+      "tester",
+      "strategist"
+    ],
+    "constrained_roles": [],
+    "coordination_cost": 4.4,
+    "throughput_pressure": 2.5,
+    "review_bottleneck": "No dominant review bottleneck is projected from the copied org-state slice."
+  },
+  "environment_assessment": {
+    "primary_factors": [],
+    "external_pressure_score": 3.5,
+    "delay_risk_score": 4.3,
+    "market_signal_clarity": 6.65,
+    "uncertainty_penalty": 0.35
+  },
+  "external_actor_assessment": null,
+  "weighted_score_range": {
+    "low": 5.739,
+    "expected": 6.339,
+    "high": 6.939,
+    "label": "tight"
+  },
+  "projected_signal_window": {
+    "low": 19.3,
+    "expected": 29.7,
+    "high": 30.0,
+    "unit": "days",
+    "label": "moderate"
+  },
+  "phase_adaptation_overview": {
+    "applied_phase_count": 2,
+    "capped_phase_count": 0,
+    "queued_adjustments": [
+      {
+        "source_step_id": "scenario_service_probe.step_1",
+        "selected_branch_kind": "early_signal",
+        "adaptation_status": "applied",
+        "progress_delta": 0.3696,
+        "risk_delta": -0.1923,
+        "confidence_delta": 0.0225,
+        "selection_rationale": "Signal-positive adaptation is selected to convert early evidence into focused momentum."
+      },
+      {
+        "source_step_id": "scenario_service_probe.step_2",
+        "selected_branch_kind": "early_signal",
+        "adaptation_status": "applied",
+        "progress_delta": 0.3696,
+        "risk_delta": -0.1923,
+        "confidence_delta": 0.0225,
+        "selection_rationale": "Signal-positive adaptation is selected to convert early evidence into focused momentum."
+      }
+    ]
+  },
+  "branch_watchpoints": [
+    {
+      "step_id": "scenario_service_probe.step_3",
+      "phase_index": 3,
+      "step_label": "Record what buyers actually ask for",
+      "branch_kind": "assumption_failure",
+      "trigger": "If 'Buyers will respond to a narrow high-touch offer before a product exists.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+      "projected_risk": 3.6154,
+      "projected_confidence": 0.6608,
+      "recommended_adjustment": "Re-open assumption review and run one narrower evidence loop before advancing."
+    },
+    {
+      "step_id": "scenario_service_probe.step_2",
+      "phase_index": 2,
+      "step_label": "Offer one narrow manual service",
+      "branch_kind": "assumption_failure",
+      "trigger": "If 'Buyers will respond to a narrow high-touch offer before a product exists.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+      "projected_risk": 3.5327,
+      "projected_confidence": 0.5893,
+      "recommended_adjustment": "Reduce delivery breadth and retest willingness-to-pay before scaling the offer."
+    },
+    {
+      "step_id": "scenario_service_probe.step_1",
+      "phase_index": 1,
+      "step_label": "Interview likely buyers",
+      "branch_kind": "assumption_failure",
+      "trigger": "If 'Buyers will respond to a narrow high-touch offer before a product exists.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+      "projected_risk": 3.2,
+      "projected_confidence": 0.5479,
+      "recommended_adjustment": "Re-open assumption review and run one narrower evidence loop before advancing."
+    }
+  ],
+  "missing_information": [
+    "Evidence for 'Buyers will respond to a narrow high-touch offer before a product exists.' could materially change the ranking.",
+    "Evidence for 'A thin prototype can create a useful demand signal without a full product build.' could materially change the ranking."
+  ],
+  "recommended_validation_step": {
+    "name": "Validate Service Probe weakest assumption",
+    "description": "Run a narrow buyer-conversation and paid-offer test against the favored scenario's core assumption.",
+    "why_this_next": "This next step reduces uncertainty around 'Buyers will respond to a narrow high-touch offer before a product exists.', which remains decision-critical."
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "schema_version": "sim.v0.mission_control.risk_review.1",
+  "simulation_id": "sim_branch_compare_001",
+  "evaluated_at": "2026-04-21T10:00:00+07:00",
+  "lineage": {
+    "source_packet_lineage_id": "lineage.packet.sim_branch_compare_001",
+    "result_lineage_id": "lineage.packet.sim_branch_compare_001.result"
+  },
+  "confidence_band": {
+    "low": 0.417,
+    "high": 0.5553,
+    "overall_confidence": 0.4839,
+    "label": "low"
+  },
+  "scenario_risk_reviews": [
+    {
+      "scenario_id": "scenario_mixed_mode",
+      "weighted_score": 5.6777,
+      "scenario_confidence": 0.4794,
+      "primary_roles": [
+        "researcher",
+        "builder",
+        "operator"
+      ],
+      "constrained_roles": [
+        "builder",
+        "operator"
+      ],
+      "coordination_cost": 7.65,
+      "throughput_pressure": 7.3,
+      "review_bottleneck": "Operator is a likely review bottleneck under the copied-state load projection.",
+      "primary_factors": [
+        "env_market_noise",
+        "env_review_delay",
+        "env_budget_constraint"
+      ],
+      "external_pressure_score": 4.6333,
+      "delay_risk_score": 7.05,
+      "primary_external_actors": [],
+      "competition_pressure": 0.0,
+      "adoption_friction": 0.0,
+      "ecosystem_volatility": 0.0,
+      "actor_responses": [],
+      "interaction_kinds": [],
+      "relationship_edge_count": 0,
+      "support_edge_count": 0,
+      "pressure_edge_count": 0,
+      "highest_centrality_actor_ids": [],
+      "projected_signal_window": {
+        "low": 23.2,
+        "expected": 35.7,
+        "high": 48.2,
+        "unit": "days",
+        "label": "moderate"
+      },
+      "breaks_first": [
+        "Cross-role coordination breaks first if decisions stack up."
+      ],
+      "uncertainties": [
+        "Uncertainty remains high around: A mixed path will not create too much coordination drag for the operator.",
+        "Uncertainty remains high around: Service insights will translate cleanly into one reusable automation step."
+      ],
+      "lock_in_risks": [
+        "Major lock-in signals are limited in the current scenario description."
+      ],
+      "operator_attention_dependencies": [
+        "The scenario needs frequent operator review to stay on track.",
+        "Operator is a likely review bottleneck under the copied-state load projection."
+      ],
+      "fragile_points": [
+        "Assumption 'A mixed path will not create too much coordination drag for the operator.' is fragile due to high sensitivity.",
+        "Role throughput is fragile because constrained copied-state roles could slow the scenario."
+      ],
+      "bottlenecks": [
+        "limited operator attention",
+        "unclear go-to-market signal",
+        "Coordination overhead may slow decision-to-action loops."
+      ]
+    },
+    {
+      "scenario_id": "scenario_service_first",
+      "weighted_score": 4.4091,
+      "scenario_confidence": 0.5553,
+      "primary_roles": [
+        "strategist",
+        "researcher",
+        "operator"
+      ],
+      "constrained_roles": [
+        "operator"
+      ],
+      "coordination_cost": 7.1,
+      "throughput_pressure": 5.15,
+      "review_bottleneck": "Operator is a likely review bottleneck under the copied-state load projection.",
+      "primary_factors": [
+        "env_market_noise",
+        "env_review_delay"
+      ],
+      "external_pressure_score": 4.95,
+      "delay_risk_score": 5.05,
+      "primary_external_actors": [],
+      "competition_pressure": 0.0,
+      "adoption_friction": 0.0,
+      "ecosystem_volatility": 0.0,
+      "actor_responses": [],
+      "interaction_kinds": [],
+      "relationship_edge_count": 0,
+      "support_edge_count": 0,
+      "pressure_edge_count": 0,
+      "highest_centrality_actor_ids": [],
+      "projected_signal_window": {
+        "low": 21.55,
+        "expected": 33.15,
+        "high": 44.75,
+        "unit": "days",
+        "label": "moderate"
+      },
+      "breaks_first": [
+        "Operator throughput breaks first under sustained review pressure."
+      ],
+      "uncertainties": [
+        "Uncertainty remains high around: Prospects will pay for a narrow high-touch offer before a product exists."
+      ],
+      "lock_in_risks": [
+        "The plan contains platform/build choices that could reduce pivot speed."
+      ],
+      "operator_attention_dependencies": [
+        "The scenario needs frequent operator review to stay on track.",
+        "Operator is a likely review bottleneck under the copied-state load projection."
+      ],
+      "fragile_points": [
+        "Assumption 'Prospects will pay for a narrow high-touch offer before a product exists.' is fragile due to high sensitivity.",
+        "Role throughput is fragile because constrained copied-state roles could slow the scenario."
+      ],
+      "bottlenecks": [
+        "limited operator attention",
+        "unclear go-to-market signal",
+        "Operator attention is a likely gating bottleneck."
+      ]
+    },
+    {
+      "scenario_id": "scenario_tool_first",
+      "weighted_score": 3.9984,
+      "scenario_confidence": 0.417,
+      "primary_roles": [
+        "builder",
+        "tester",
+        "operator"
+      ],
+      "constrained_roles": [
+        "builder",
+        "tester",
+        "operator"
+      ],
+      "coordination_cost": 7.0,
+      "throughput_pressure": 8.55,
+      "review_bottleneck": "Tester is a likely review bottleneck under the copied-state load projection.",
+      "primary_factors": [
+        "env_review_delay",
+        "env_budget_constraint"
+      ],
+      "external_pressure_score": 4.65,
+      "delay_risk_score": 6.15,
+      "primary_external_actors": [],
+      "competition_pressure": 0.0,
+      "adoption_friction": 0.0,
+      "ecosystem_volatility": 0.0,
+      "actor_responses": [],
+      "interaction_kinds": [],
+      "relationship_edge_count": 0,
+      "support_edge_count": 0,
+      "pressure_edge_count": 0,
+      "highest_centrality_actor_ids": [],
+      "projected_signal_window": {
+        "low": 22.2,
+        "expected": 34.15,
+        "high": 46.1,
+        "unit": "days",
+        "label": "moderate"
+      },
+      "breaks_first": [
+        "Operator throughput breaks first under sustained review pressure.",
+        "Cross-role coordination breaks first if decisions stack up.",
+        "Budget runway breaks first if signal takes longer than expected."
+      ],
+      "uncertainties": [
+        "Uncertainty remains high around: Users will adopt a prototype before receiving high-touch service support.",
+        "Uncertainty remains high around: The team can build a useful prototype quickly enough to preserve runway."
+      ],
+      "lock_in_risks": [
+        "The plan contains platform/build choices that could reduce pivot speed."
+      ],
+      "operator_attention_dependencies": [
+        "The scenario needs frequent operator review to stay on track.",
+        "Tester is a likely review bottleneck under the copied-state load projection."
+      ],
+      "fragile_points": [
+        "Assumption 'Users will adopt a prototype before receiving high-touch service support.' is fragile due to high sensitivity.",
+        "Assumption 'The team can build a useful prototype quickly enough to preserve runway.' is fragile due to high sensitivity.",
+        "Role throughput is fragile because constrained copied-state roles could slow the scenario."
+      ],
+      "bottlenecks": [
+        "limited operator attention",
+        "unclear go-to-market signal"
+      ]
+    }
+  ],
+  "global_watchpoints": [
+    "The favored scenario still rests on moderate confidence assumptions.",
+    "scenario_mixed_mode confidence is 0.48.",
+    "scenario_service_first confidence is 0.56.",
+    "scenario_tool_first confidence is 0.42."
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "keywords": {
+    "fast_signal": [
+      "interview",
+      "manual",
+      "offer",
+      "pilot",
+      "prototype",
+      "research",
+      "service",
+      "test",
+      "validate"
+    ],
+    "slow_signal": [
+      "automation",
+      "build",
+      "infrastructure",
+      "platform",
+      "product",
+      "tool"
+    ],
+    "leverage": [
+      "automation",
+      "platform",
+      "product",
+      "repeatable",
+      "scale",
+      "system",
+      "tool"
+    ],
+    "learning": [
+      "experiment",
+      "feedback",
+      "interview",
+      "pilot",
+      "research",
+      "test",
+      "validate"
+    ],
+    "reversible": [
+      "experiment",
+      "manual",
+      "narrow",
+      "pilot",
+      "prototype",
+      "service"
+    ],
+    "lock_in": [
+      "automation",
+      "broad",
+      "hire",
+      "infrastructure",
+      "platform",
+      "product"
+    ]
+  },
+  "burdens": {
+    "resource_burden": {
+      "low": 2.0,
+      "medium": 5.0,
+      "high": 8.0
+    },
+    "default_burden": 5.0
+  },
+  "review_pressure": {
+    "operator_load_penalty": {
+      "low": 0.0,
+      "medium": 0.6,
+      "high": 1.4
+    },
+    "scenario_confidence_penalty": {
+      "low": 0.0,
+      "medium": 0.04,
+      "high": 0.08
+    },
+    "default_operator_load_penalty": 0.8,
+    "default_scenario_confidence_penalty": 0.05
+  },
+  "role_model": {
+    "load_rank": {
+      "low": 1.0,
+      "medium": 2.0,
+      "high": 3.0
+    },
+    "coordination_mode_penalty": {
+      "independent": 0.2,
+      "collaborative": 0.7,
+      "review_heavy": 1.1
+    },
+    "review_pressure_throughput_penalty": {
+      "low": 0.0,
+      "medium": 0.5,
+      "high": 1.0
+    },
+    "default_role_confidence": 0.65,
+    "default_review_pressure_throughput_penalty": 0.6
+  },
+  "environment_model": {
+    "impact_rank": {
+      "low": 1.0,
+      "medium": 2.0,
+      "high": 3.0
+    },
+    "category_pressure_bias": {
+      "market": 1.3,
+      "timing": 1.1,
+      "resource": 1.0,
+      "domain": 1.2
+    },
+    "delay_keywords": [
+      "approval",
+      "delay",
+      "manual",
+      "review",
+      "service",
+      "wait"
+    ],
+    "market_keywords": [
+      "adopt",
+      "buyer",
+      "customer",
+      "demand",
+      "market",
+      "offer",
+      "signal"
+    ],
+    "uncertainty_keywords": [
+      "explore",
+      "research",
+      "test",
+      "uncertain",
+      "unknown"
+    ],
+    "default_factor_confidence": 0.65
+  },
+  "external_actor_model": {
+    "level_rank": {
+      "low": 1.0,
+      "medium": 2.0,
+      "high": 3.0
+    },
+    "stance_relevance_bias": {
+      "supportive": 0.4,
+      "neutral": 0.0,
+      "competitive": 0.7,
+      "constraining": 0.0
+    },
+    "actor_type_keywords": {
+      "competitor": [
+        "automation",
+        "platform",
+        "product",
+        "tool"
+      ],
+      "buyer_group": [
+        "buyer",
+        "market",
+        "offer",
+        "pilot",
+        "service"
+      ],
+      "partner": [
+        "distribution",
+        "integrate",
+        "repeatable",
+        "tool"
+      ],
+      "regulator": [
+        "approval",
+        "data",
+        "platform",
+        "workflow"
+      ],
+      "platform": [
+        "automation",
+        "platform",
+        "tool"
+      ]
+    },
+    "actor_type_relevance_bias": {
+      "competitor": 2.2,
+      "buyer_group": 2.0,
+      "partner": 1.5,
+      "regulator": 1.6,
+      "platform": 1.7
+    },
+    "actor_selection_limit": 3,
+    "competitive_pressure_weights": {
+      "influence": 1.2,
+      "responsiveness": 0.6
+    },
+    "constraining_friction_weights": {
+      "influence": 1.1,
+      "responsiveness": 0.7
+    },
+    "supportive_ecosystem_weights": {
+      "influence": 1.1,
+      "responsiveness": 0.6
+    },
+    "neutral_friction_influence_multiplier": 0.2,
+    "actor_type_pressure_bonus": {
+      "platform": 0.3
+    },
+    "actor_type_friction_bonus": {
+      "regulator": 0.5
+    },
+    "actor_type_support_bonus": {
+      "partner": 0.4
+    },
+    "scenario_text_pressure_bonus": {
+      "service_or_offer_adoption_friction": 0.4,
+      "tool_like_competition_pressure": 0.6,
+      "research_like_ecosystem_support": 0.3
+    },
+    "response_intensity_influence_weight": 2.0,
+    "response_intensity_responsiveness_weight": 1.2,
+    "response_kind_intensity_offsets": {
+      "accelerate_competition": 0.0,
+      "copy_positioning": -1.0,
+      "demand_proof": -0.6,
+      "open_distribution": -0.4,
+      "watch_and_wait": -1.5
+    },
+    "response_effect_aggregate_multiplier": 0.08,
+    "interaction_cycle_count": 2,
+    "interaction_kind_multipliers": {
+      "competitive_countermove": 1.1,
+      "partner_alignment": 0.95,
+      "proof_pressure": 1.0,
+      "signal_amplification": 0.9,
+      "watcher_follow_on": 0.75
+    },
+    "interaction_effect_multipliers": {
+      "pressure_to_competition": 0.05,
+      "constraint_to_adoption": 0.05,
+      "support_to_ecosystem": 0.05
+    },
+    "interaction_volatility_multiplier": 0.85,
+    "interaction_carryover_multiplier": 0.2,
+    "interaction_prior_volatility_weight": 0.08,
+    "interaction_cycle_decay": 0.2
+  },
+  "weights": {
+    "progress_base_confidence": 0.35,
+    "progress_learning": 0.2,
+    "progress_speed": 0.2,
+    "progress_leverage": 0.15,
+    "progress_risk_exposure": 0.1,
+    "base_confidence_multiplier": 10.0,
+    "learning_high_sensitivity_bonus": 0.4,
+    "leverage_cash_penalty": 0.15,
+    "reversibility_cash_penalty": 0.15,
+    "time_to_signal_coordination_penalty": 0.2,
+    "time_to_signal_fast_bonus": 0.9,
+    "time_to_signal_slow_penalty": 0.85,
+    "operator_coordination_multiplier": 0.35,
+    "risk_high_sensitivity_penalty": 1.2,
+    "risk_medium_sensitivity_penalty": 0.7,
+    "risk_low_sensitivity_penalty": 0.3,
+    "risk_burden_penalty": 0.7,
+    "progress_role_throughput_penalty": 0.18,
+    "time_to_signal_role_coordination_penalty": 0.12,
+    "operator_load_role_review_penalty": 0.2,
+    "risk_role_constraint_penalty": 0.35,
+    "scenario_confidence_role_penalty": 0.025
+  },
+  "thresholds": {
+    "high_burden_threshold": 7.0,
+    "dependency_threshold": 6.0,
+    "low_assumption_confidence_threshold": 0.65,
+    "favored_confidence_note_threshold": 0.7,
+    "ranking_closeness_threshold": 0.75,
+    "comparison_missing_info_threshold": 0.75,
+    "reversibility_watch_threshold": 5.0,
+    "scenario_confidence_floor": 0.05,
+    "scenario_confidence_ceiling": 0.95
+  },
+  "bases": {
+    "time_to_signal": 5.0,
+    "learning_value": 4.5,
+    "long_term_leverage": 4.0,
+    "reversibility": 5.0
+  }
+}

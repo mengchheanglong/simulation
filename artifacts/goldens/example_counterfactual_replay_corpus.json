@@ -1,0 +1,45 @@
+{
+  "schema_version": "sim.v0.counterfactual_replay_corpus.1",
+  "generated_at": "2026-05-20T11:05:00+07:00",
+  "corpus_summary": {
+    "case_count": 2,
+    "favored_path_change_count": 1,
+    "actor_enabled_case_count": 1
+  },
+  "replay_cases": [
+    {
+      "case_id": "replay_favored_path_shift",
+      "baseline_simulation_id": "sim_branch_compare_001",
+      "latest_simulation_id": "sim_branch_compare_002",
+      "baseline_favored_scenario_id": "scenario_mixed_mode",
+      "latest_favored_scenario_id": "scenario_service_first",
+      "favored_path_changed": true,
+      "confidence_delta": 0.1272,
+      "changed_sections": [
+        "favored_path",
+        "confidence",
+        "recommendation",
+        "assumptions",
+        "risk",
+        "missing_information",
+        "calibration",
+        "external_actors"
+      ],
+      "learning_priority": "Review favored-path sensitivity to market-proof assumptions."
+    },
+    {
+      "case_id": "replay_external_actor_surface_gain",
+      "baseline_simulation_id": "sim_branch_compare_001",
+      "latest_simulation_id": "sim_branch_compare_002",
+      "baseline_favored_scenario_id": "scenario_mixed_mode",
+      "latest_favored_scenario_id": "scenario_service_first",
+      "favored_path_changed": false,
+      "confidence_delta": 0.0,
+      "changed_sections": [
+        "external_actors",
+        "recommendation"
+      ],
+      "learning_priority": "Track when copied-state actor pressure changes recommendation framing."
+    }
+  ]
+}

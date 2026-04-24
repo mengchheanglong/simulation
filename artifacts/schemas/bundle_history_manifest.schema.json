@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BundleHistoryManifest",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "inputs": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "bundle_paths": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "bundle_count": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "bundle_paths",
+        "bundle_count"
+      ]
+    },
+    "outputs": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "mission_control_history_view_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bundle_history_manifest_path": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "mission_control_history_view_path",
+        "bundle_history_manifest_path"
+      ]
+    },
+    "history_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "latest_simulation_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "latest_favored_scenario_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "confidence_average": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "runs_with_external_actor_assessment": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "top_trend_sections": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "latest_simulation_id",
+        "latest_favored_scenario_id",
+        "confidence_average",
+        "runs_with_external_actor_assessment",
+        "top_trend_sections"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "generated_at",
+    "inputs",
+    "outputs",
+    "history_summary"
+  ]
+}

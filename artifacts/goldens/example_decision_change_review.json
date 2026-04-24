@@ -1,0 +1,295 @@
+{
+  "schema_version": "sim.v0.decision_change_review.1",
+  "generated_at": "2026-05-20T11:05:00+07:00",
+  "baseline_simulation_id": "sim_branch_compare_001",
+  "latest_simulation_id": "sim_branch_compare_002",
+  "policy_reference": {
+    "policy_id": "decision_review_policy_default",
+    "policy_version": "sim.v0.decision_review_policy.1",
+    "source_kind": "embedded_default",
+    "source_ref": null
+  },
+  "favored_path_changed": true,
+  "overall_change_severity": "high",
+  "operator_posture": "reconsider_favored_path",
+  "baseline_primary_brief": {
+    "schema_version": "sim.v0.operator_brief.1",
+    "simulation_id": "sim_branch_compare_001",
+    "simulator_version": "sim-layer.v0.1.0",
+    "evaluated_at": "2026-04-21T10:00:00+07:00",
+    "lineage": {
+      "source_packet_lineage_id": "lineage.packet.sim_branch_compare_001",
+      "result_lineage_id": "lineage.packet.sim_branch_compare_001.result"
+    },
+    "brief": {
+      "decision_question": "Which path should we test next to get a credible market signal without overloading the operator?",
+      "goal_statement": "Validate a sustainable research-driven business path.",
+      "time_horizon": "90d",
+      "recommended_path": "scenario_mixed_mode",
+      "recommended_path_label": "Mixed Mode",
+      "why_it_wins": "scenario_mixed_mode leads because Learning Value is its strongest weighted advantage under the declared scoring framework.",
+      "overall_confidence": 0.4839,
+      "confidence_label": "low",
+      "confidence_caveats": [
+        "The favored scenario still rests on moderate confidence assumptions.",
+        "scenario_mixed_mode confidence is 0.48.",
+        "scenario_service_first confidence is 0.56."
+      ],
+      "top_decision_assumptions": [
+        {
+          "assumption_id": "c1",
+          "scope": "scenario",
+          "scenario_id": "scenario_mixed_mode",
+          "statement": "A mixed path will not create too much coordination drag for the operator.",
+          "confidence": 0.55,
+          "sensitivity": "high",
+          "source_type": null
+        },
+        {
+          "assumption_id": "shared_2",
+          "scope": "shared",
+          "scenario_id": null,
+          "statement": "Operator attention will remain the main limiting factor over the next 90 days.",
+          "confidence": 0.78,
+          "sensitivity": "high",
+          "source_type": "historical_run"
+        },
+        {
+          "assumption_id": "c2",
+          "scope": "scenario",
+          "scenario_id": "scenario_mixed_mode",
+          "statement": "Service insights will translate cleanly into one reusable automation step.",
+          "confidence": 0.64,
+          "sensitivity": "medium",
+          "source_type": "historical_run"
+        }
+      ],
+      "top_watchpoints": [
+        {
+          "step_label": "Prototype one repeatable internal tool from the service workflow",
+          "trigger": "If 'A mixed path will not create too much coordination drag for the operator.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+          "projected_risk": 4.9813,
+          "recommended_adjustment": "Reduce delivery breadth and retest willingness-to-pay before scaling the offer."
+        },
+        {
+          "step_label": "Pilot a narrow manual service",
+          "trigger": "If 'A mixed path will not create too much coordination drag for the operator.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+          "projected_risk": 4.5793,
+          "recommended_adjustment": "Reduce delivery breadth and retest willingness-to-pay before scaling the offer."
+        },
+        {
+          "step_label": "Run research interviews",
+          "trigger": "If 'A mixed path will not create too much coordination drag for the operator.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+          "projected_risk": 4.1773,
+          "recommended_adjustment": "Re-open assumption review and run one narrower evidence loop before advancing."
+        }
+      ],
+      "missing_information": [
+        "Evidence for 'Prospects will pay for a narrow high-touch offer before a product exists.' could materially change the ranking.",
+        "Evidence for 'Users will adopt a prototype before receiving high-touch service support.' could materially change the ranking.",
+        "Evidence for 'The team can build a useful prototype quickly enough to preserve runway.' could materially change the ranking."
+      ],
+      "decision_reversal_signals": [
+        "Evidence for 'Prospects will pay for a narrow high-touch offer before a product exists.' could materially change the ranking.",
+        "Evidence for 'Users will adopt a prototype before receiving high-touch service support.' could materially change the ranking.",
+        "Evidence for 'The team can build a useful prototype quickly enough to preserve runway.' could materially change the ranking."
+      ],
+      "recommended_validation_step": {
+        "name": "Validate Mixed Mode weakest assumption",
+        "description": "Run a narrow buyer-conversation and paid-offer test against the favored scenario's core assumption.",
+        "why_this_next": "This next step reduces uncertainty around 'A mixed path will not create too much coordination drag for the operator.', which remains decision-critical."
+      },
+      "drilldown_artifacts": [
+        "decision_summary.json",
+        "risk_review.json",
+        "mission_control_bundle.json"
+      ]
+    }
+  },
+  "latest_primary_brief": {
+    "schema_version": "sim.v0.operator_brief.1",
+    "simulation_id": "sim_branch_compare_002",
+    "simulator_version": "sim-layer.v0.1.0",
+    "evaluated_at": "2026-04-22T10:00:00+07:00",
+    "lineage": {
+      "source_packet_lineage_id": "lineage.packet.sim_branch_compare_002",
+      "result_lineage_id": "lineage.packet.sim_branch_compare_002.result"
+    },
+    "brief": {
+      "decision_question": "Which path should we test next to get a credible market signal without overloading the operator?",
+      "goal_statement": "Validate a sustainable research-driven business path.",
+      "time_horizon": "90d",
+      "recommended_path": "scenario_service_first",
+      "recommended_path_label": "Service-First",
+      "why_it_wins": "scenario_service_first leads because Learning Value is its strongest weighted advantage under the declared scoring framework.",
+      "overall_confidence": 0.6111,
+      "confidence_label": "medium",
+      "confidence_caveats": [
+        "The favored scenario still rests on moderate confidence assumptions.",
+        "The top-two scenarios are close enough that a small evidence update could change the ranking."
+      ],
+      "top_decision_assumptions": [
+        {
+          "assumption_id": "c1",
+          "scope": "scenario",
+          "scenario_id": "scenario_mixed_mode",
+          "statement": "A mixed path will not create too much coordination drag for the operator.",
+          "confidence": 0.55,
+          "sensitivity": "high",
+          "source_type": null
+        },
+        {
+          "assumption_id": "shared_2",
+          "scope": "shared",
+          "scenario_id": null,
+          "statement": "Operator attention will remain the main limiting factor over the next 90 days.",
+          "confidence": 0.78,
+          "sensitivity": "high",
+          "source_type": "historical_run"
+        },
+        {
+          "assumption_id": "c2",
+          "scope": "scenario",
+          "scenario_id": "scenario_mixed_mode",
+          "statement": "Service insights will translate cleanly into one reusable automation step.",
+          "confidence": 0.64,
+          "sensitivity": "medium",
+          "source_type": "historical_run"
+        }
+      ],
+      "top_watchpoints": [
+        {
+          "step_label": "Prototype one repeatable internal tool from the service workflow",
+          "trigger": "If 'A mixed path will not create too much coordination drag for the operator.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+          "projected_risk": 4.9813,
+          "recommended_adjustment": "Reduce delivery breadth and retest willingness-to-pay before scaling the offer."
+        },
+        {
+          "step_label": "Pilot a narrow manual service",
+          "trigger": "If 'A mixed path will not create too much coordination drag for the operator.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+          "projected_risk": 4.5793,
+          "recommended_adjustment": "Reduce delivery breadth and retest willingness-to-pay before scaling the offer."
+        },
+        {
+          "step_label": "Run research interviews",
+          "trigger": "If 'A mixed path will not create too much coordination drag for the operator.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+          "projected_risk": 4.1773,
+          "recommended_adjustment": "Re-open assumption review and run one narrower evidence loop before advancing."
+        }
+      ],
+      "missing_information": [
+        "Evidence for 'Prospects will pay for a narrow high-touch offer before a product exists.' could materially change the ranking.",
+        "Evidence for 'A narrow service offer can convert without brand trust.' could materially change the ranking.",
+        "Evidence for 'A mixed path will not create too much coordination drag for the operator.' could materially change the ranking."
+      ],
+      "decision_reversal_signals": [
+        "Evidence for 'Prospects will pay for a narrow high-touch offer before a product exists.' could materially change the ranking.",
+        "Evidence for 'A narrow service offer can convert without brand trust.' could materially change the ranking.",
+        "Evidence for 'A mixed path will not create too much coordination drag for the operator.' could materially change the ranking."
+      ],
+      "recommended_validation_step": {
+        "name": "Validate Service-First weakest assumption",
+        "description": "Run a narrow paid-offer test for the service-first path before expanding delivery.",
+        "why_this_next": "This next step reduces uncertainty around whether a constrained service offer converts early demand."
+      },
+      "drilldown_artifacts": [
+        "decision_summary.json",
+        "risk_review.json",
+        "mission_control_bundle.json"
+      ]
+    }
+  },
+  "changed_categories": [
+    "favored_path",
+    "confidence",
+    "recommendation",
+    "assumptions",
+    "risk",
+    "missing_information",
+    "calibration",
+    "external_actors"
+  ],
+  "review_focus": [
+    "risk",
+    "recommendation",
+    "favored_path",
+    "external_actors",
+    "confidence",
+    "missing_information",
+    "calibration",
+    "assumptions"
+  ],
+  "baseline_snapshot": {
+    "favored_scenario_id": "scenario_mixed_mode",
+    "overall_confidence": 0.4839,
+    "recommendation_name": "Validate Mixed Mode weakest assumption"
+  },
+  "latest_snapshot": {
+    "favored_scenario_id": "scenario_service_first",
+    "overall_confidence": 0.6111,
+    "recommendation_name": "Validate Service-First weakest assumption"
+  },
+  "history_context": {
+    "bundle_count": 2,
+    "confidence_average": 0.5475,
+    "latest_top_assumption_ids": [
+      "shared_2",
+      "a1",
+      "b1"
+    ],
+    "latest_favored_actor_ids": [
+      "actor_buyer_segment_ops",
+      "actor_partner_channel"
+    ]
+  },
+  "material_changes": [
+    {
+      "category": "favored_path",
+      "changed": true,
+      "severity": "high",
+      "summary": "Favored path changed from scenario_mixed_mode to scenario_service_first."
+    },
+    {
+      "category": "confidence",
+      "changed": true,
+      "severity": "high",
+      "summary": "Confidence moved by +0.1272 from 0.4839 to 0.6111."
+    },
+    {
+      "category": "recommendation",
+      "changed": true,
+      "severity": "high",
+      "summary": "Recommended validation step changed across: name, description, why_this_next."
+    },
+    {
+      "category": "assumptions",
+      "changed": true,
+      "severity": "medium",
+      "summary": "High-sensitivity assumptions changed by 1 additions, 0 removals, and 2 confidence shifts."
+    },
+    {
+      "category": "risk",
+      "changed": true,
+      "severity": "high",
+      "summary": "Risk surface changed; highest-risk scenario is now scenario_tool_first."
+    },
+    {
+      "category": "missing_information",
+      "changed": true,
+      "severity": "medium",
+      "summary": "Missing-information list changed by 1 additions and 2 removals."
+    },
+    {
+      "category": "calibration",
+      "changed": true,
+      "severity": "medium",
+      "summary": "Observed calibration record count moved by -2."
+    },
+    {
+      "category": "external_actors",
+      "changed": true,
+      "severity": "high",
+      "summary": "External actor surface changed by 3 actor-count delta; largest favored-path metric shift is 4.9000."
+    }
+  ]
+}

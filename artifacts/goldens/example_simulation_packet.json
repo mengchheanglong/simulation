@@ -1,0 +1,381 @@
+{
+  "schema_version": "sim.v0.packet.1",
+  "simulation_id": "sim_branch_compare_001",
+  "decision_question": "Which path should we test next to get a credible market signal without overloading the operator?",
+  "goal": {
+    "goal_id": "goal_001",
+    "goal_statement": "Validate a sustainable research-driven business path.",
+    "why_now": "The team needs a near-term path with fast learning and controlled burn.",
+    "constraints": [
+      "No live hiring in the next 90 days",
+      "Operator bandwidth is limited"
+    ],
+    "success_criteria": [
+      "Obtain a reliable market signal",
+      "Preserve reversibility",
+      "Avoid operator overload"
+    ],
+    "time_horizon": "90d",
+    "adoption_target": null,
+    "goal_owner": "Directive Kernel",
+    "source_ref": null
+  },
+  "kernel_snapshot": {
+    "snapshot_id": "ksnap_001",
+    "captured_at": "2026-04-21T09:30:00+07:00",
+    "copied_state_source": "directive_kernel_snapshot",
+    "system_status_summary": "Research is strong, product throughput is constrained, operator review time is scarce.",
+    "org_state": {
+      "roles": [
+        "strategist",
+        "researcher",
+        "builder",
+        "operator"
+      ],
+      "coordination_notes": [
+        "Builder work waits on operator review",
+        "Research produces more options than the team can test"
+      ]
+    },
+    "active_capabilities": [
+      "customer_research",
+      "rapid_prototyping",
+      "decision_review"
+    ],
+    "current_bottlenecks": [
+      "limited operator attention",
+      "unclear go-to-market signal"
+    ],
+    "review_pressure": "high",
+    "candidate_plan_refs": [
+      "scenario_service_first",
+      "scenario_tool_first",
+      "scenario_mixed_mode"
+    ],
+    "role_projections": [
+      {
+        "role_id": "strategist",
+        "role_label": "Strategist",
+        "responsibility": "Frames offers and prioritizes path choices.",
+        "current_load": "medium",
+        "capacity": "high",
+        "coordination_mode": "collaborative",
+        "review_authority": false,
+        "confidence": 0.78
+      },
+      {
+        "role_id": "researcher",
+        "role_label": "Researcher",
+        "responsibility": "Reduces uncertainty through interviews and evidence collection.",
+        "current_load": "medium",
+        "capacity": "high",
+        "coordination_mode": "collaborative",
+        "review_authority": false,
+        "confidence": 0.82
+      },
+      {
+        "role_id": "builder",
+        "role_label": "Builder",
+        "responsibility": "Builds prototypes and repeatable tooling.",
+        "current_load": "high",
+        "capacity": "medium",
+        "coordination_mode": "independent",
+        "review_authority": false,
+        "confidence": 0.74
+      },
+      {
+        "role_id": "tester",
+        "role_label": "Tester",
+        "responsibility": "Validates risky commitments and quality assumptions.",
+        "current_load": "medium",
+        "capacity": "medium",
+        "coordination_mode": "review_heavy",
+        "review_authority": true,
+        "confidence": 0.7
+      },
+      {
+        "role_id": "operator",
+        "role_label": "Operator",
+        "responsibility": "Owns review loops and coordination decisions.",
+        "current_load": "high",
+        "capacity": "medium",
+        "coordination_mode": "review_heavy",
+        "review_authority": true,
+        "confidence": 0.8
+      }
+    ],
+    "environment_factors": [
+      {
+        "factor_id": "env_market_noise",
+        "label": "Market Signal Noise",
+        "category": "market",
+        "state": "buyer feedback is active but noisy",
+        "impact_level": "medium",
+        "confidence": 0.73,
+        "notes": [
+          "Early demand exists, but signal interpretation is still noisy."
+        ]
+      },
+      {
+        "factor_id": "env_review_delay",
+        "label": "Review Delay Pressure",
+        "category": "timing",
+        "state": "review windows are stretched by operator load",
+        "impact_level": "high",
+        "confidence": 0.81,
+        "notes": [
+          "Approval and review loops may delay action-to-signal timing."
+        ]
+      },
+      {
+        "factor_id": "env_budget_constraint",
+        "label": "Budget Constraint",
+        "category": "resource",
+        "state": "cash burn must stay controlled over the 90-day window",
+        "impact_level": "medium",
+        "confidence": 0.76,
+        "notes": [
+          "Scenarios with longer signal cycles are less forgiving."
+        ]
+      }
+    ],
+    "external_actor_projections": [],
+    "external_actor_relationships": [],
+    "source_ref": "directive_kernel.snapshot.goal_001.2026-04-21T09:30:00+07:00"
+  },
+  "scenarios": [
+    {
+      "scenario_id": "scenario_service_first",
+      "name": "Service-First",
+      "hypothesis": "Selling a constrained service will generate faster market signal and fund later product work.",
+      "plan_outline": [
+        "Interview target buyers",
+        "Offer one narrow service",
+        "Use delivery learnings to shape a repeatable tool"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "a1",
+          "statement": "Prospects will pay for a narrow high-touch offer before a product exists.",
+          "type": "market",
+          "confidence": 0.62,
+          "sensitivity": "high",
+          "source_ref": "customer_interviews_apr_2026",
+          "source_type": "interview"
+        },
+        {
+          "assumption_id": "a2",
+          "statement": "The operator can sustain delivery and learning loops for one narrow service lane.",
+          "type": "resource",
+          "confidence": 0.68,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": "operator_judgment"
+        }
+      ],
+      "time_horizon": "90d",
+      "resource_profile": {
+        "operator_load": "high",
+        "cash_requirement": "low",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [
+        "strategist",
+        "researcher",
+        "operator"
+      ],
+      "environment_focus": [
+        "env_market_noise",
+        "env_review_delay"
+      ],
+      "source_candidate_ref": "candidate_plan:service_first"
+    },
+    {
+      "scenario_id": "scenario_tool_first",
+      "name": "Tool-First",
+      "hypothesis": "A narrow automation tool will create higher long-term leverage than services if built first.",
+      "plan_outline": [
+        "Define one repeatable workflow",
+        "Build a thin-slice automation prototype",
+        "Test the prototype with a small user cohort"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "b1",
+          "statement": "Users will adopt a prototype before receiving high-touch service support.",
+          "type": "market",
+          "confidence": 0.49,
+          "sensitivity": "high",
+          "source_ref": null,
+          "source_type": "operator_judgment"
+        },
+        {
+          "assumption_id": "b2",
+          "statement": "The team can build a useful prototype quickly enough to preserve runway.",
+          "type": "timing",
+          "confidence": 0.57,
+          "sensitivity": "high",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "time_horizon": "90d",
+      "resource_profile": {
+        "operator_load": "medium",
+        "cash_requirement": "medium",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [
+        "builder",
+        "tester",
+        "operator"
+      ],
+      "environment_focus": [
+        "env_review_delay",
+        "env_budget_constraint"
+      ],
+      "source_candidate_ref": "candidate_plan:tool_first"
+    },
+    {
+      "scenario_id": "scenario_mixed_mode",
+      "name": "Mixed Mode",
+      "hypothesis": "Combining light service work with a prototype will balance signal speed and leverage.",
+      "plan_outline": [
+        "Run research interviews",
+        "Pilot a narrow manual service",
+        "Prototype one repeatable internal tool from the service workflow"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "c1",
+          "statement": "A mixed path will not create too much coordination drag for the operator.",
+          "type": "coordination",
+          "confidence": 0.55,
+          "sensitivity": "high",
+          "source_ref": null,
+          "source_type": null
+        },
+        {
+          "assumption_id": "c2",
+          "statement": "Service insights will translate cleanly into one reusable automation step.",
+          "type": "learning",
+          "confidence": 0.64,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": "historical_run"
+        }
+      ],
+      "time_horizon": "90d",
+      "resource_profile": {
+        "operator_load": "medium",
+        "cash_requirement": "low",
+        "coordination_complexity": "high"
+      },
+      "role_focus": [
+        "researcher",
+        "builder",
+        "operator"
+      ],
+      "environment_focus": [
+        "env_market_noise",
+        "env_review_delay",
+        "env_budget_constraint"
+      ],
+      "source_candidate_ref": "candidate_plan:mixed_mode"
+    }
+  ],
+  "scoring_framework": {
+    "framework_id": "default_v0",
+    "criteria": [
+      {
+        "criterion_id": "progress",
+        "label": "Expected Progress",
+        "description": "Estimated movement toward the explicit goal.",
+        "weight": 0.25,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "time_to_signal",
+        "label": "Time to Signal",
+        "description": "How quickly the scenario produces meaningful evidence.",
+        "weight": 0.2,
+        "direction": "lower_is_better"
+      },
+      {
+        "criterion_id": "learning_value",
+        "label": "Learning Value",
+        "description": "How much uncertainty the scenario can reduce.",
+        "weight": 0.2,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "reversibility",
+        "label": "Reversibility",
+        "description": "Ease of changing course after early evidence arrives.",
+        "weight": 0.1,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "operator_load",
+        "label": "Operator Load",
+        "description": "Expected attention and review burden placed on the operator.",
+        "weight": 0.15,
+        "direction": "lower_is_better"
+      },
+      {
+        "criterion_id": "risk_exposure",
+        "label": "Risk Exposure",
+        "description": "Aggregate downside and fragility exposure.",
+        "weight": 0.1,
+        "direction": "lower_is_better"
+      }
+    ],
+    "aggregation_method": "weighted_sum",
+    "confidence_method": "assumption_weighted_confidence",
+    "score_scale": {
+      "min": 0.0,
+      "max": 10.0
+    }
+  },
+  "shared_assumptions": [
+    {
+      "assumption_id": "shared_1",
+      "statement": "The current market still rewards fast learning loops over polished positioning.",
+      "type": "market",
+      "confidence": 0.7,
+      "sensitivity": "medium",
+      "source_ref": null,
+      "source_type": "operator_judgment"
+    },
+    {
+      "assumption_id": "shared_2",
+      "statement": "Operator attention will remain the main limiting factor over the next 90 days.",
+      "type": "resource",
+      "confidence": 0.78,
+      "sensitivity": "high",
+      "source_ref": null,
+      "source_type": "historical_run"
+    }
+  ],
+  "requested_by": "operator",
+  "run_metadata": {
+    "created_at": "2026-04-21T09:45:00+07:00",
+    "purpose": "branch_comparison",
+    "notes": [
+      "Initial Simulation Layer v0 packet fixture"
+    ],
+    "random_seed": null,
+    "lineage": {
+      "lineage_id": "lineage.run_metadata.sim_branch_compare_001",
+      "parent_lineage_id": "lineage.packet.sim_branch_compare_001",
+      "source_kind": "run_metadata",
+      "source_ref": "fixtures.build_example_simulation_packet"
+    }
+  },
+  "lineage": {
+    "lineage_id": "lineage.packet.sim_branch_compare_001",
+    "parent_lineage_id": null,
+    "source_kind": "simulation_packet",
+    "source_ref": "fixture:example_simulation_packet"
+  }
+}

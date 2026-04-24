@@ -1,0 +1,33 @@
+{
+  "schema_version": "sim.v0.bundle_comparison_manifest.1",
+  "generated_at": "2026-05-20T11:05:00+07:00",
+  "inputs": {
+    "bundle_paths": [
+      "artifacts/goldens/example_mission_control_bundle.json",
+      "artifacts/goldens/example_alternative_mission_control_bundle.json"
+    ],
+    "bundle_count": 2,
+    "baseline_simulation_id": "sim_branch_compare_001"
+  },
+  "outputs": {
+    "mission_control_bundle_comparison_path": "artifacts/goldens/example_mission_control_bundle_comparison.json",
+    "bundle_comparison_manifest_path": "artifacts/goldens/bundle_comparison_manifest.json"
+  },
+  "comparison_summary": {
+    "baseline_simulation_id": "sim_branch_compare_001",
+    "latest_simulation_id": "sim_branch_compare_002",
+    "favored_path_changed": true,
+    "confidence_delta_latest_vs_baseline": 0.1272,
+    "latest_high_sensitivity_assumption_count": 6,
+    "latest_external_actor_count": 3,
+    "changed_sections": [
+      "favored_scenario",
+      "assumptions",
+      "recommendation",
+      "risk",
+      "decision_anchors",
+      "missing_information",
+      "external_actors"
+    ]
+  }
+}

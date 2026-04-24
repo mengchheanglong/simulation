@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LearningRunState",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "stable",
+        "watch",
+        "review_required"
+      ]
+    },
+    "latest_readiness_status": {
+      "type": "string",
+      "enum": [
+        "ready",
+        "watch",
+        "needs_attention"
+      ]
+    },
+    "proposal_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "output_files": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "summary": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "schema_version",
+    "status",
+    "latest_readiness_status",
+    "proposal_ref",
+    "output_files",
+    "summary"
+  ]
+}

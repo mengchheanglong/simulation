@@ -1,0 +1,60 @@
+{
+  "schema_version": "sim.v0.result_report.compact.1",
+  "simulation_id": "sim_minimal_branch_compare_001",
+  "simulator_version": "sim-layer.v0.1.0",
+  "evaluated_at": "2026-04-23T09:31:29.608456+00:00",
+  "lineage": {
+    "source_packet_lineage_id": "lineage.packet.sim_minimal_branch_compare_001",
+    "result_lineage_id": "lineage.packet.sim_minimal_branch_compare_001.result"
+  },
+  "favored_scenario_id": "scenario_service_probe",
+  "ranking": [
+    "scenario_service_probe",
+    "scenario_tool_probe"
+  ],
+  "overall_confidence": 0.5983,
+  "confidence_label": "low",
+  "main_reason": "scenario_service_probe leads because Time to Signal is its strongest weighted advantage under the declared scoring framework.",
+  "recommended_validation_step": {
+    "name": "Validate Service Probe weakest assumption",
+    "description": "Run a narrow buyer-conversation and paid-offer test against the favored scenario's core assumption.",
+    "why_this_next": "This next step reduces uncertainty around 'Buyers will respond to a narrow high-touch offer before a product exists.', which remains decision-critical."
+  },
+  "favored_uncertainty_range": {
+    "low": 5.739,
+    "expected": 6.339,
+    "high": 6.939,
+    "label": "tight"
+  },
+  "favored_projected_signal_window": {
+    "low": 19.3,
+    "expected": 29.7,
+    "high": 30.0,
+    "unit": "days",
+    "label": "moderate"
+  },
+  "scenario_scoreboard": [
+    {
+      "scenario_id": "scenario_service_probe",
+      "weighted_score": 6.339,
+      "scenario_confidence": 0.6237,
+      "constrained_roles": [],
+      "primary_factors": [],
+      "primary_external_actors": [],
+      "ecosystem_volatility": 0.0,
+      "primary_actor_response_kinds": [],
+      "score_range_label": "tight"
+    },
+    {
+      "scenario_id": "scenario_tool_probe",
+      "weighted_score": 4.7617,
+      "scenario_confidence": 0.573,
+      "constrained_roles": [],
+      "primary_factors": [],
+      "primary_external_actors": [],
+      "ecosystem_volatility": 0.0,
+      "primary_actor_response_kinds": [],
+      "score_range_label": "tight"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WorldRuntimeRunState",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "simulation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "favored_scenario_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "completed"
+      ]
+    },
+    "runtime_budget": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cycle_limit": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "preparation_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "seed_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "output_files": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "summary": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "schema_version",
+    "simulation_id",
+    "favored_scenario_id",
+    "status",
+    "runtime_budget",
+    "cycle_limit",
+    "preparation_ref",
+    "seed_ref",
+    "output_files",
+    "summary"
+  ]
+}

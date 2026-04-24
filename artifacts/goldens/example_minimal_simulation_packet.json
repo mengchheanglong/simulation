@@ -1,0 +1,211 @@
+{
+  "schema_version": "sim.v0.packet.1",
+  "simulation_id": "sim_minimal_branch_compare_001",
+  "decision_question": "Which path should we test next with the least coordination overhead?",
+  "goal": {
+    "goal_id": "goal_minimal_001",
+    "goal_statement": "Choose the next path to test for an early market signal.",
+    "why_now": "The team needs a low-friction decision packet before spending more operator time.",
+    "constraints": [
+      "Keep the next step reversible",
+      "Do not overload the operator this week"
+    ],
+    "success_criteria": [
+      "Get one credible demand signal",
+      "Keep the team able to change course quickly"
+    ],
+    "time_horizon": "30d",
+    "adoption_target": null,
+    "goal_owner": null,
+    "source_ref": null
+  },
+  "kernel_snapshot": {
+    "snapshot_id": "ksnap_minimal_001",
+    "captured_at": "2026-04-21T09:30:00+07:00",
+    "copied_state_source": "directive_kernel_snapshot",
+    "system_status_summary": "The team can research and prototype, but operator time is limited.",
+    "org_state": {
+      "roles": [
+        "researcher",
+        "builder",
+        "operator"
+      ],
+      "coordination_notes": [
+        "Operator review is the main approval bottleneck."
+      ]
+    },
+    "active_capabilities": [
+      "customer_research",
+      "rapid_prototyping"
+    ],
+    "current_bottlenecks": [
+      "limited operator attention"
+    ],
+    "review_pressure": "medium",
+    "candidate_plan_refs": [
+      "scenario_service_probe",
+      "scenario_tool_probe"
+    ],
+    "role_projections": [],
+    "environment_factors": [],
+    "external_actor_projections": [],
+    "external_actor_relationships": [],
+    "source_ref": "directive_kernel.snapshot.minimal.2026-04-21T09:30:00+07:00"
+  },
+  "scenarios": [
+    {
+      "scenario_id": "scenario_service_probe",
+      "name": "Service Probe",
+      "hypothesis": "A narrow manual offer will produce the fastest credible signal.",
+      "plan_outline": [
+        "Interview likely buyers",
+        "Offer one narrow manual service",
+        "Record what buyers actually ask for"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "minimal_a1",
+          "statement": "Buyers will respond to a narrow high-touch offer before a product exists.",
+          "type": "market",
+          "confidence": 0.63,
+          "sensitivity": "high",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "time_horizon": "30d",
+      "resource_profile": {
+        "operator_load": "medium",
+        "cash_requirement": "low",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [],
+      "environment_focus": [],
+      "source_candidate_ref": "candidate_plan:service_probe"
+    },
+    {
+      "scenario_id": "scenario_tool_probe",
+      "name": "Tool Probe",
+      "hypothesis": "A lightweight prototype will show whether leverage is worth pursuing now.",
+      "plan_outline": [
+        "Pick one repeatable workflow",
+        "Build a thin prototype for that workflow",
+        "Ask a small buyer set to react to it"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "minimal_b1",
+          "statement": "A thin prototype can create a useful demand signal without a full product build.",
+          "type": "market",
+          "confidence": 0.55,
+          "sensitivity": "high",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "time_horizon": "30d",
+      "resource_profile": {
+        "operator_load": "low",
+        "cash_requirement": "medium",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [],
+      "environment_focus": [],
+      "source_candidate_ref": "candidate_plan:tool_probe"
+    }
+  ],
+  "scoring_framework": {
+    "framework_id": "default_v0",
+    "criteria": [
+      {
+        "criterion_id": "progress",
+        "label": "Expected Progress",
+        "description": "Estimated movement toward the explicit goal.",
+        "weight": 0.25,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "time_to_signal",
+        "label": "Time to Signal",
+        "description": "How quickly the scenario produces meaningful evidence.",
+        "weight": 0.2,
+        "direction": "lower_is_better"
+      },
+      {
+        "criterion_id": "learning_value",
+        "label": "Learning Value",
+        "description": "How much uncertainty the scenario can reduce.",
+        "weight": 0.2,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "reversibility",
+        "label": "Reversibility",
+        "description": "Ease of changing course after early evidence arrives.",
+        "weight": 0.1,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "operator_load",
+        "label": "Operator Load",
+        "description": "Expected attention and review burden placed on the operator.",
+        "weight": 0.15,
+        "direction": "lower_is_better"
+      },
+      {
+        "criterion_id": "risk_exposure",
+        "label": "Risk Exposure",
+        "description": "Aggregate downside and fragility exposure.",
+        "weight": 0.1,
+        "direction": "lower_is_better"
+      }
+    ],
+    "aggregation_method": "weighted_sum",
+    "confidence_method": "assumption_weighted_confidence",
+    "score_scale": {
+      "min": 0.0,
+      "max": 10.0
+    }
+  },
+  "shared_assumptions": [
+    {
+      "assumption_id": "minimal_shared_1",
+      "statement": "Fast learning is more valuable than polish in the next 30 days.",
+      "type": "market",
+      "confidence": 0.72,
+      "sensitivity": "medium",
+      "source_ref": null,
+      "source_type": null
+    },
+    {
+      "assumption_id": "minimal_shared_2",
+      "statement": "Operator time is the main limiting factor for the next test.",
+      "type": "resource",
+      "confidence": 0.8,
+      "sensitivity": "high",
+      "source_ref": null,
+      "source_type": null
+    }
+  ],
+  "requested_by": "operator",
+  "run_metadata": {
+    "created_at": "2026-04-21T09:45:00+07:00",
+    "purpose": "minimal_packet_example",
+    "notes": [
+      "Minimal Simulation Layer packet fixture for fast operator onboarding"
+    ],
+    "random_seed": null,
+    "lineage": {
+      "lineage_id": "lineage.run_metadata.sim_minimal_branch_compare_001",
+      "parent_lineage_id": "lineage.packet.sim_minimal_branch_compare_001",
+      "source_kind": "run_metadata",
+      "source_ref": "fixtures.build_minimal_example_simulation_packet"
+    }
+  },
+  "lineage": {
+    "lineage_id": "lineage.packet.sim_minimal_branch_compare_001",
+    "parent_lineage_id": null,
+    "source_kind": "simulation_packet",
+    "source_ref": "fixture:example_minimal_simulation_packet"
+  }
+}

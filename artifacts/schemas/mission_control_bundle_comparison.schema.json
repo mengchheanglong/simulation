@@ -1,0 +1,1132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MissionControlBundleComparison",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "bundle_count": {
+      "type": "integer",
+      "minimum": 2
+    },
+    "simulation_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 2
+    },
+    "baseline_simulation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline_primary_brief": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "simulation_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "simulator_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evaluated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "lineage": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "source_packet_lineage_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "result_lineage_id": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "source_packet_lineage_id",
+            "result_lineage_id"
+          ]
+        },
+        "brief": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "decision_question": {
+              "type": "string",
+              "minLength": 1
+            },
+            "goal_statement": {
+              "type": "string",
+              "minLength": 1
+            },
+            "time_horizon": {
+              "type": "string",
+              "minLength": 1
+            },
+            "recommended_path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "recommended_path_label": {
+              "type": "string",
+              "minLength": 1
+            },
+            "why_it_wins": {
+              "type": "string",
+              "minLength": 1
+            },
+            "overall_confidence": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            },
+            "confidence_label": {
+              "type": "string",
+              "minLength": 1
+            },
+            "confidence_caveats": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1
+            },
+            "top_decision_assumptions": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object"
+              }
+            },
+            "top_watchpoints": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            },
+            "missing_information": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "decision_reversal_signals": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1
+            },
+            "recommended_validation_step": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "description": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "why_this_next": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "name",
+                "description",
+                "why_this_next"
+              ]
+            },
+            "drilldown_artifacts": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1
+            }
+          },
+          "required": [
+            "decision_question",
+            "goal_statement",
+            "time_horizon",
+            "recommended_path",
+            "recommended_path_label",
+            "why_it_wins",
+            "overall_confidence",
+            "confidence_label",
+            "confidence_caveats",
+            "top_decision_assumptions",
+            "top_watchpoints",
+            "missing_information",
+            "decision_reversal_signals",
+            "recommended_validation_step",
+            "drilldown_artifacts"
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "simulation_id",
+        "simulator_version",
+        "evaluated_at",
+        "lineage",
+        "brief"
+      ]
+    },
+    "latest_primary_brief": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "simulation_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "simulator_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evaluated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "lineage": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "source_packet_lineage_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "result_lineage_id": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "source_packet_lineage_id",
+            "result_lineage_id"
+          ]
+        },
+        "brief": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "decision_question": {
+              "type": "string",
+              "minLength": 1
+            },
+            "goal_statement": {
+              "type": "string",
+              "minLength": 1
+            },
+            "time_horizon": {
+              "type": "string",
+              "minLength": 1
+            },
+            "recommended_path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "recommended_path_label": {
+              "type": "string",
+              "minLength": 1
+            },
+            "why_it_wins": {
+              "type": "string",
+              "minLength": 1
+            },
+            "overall_confidence": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            },
+            "confidence_label": {
+              "type": "string",
+              "minLength": 1
+            },
+            "confidence_caveats": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1
+            },
+            "top_decision_assumptions": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object"
+              }
+            },
+            "top_watchpoints": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            },
+            "missing_information": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "decision_reversal_signals": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1
+            },
+            "recommended_validation_step": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "description": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "why_this_next": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "name",
+                "description",
+                "why_this_next"
+              ]
+            },
+            "drilldown_artifacts": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1
+            }
+          },
+          "required": [
+            "decision_question",
+            "goal_statement",
+            "time_horizon",
+            "recommended_path",
+            "recommended_path_label",
+            "why_it_wins",
+            "overall_confidence",
+            "confidence_label",
+            "confidence_caveats",
+            "top_decision_assumptions",
+            "top_watchpoints",
+            "missing_information",
+            "decision_reversal_signals",
+            "recommended_validation_step",
+            "drilldown_artifacts"
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "simulation_id",
+        "simulator_version",
+        "evaluated_at",
+        "lineage",
+        "brief"
+      ]
+    },
+    "lineage_refs": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "simulation_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "packet_lineage_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "result_lineage_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "calibration_report_lineage_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "simulation_id",
+          "packet_lineage_id",
+          "result_lineage_id",
+          "calibration_report_lineage_id"
+        ]
+      }
+    },
+    "favored_scenario_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "baseline_favored_scenario_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "latest_favored_scenario_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "changed": {
+          "type": "boolean"
+        },
+        "counts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "scenario_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "count": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "required": [
+              "scenario_id",
+              "count"
+            ]
+          }
+        }
+      },
+      "required": [
+        "baseline_favored_scenario_id",
+        "latest_favored_scenario_id",
+        "changed",
+        "counts"
+      ]
+    },
+    "confidence_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "baseline": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "latest": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "min": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "max": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "average": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "delta_latest_vs_baseline": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "baseline",
+        "latest",
+        "min",
+        "max",
+        "average",
+        "delta_latest_vs_baseline"
+      ]
+    },
+    "calibration_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "bundles_with_calibration_follow_up": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "bundles_with_calibration_report_lineage": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "observed_record_total": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "observed_record_delta_latest_vs_baseline": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "bundles_with_calibration_follow_up",
+        "bundles_with_calibration_report_lineage",
+        "observed_record_total",
+        "observed_record_delta_latest_vs_baseline"
+      ]
+    },
+    "assumption_delta_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "baseline_high_sensitivity_assumption_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "latest_high_sensitivity_assumption_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "added_high_sensitivity_assumptions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "assumption_key": {
+                "type": "string",
+                "minLength": 1
+              },
+              "assumption_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "scope": {
+                "type": "string",
+                "enum": [
+                  "shared",
+                  "scenario"
+                ]
+              },
+              "scenario_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "statement": {
+                "type": "string",
+                "minLength": 1
+              },
+              "type": {
+                "type": "string",
+                "minLength": 1
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0.0,
+                "maximum": 1.0
+              },
+              "sensitivity": {
+                "type": "string",
+                "enum": [
+                  "low",
+                  "medium",
+                  "high"
+                ]
+              },
+              "source_type": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "assumption_key",
+              "assumption_id",
+              "scope",
+              "scenario_id",
+              "statement",
+              "type",
+              "confidence",
+              "sensitivity",
+              "source_type"
+            ]
+          }
+        },
+        "removed_high_sensitivity_assumptions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "assumption_key": {
+                "type": "string",
+                "minLength": 1
+              },
+              "assumption_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "scope": {
+                "type": "string",
+                "enum": [
+                  "shared",
+                  "scenario"
+                ]
+              },
+              "scenario_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "statement": {
+                "type": "string",
+                "minLength": 1
+              },
+              "type": {
+                "type": "string",
+                "minLength": 1
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0.0,
+                "maximum": 1.0
+              },
+              "sensitivity": {
+                "type": "string",
+                "enum": [
+                  "low",
+                  "medium",
+                  "high"
+                ]
+              },
+              "source_type": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "assumption_key",
+              "assumption_id",
+              "scope",
+              "scenario_id",
+              "statement",
+              "type",
+              "confidence",
+              "sensitivity",
+              "source_type"
+            ]
+          }
+        },
+        "confidence_shifts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "assumption_key": {
+                "type": "string",
+                "minLength": 1
+              },
+              "scope": {
+                "type": "string",
+                "enum": [
+                  "shared",
+                  "scenario"
+                ]
+              },
+              "scenario_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "statement": {
+                "type": "string",
+                "minLength": 1
+              },
+              "baseline_confidence": {
+                "type": "number",
+                "minimum": 0.0,
+                "maximum": 1.0
+              },
+              "latest_confidence": {
+                "type": "number",
+                "minimum": 0.0,
+                "maximum": 1.0
+              },
+              "confidence_delta": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "assumption_key",
+              "scope",
+              "scenario_id",
+              "statement",
+              "baseline_confidence",
+              "latest_confidence",
+              "confidence_delta"
+            ]
+          }
+        }
+      },
+      "required": [
+        "baseline_high_sensitivity_assumption_count",
+        "latest_high_sensitivity_assumption_count",
+        "added_high_sensitivity_assumptions",
+        "removed_high_sensitivity_assumptions",
+        "confidence_shifts"
+      ]
+    },
+    "recommendation_delta_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "baseline_recommendation": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "description": {
+              "type": "string",
+              "minLength": 1
+            },
+            "why_this_next": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "name",
+            "description",
+            "why_this_next"
+          ]
+        },
+        "latest_recommendation": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "description": {
+              "type": "string",
+              "minLength": 1
+            },
+            "why_this_next": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "name",
+            "description",
+            "why_this_next"
+          ]
+        },
+        "changed": {
+          "type": "boolean"
+        },
+        "change_axes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "name",
+              "description",
+              "why_this_next"
+            ]
+          }
+        }
+      },
+      "required": [
+        "baseline_recommendation",
+        "latest_recommendation",
+        "changed",
+        "change_axes"
+      ]
+    },
+    "risk_delta_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "baseline_highest_risk_scenario_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "latest_highest_risk_scenario_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "added_global_watchpoints": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "removed_global_watchpoints": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "scenario_risk_concentration_deltas": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "scenario_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "baseline_risk_concentration": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "latest_risk_concentration": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "risk_concentration_delta": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "scenario_id",
+              "baseline_risk_concentration",
+              "latest_risk_concentration",
+              "risk_concentration_delta"
+            ]
+          }
+        },
+        "changed": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "baseline_highest_risk_scenario_id",
+        "latest_highest_risk_scenario_id",
+        "added_global_watchpoints",
+        "removed_global_watchpoints",
+        "scenario_risk_concentration_deltas",
+        "changed"
+      ]
+    },
+    "decision_anchor_delta_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "baseline_strongest_criterion": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "criterion_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "criterion_label": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "criterion_id",
+            "criterion_label"
+          ]
+        },
+        "latest_strongest_criterion": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "criterion_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "criterion_label": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "criterion_id",
+            "criterion_label"
+          ]
+        },
+        "baseline_watch_criterion": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "criterion_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "criterion_label": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "criterion_id",
+            "criterion_label"
+          ]
+        },
+        "latest_watch_criterion": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "criterion_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "criterion_label": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "criterion_id",
+            "criterion_label"
+          ]
+        },
+        "strongest_criterion_changed": {
+          "type": "boolean"
+        },
+        "watch_criterion_changed": {
+          "type": "boolean"
+        },
+        "changed": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "baseline_strongest_criterion",
+        "latest_strongest_criterion",
+        "baseline_watch_criterion",
+        "latest_watch_criterion",
+        "strongest_criterion_changed",
+        "watch_criterion_changed",
+        "changed"
+      ]
+    },
+    "missing_information_delta_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "baseline_missing_information_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "latest_missing_information_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "added_missing_information": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "removed_missing_information": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "changed": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "baseline_missing_information_count",
+        "latest_missing_information_count",
+        "added_missing_information",
+        "removed_missing_information",
+        "changed"
+      ]
+    },
+    "external_actor_delta_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "baseline_unique_actor_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "latest_unique_actor_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "added_actor_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "removed_actor_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "favored_competition_pressure_delta": {
+          "type": "number"
+        },
+        "favored_adoption_friction_delta": {
+          "type": "number"
+        },
+        "favored_ecosystem_support_delta": {
+          "type": "number"
+        },
+        "favored_ecosystem_volatility_delta": {
+          "type": "number"
+        },
+        "changed": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "baseline_unique_actor_count",
+        "latest_unique_actor_count",
+        "added_actor_ids",
+        "removed_actor_ids",
+        "favored_competition_pressure_delta",
+        "favored_adoption_friction_delta",
+        "favored_ecosystem_support_delta",
+        "favored_ecosystem_volatility_delta",
+        "changed"
+      ]
+    },
+    "bundle_deltas": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "simulation_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evaluated_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "favored_scenario_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "overall_confidence": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 1.0
+          },
+          "confidence_delta_vs_baseline": {
+            "type": "number"
+          },
+          "observed_records": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "observed_records_delta_vs_baseline": {
+            "type": "integer"
+          },
+          "calibration_report_lineage_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "high_sensitivity_assumption_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "external_actor_count": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "simulation_id",
+          "evaluated_at",
+          "favored_scenario_id",
+          "overall_confidence",
+          "confidence_delta_vs_baseline",
+          "observed_records",
+          "observed_records_delta_vs_baseline",
+          "calibration_report_lineage_id",
+          "high_sensitivity_assumption_count",
+          "external_actor_count"
+        ]
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "generated_at",
+    "bundle_count",
+    "simulation_ids",
+    "baseline_simulation_id",
+    "baseline_primary_brief",
+    "latest_primary_brief",
+    "lineage_refs",
+    "favored_scenario_summary",
+    "confidence_summary",
+    "calibration_summary",
+    "assumption_delta_summary",
+    "recommendation_delta_summary",
+    "risk_delta_summary",
+    "decision_anchor_delta_summary",
+    "missing_information_delta_summary",
+    "external_actor_delta_summary",
+    "bundle_deltas"
+  ]
+}

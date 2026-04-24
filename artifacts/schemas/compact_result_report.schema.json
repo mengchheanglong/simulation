@@ -1,0 +1,227 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CompactResultReport",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "simulation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "simulator_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evaluated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "lineage": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "source_packet_lineage_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "result_lineage_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "source_packet_lineage_id",
+        "result_lineage_id"
+      ]
+    },
+    "favored_scenario_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ranking": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "overall_confidence": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "confidence_label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "main_reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "recommended_validation_step": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "why_this_next": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "name",
+        "description",
+        "why_this_next"
+      ]
+    },
+    "favored_uncertainty_range": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "low": {
+          "type": "number"
+        },
+        "expected": {
+          "type": "number"
+        },
+        "high": {
+          "type": "number"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "low",
+        "expected",
+        "high",
+        "label"
+      ]
+    },
+    "favored_projected_signal_window": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "low": {
+          "type": "number"
+        },
+        "expected": {
+          "type": "number"
+        },
+        "high": {
+          "type": "number"
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "low",
+        "expected",
+        "high",
+        "unit",
+        "label"
+      ]
+    },
+    "scenario_scoreboard": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "scenario_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "weighted_score": {
+            "type": "number",
+            "minimum": 0.0
+          },
+          "scenario_confidence": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 1.0
+          },
+          "constrained_roles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "primary_factors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "primary_external_actors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "ecosystem_volatility": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 10.0
+          },
+          "primary_actor_response_kinds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "score_range_label": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "scenario_id",
+          "weighted_score",
+          "scenario_confidence",
+          "constrained_roles",
+          "primary_factors",
+          "primary_external_actors",
+          "ecosystem_volatility",
+          "primary_actor_response_kinds",
+          "score_range_label"
+        ]
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "simulation_id",
+    "simulator_version",
+    "evaluated_at",
+    "lineage",
+    "favored_scenario_id",
+    "ranking",
+    "overall_confidence",
+    "confidence_label",
+    "main_reason",
+    "recommended_validation_step",
+    "favored_uncertainty_range",
+    "favored_projected_signal_window",
+    "scenario_scoreboard"
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CalibrationPilotScorecard",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pilot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "decision_domain": {
+      "type": "string",
+      "minLength": 1
+    },
+    "time_window": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "start_date": {
+          "type": "string",
+          "minLength": 1
+        },
+        "end_date": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "start_date",
+        "end_date"
+      ]
+    },
+    "pilot_targets": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "target_decision_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "actual_decision_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "target_completed_run_rate": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "target_operator_clarity_rate": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "target_validation_step_usage_rate": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        }
+      },
+      "required": [
+        "target_decision_count",
+        "actual_decision_count",
+        "target_completed_run_rate",
+        "target_operator_clarity_rate",
+        "target_validation_step_usage_rate"
+      ]
+    },
+    "run_summaries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "simulation_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "decision_label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "packet_mode": {
+            "type": "string",
+            "enum": [
+              "minimal",
+              "full"
+            ]
+          },
+          "operator_brief_used": {
+            "type": "boolean"
+          },
+          "observed_outcome_recorded": {
+            "type": "boolean"
+          },
+          "calibration_report_ready": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "simulation_id",
+          "decision_label",
+          "packet_mode",
+          "operator_brief_used",
+          "observed_outcome_recorded",
+          "calibration_report_ready"
+        ]
+      }
+    },
+    "usability_metrics": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "completed_run_rate": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "median_packet_authoring_minutes": {
+          "type": "number",
+          "minimum": 0.0
+        },
+        "operator_clarity_improved_rate": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "validation_step_usage_rate": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        }
+      },
+      "required": [
+        "completed_run_rate",
+        "median_packet_authoring_minutes",
+        "operator_clarity_improved_rate",
+        "validation_step_usage_rate"
+      ]
+    },
+    "calibration_context": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "latest_readiness_status": {
+          "type": "string",
+          "enum": [
+            "ready",
+            "watch",
+            "needs_attention"
+          ]
+        },
+        "top_learning_priorities": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "top_recurring_patterns": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "latest_readiness_status",
+        "top_learning_priorities",
+        "top_recurring_patterns"
+      ]
+    },
+    "proof_of_usefulness": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "completed_run_rate_met": {
+          "type": "boolean"
+        },
+        "operator_clarity_rate_met": {
+          "type": "boolean"
+        },
+        "validation_step_usage_rate_met": {
+          "type": "boolean"
+        },
+        "pilot_is_useful": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "completed_run_rate_met",
+        "operator_clarity_rate_met",
+        "validation_step_usage_rate_met",
+        "pilot_is_useful"
+      ]
+    },
+    "recommended_next_bottleneck": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "type": "string",
+          "enum": [
+            "packet_authoring",
+            "brief_clarity",
+            "provenance",
+            "calibration_interpretation"
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "category",
+        "rationale"
+      ]
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "pilot_id",
+    "decision_domain",
+    "time_window",
+    "pilot_targets",
+    "run_summaries",
+    "usability_metrics",
+    "calibration_context",
+    "proof_of_usefulness",
+    "recommended_next_bottleneck",
+    "notes"
+  ]
+}

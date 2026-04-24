@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "policy_id": "decision_review_policy_default",
+    "policy_version": "sim.v0.decision_review_policy.1"
+  },
+  "confidence": {
+    "low": 0.02,
+    "medium": 0.06,
+    "high": 0.12
+  },
+  "assumptions": {
+    "medium_total_changes": 1,
+    "high_total_changes": 4
+  },
+  "missing_information": {
+    "low_total_changes": 1,
+    "medium_total_changes": 3
+  },
+  "calibration": {
+    "medium_observed_record_delta": 1,
+    "high_observed_record_delta": 3
+  },
+  "external_actors": {
+    "medium_metric_delta": 0.01,
+    "high_metric_delta": 2.0,
+    "medium_actor_count_delta": 1,
+    "high_actor_count_delta": 2
+  },
+  "risk": {
+    "high_watchpoint_change_count": 2
+  },
+  "posture": {
+    "favored_path_changed": "reconsider_favored_path",
+    "high_severity": "review_now",
+    "medium_severity": "watch_closely",
+    "low_or_none": "stay_course"
+  }
+}

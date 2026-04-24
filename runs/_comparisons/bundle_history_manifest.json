@@ -1,0 +1,24 @@
+{
+  "schema_version": "sim.v0.bundle_history_manifest.1",
+  "generated_at": "2026-04-23T10:39:25.301347+00:00",
+  "inputs": {
+    "bundle_paths": [
+      "C:/Users/User/projects/simulation/runs/frontend_good_example_20260423_163127/mission_control_bundle.json"
+    ],
+    "bundle_count": 1
+  },
+  "outputs": {
+    "mission_control_history_view_path": "C:/Users/User/projects/simulation/runs/_comparisons/mission_control_history_view.json",
+    "bundle_history_manifest_path": "C:/Users/User/projects/simulation/runs/_comparisons/bundle_history_manifest.json"
+  },
+  "history_summary": {
+    "latest_simulation_id": "sim_minimal_branch_compare_001",
+    "latest_favored_scenario_id": "scenario_service_probe",
+    "confidence_average": 0.5983,
+    "runs_with_external_actor_assessment": 0,
+    "top_trend_sections": [
+      "favored_scenarios",
+      "assumptions"
+    ]
+  }
+}

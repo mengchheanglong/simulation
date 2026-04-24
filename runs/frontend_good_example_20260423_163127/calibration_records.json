@@ -1,0 +1,88 @@
+[
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_minimal_branch_compare_001",
+    "scenario_id": "scenario_service_probe",
+    "observed_at": null,
+    "outcome_status": "pending",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "minimal_a1",
+        "statement": "Buyers will respond to a narrow high-touch offer before a product exists.",
+        "type": "market",
+        "confidence": 0.63,
+        "sensitivity": "high",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 6.339,
+      "scenario_confidence": 0.6237,
+      "upside": [
+        "Time to Signal looks strong because the scenario scores 8.5/10 on this criterion.",
+        "Reversibility looks strong because the scenario scores 7.7/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 4.9/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {},
+    "delta_notes": [
+      "Awaiting real-world observation."
+    ],
+    "confidence_adjustment_note": "No adjustment yet; reality has not been observed.",
+    "source_result_lineage_id": "lineage.packet.sim_minimal_branch_compare_001.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_minimal_branch_compare_001.result.calibration.scenario_service_probe",
+      "parent_lineage_id": "lineage.packet.sim_minimal_branch_compare_001.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_service_probe"
+    }
+  },
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_minimal_branch_compare_001",
+    "scenario_id": "scenario_tool_probe",
+    "observed_at": null,
+    "outcome_status": "pending",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "minimal_b1",
+        "statement": "A thin prototype can create a useful demand signal without a full product build.",
+        "type": "market",
+        "confidence": 0.55,
+        "sensitivity": "high",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 4.7617,
+      "scenario_confidence": 0.573,
+      "upside": [
+        "Reversibility looks strong because the scenario scores 5.9/10 on this criterion.",
+        "Operator Load looks strong because the scenario scores 5.7/10 on this criterion."
+      ],
+      "downside": [
+        "Time to Signal is exposed because the scenario scores only 3.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 4.1/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {},
+    "delta_notes": [
+      "Awaiting real-world observation."
+    ],
+    "confidence_adjustment_note": "No adjustment yet; reality has not been observed.",
+    "source_result_lineage_id": "lineage.packet.sim_minimal_branch_compare_001.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_minimal_branch_compare_001.result.calibration.scenario_tool_probe",
+      "parent_lineage_id": "lineage.packet.sim_minimal_branch_compare_001.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_tool_probe"
+    }
+  }
+]

@@ -1,0 +1,219 @@
+{
+  "schema_version": "sim.v0.mission_control_history_view.1",
+  "generated_at": "2026-05-20T11:05:00+07:00",
+  "bundle_count": 2,
+  "simulation_ids": [
+    "sim_branch_compare_001",
+    "sim_branch_compare_002"
+  ],
+  "favored_scenario_trend": [
+    {
+      "scenario_id": "scenario_mixed_mode",
+      "count": 1
+    },
+    {
+      "scenario_id": "scenario_service_first",
+      "count": 1
+    }
+  ],
+  "confidence_summary": {
+    "low": 0.4839,
+    "high": 0.6111,
+    "latest": 0.6111,
+    "average": 0.5475
+  },
+  "calibration_summary": {
+    "bundles_with_calibration_follow_up": 1,
+    "bundles_with_calibration_report_lineage": 1,
+    "total_observed_records": 4
+  },
+  "assumption_trend": {
+    "high_sensitivity_count_summary": {
+      "low": 5,
+      "high": 6,
+      "latest": 6,
+      "average": 5.5
+    },
+    "latest_top_assumption_ids": [
+      "shared_2",
+      "a1",
+      "b1"
+    ]
+  },
+  "external_actor_trend": {
+    "runs_with_external_actor_assessment": 1,
+    "unique_actor_ids": [
+      "actor_buyer_segment_ops",
+      "actor_competitor_suite",
+      "actor_partner_channel"
+    ],
+    "latest_favored_actor_ids": [
+      "actor_buyer_segment_ops",
+      "actor_partner_channel"
+    ],
+    "latest_highest_centrality_actor_ids": [
+      "actor_buyer_segment_ops"
+    ],
+    "relationship_edge_count_summary": {
+      "low": 2.0,
+      "high": 2.0,
+      "latest": 2.0,
+      "average": 2.0,
+      "delta_latest_vs_first": 0.0,
+      "direction": "stable"
+    },
+    "competition_pressure_summary": {
+      "low": 3.2,
+      "high": 3.2,
+      "latest": 3.2,
+      "average": 3.2,
+      "delta_latest_vs_first": 0.0,
+      "direction": "stable"
+    },
+    "adoption_friction_summary": {
+      "low": 2.7,
+      "high": 2.7,
+      "latest": 2.7,
+      "average": 2.7,
+      "delta_latest_vs_first": 0.0,
+      "direction": "stable"
+    },
+    "ecosystem_support_summary": {
+      "low": 4.9,
+      "high": 4.9,
+      "latest": 4.9,
+      "average": 4.9,
+      "delta_latest_vs_first": 0.0,
+      "direction": "stable"
+    },
+    "ecosystem_volatility_summary": {
+      "low": 4.4,
+      "high": 4.4,
+      "latest": 4.4,
+      "average": 4.4,
+      "delta_latest_vs_first": 0.0,
+      "direction": "stable"
+    }
+  },
+  "latest_decision_snapshot": {
+    "simulation_id": "sim_branch_compare_002",
+    "favored_scenario_id": "scenario_service_first",
+    "recommended_validation_step_name": "Validate Service-First weakest assumption",
+    "recommended_validation_step_why_this_next": "This next step reduces uncertainty around whether a constrained service offer converts early demand."
+  },
+  "latest_primary_brief": {
+    "schema_version": "sim.v0.operator_brief.1",
+    "simulation_id": "sim_branch_compare_002",
+    "simulator_version": "sim-layer.v0.1.0",
+    "evaluated_at": "2026-04-22T10:00:00+07:00",
+    "lineage": {
+      "source_packet_lineage_id": "lineage.packet.sim_branch_compare_002",
+      "result_lineage_id": "lineage.packet.sim_branch_compare_002.result"
+    },
+    "brief": {
+      "decision_question": "Which path should we test next to get a credible market signal without overloading the operator?",
+      "goal_statement": "Validate a sustainable research-driven business path.",
+      "time_horizon": "90d",
+      "recommended_path": "scenario_service_first",
+      "recommended_path_label": "Service-First",
+      "why_it_wins": "scenario_service_first leads because Learning Value is its strongest weighted advantage under the declared scoring framework.",
+      "overall_confidence": 0.6111,
+      "confidence_label": "medium",
+      "confidence_caveats": [
+        "The favored scenario still rests on moderate confidence assumptions.",
+        "The top-two scenarios are close enough that a small evidence update could change the ranking."
+      ],
+      "top_decision_assumptions": [
+        {
+          "assumption_id": "c1",
+          "scope": "scenario",
+          "scenario_id": "scenario_mixed_mode",
+          "statement": "A mixed path will not create too much coordination drag for the operator.",
+          "confidence": 0.55,
+          "sensitivity": "high",
+          "source_type": null
+        },
+        {
+          "assumption_id": "shared_2",
+          "scope": "shared",
+          "scenario_id": null,
+          "statement": "Operator attention will remain the main limiting factor over the next 90 days.",
+          "confidence": 0.78,
+          "sensitivity": "high",
+          "source_type": "historical_run"
+        },
+        {
+          "assumption_id": "c2",
+          "scope": "scenario",
+          "scenario_id": "scenario_mixed_mode",
+          "statement": "Service insights will translate cleanly into one reusable automation step.",
+          "confidence": 0.64,
+          "sensitivity": "medium",
+          "source_type": "historical_run"
+        }
+      ],
+      "top_watchpoints": [
+        {
+          "step_label": "Prototype one repeatable internal tool from the service workflow",
+          "trigger": "If 'A mixed path will not create too much coordination drag for the operator.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+          "projected_risk": 4.9813,
+          "recommended_adjustment": "Reduce delivery breadth and retest willingness-to-pay before scaling the offer."
+        },
+        {
+          "step_label": "Pilot a narrow manual service",
+          "trigger": "If 'A mixed path will not create too much coordination drag for the operator.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+          "projected_risk": 4.5793,
+          "recommended_adjustment": "Reduce delivery breadth and retest willingness-to-pay before scaling the offer."
+        },
+        {
+          "step_label": "Run research interviews",
+          "trigger": "If 'A mixed path will not create too much coordination drag for the operator.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+          "projected_risk": 4.1773,
+          "recommended_adjustment": "Re-open assumption review and run one narrower evidence loop before advancing."
+        }
+      ],
+      "missing_information": [
+        "Evidence for 'Prospects will pay for a narrow high-touch offer before a product exists.' could materially change the ranking.",
+        "Evidence for 'A narrow service offer can convert without brand trust.' could materially change the ranking.",
+        "Evidence for 'A mixed path will not create too much coordination drag for the operator.' could materially change the ranking."
+      ],
+      "decision_reversal_signals": [
+        "Evidence for 'Prospects will pay for a narrow high-touch offer before a product exists.' could materially change the ranking.",
+        "Evidence for 'A narrow service offer can convert without brand trust.' could materially change the ranking.",
+        "Evidence for 'A mixed path will not create too much coordination drag for the operator.' could materially change the ranking."
+      ],
+      "recommended_validation_step": {
+        "name": "Validate Service-First weakest assumption",
+        "description": "Run a narrow paid-offer test for the service-first path before expanding delivery.",
+        "why_this_next": "This next step reduces uncertainty around whether a constrained service offer converts early demand."
+      },
+      "drilldown_artifacts": [
+        "decision_summary.json",
+        "risk_review.json",
+        "mission_control_bundle.json"
+      ]
+    }
+  },
+  "bundle_summaries": [
+    {
+      "simulation_id": "sim_branch_compare_001",
+      "evaluated_at": "2026-04-21T10:00:00+07:00",
+      "favored_scenario_id": "scenario_mixed_mode",
+      "overall_confidence": 0.4839,
+      "recommended_path_label": "Mixed Mode",
+      "observed_records": 3,
+      "high_sensitivity_assumption_count": 5,
+      "external_actor_count": 0
+    },
+    {
+      "simulation_id": "sim_branch_compare_002",
+      "evaluated_at": "2026-04-22T10:00:00+07:00",
+      "favored_scenario_id": "scenario_service_first",
+      "overall_confidence": 0.6111,
+      "recommended_path_label": "Service-First",
+      "observed_records": 1,
+      "high_sensitivity_assumption_count": 6,
+      "external_actor_count": 3
+    }
+  ]
+}

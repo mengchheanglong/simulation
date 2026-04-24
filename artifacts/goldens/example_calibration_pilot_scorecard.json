@@ -1,0 +1,73 @@
+{
+  "schema_version": "sim.v0.calibration_pilot_scorecard.1",
+  "pilot_id": "pilot_research_path_apr_2026",
+  "decision_domain": "Next-step market validation for research-driven business paths",
+  "time_window": {
+    "start_date": "2026-04-21",
+    "end_date": "2026-05-20"
+  },
+  "pilot_targets": {
+    "target_decision_count": 8,
+    "actual_decision_count": 3,
+    "target_completed_run_rate": 0.8,
+    "target_operator_clarity_rate": 0.65,
+    "target_validation_step_usage_rate": 0.6
+  },
+  "run_summaries": [
+    {
+      "simulation_id": "sim_branch_compare_001",
+      "decision_label": "Choose the next path to test for an early market signal",
+      "packet_mode": "minimal",
+      "operator_brief_used": true,
+      "observed_outcome_recorded": true,
+      "calibration_report_ready": true
+    },
+    {
+      "simulation_id": "sim_branch_compare_002",
+      "decision_label": "Re-evaluate service-first versus mixed mode after early buyer signal",
+      "packet_mode": "minimal",
+      "operator_brief_used": true,
+      "observed_outcome_recorded": true,
+      "calibration_report_ready": true
+    },
+    {
+      "simulation_id": "sim_branch_compare_003",
+      "decision_label": "Decide whether to test a narrower offer before expanding prototype work",
+      "packet_mode": "full",
+      "operator_brief_used": true,
+      "observed_outcome_recorded": false,
+      "calibration_report_ready": false
+    }
+  ],
+  "usability_metrics": {
+    "completed_run_rate": 0.6667,
+    "median_packet_authoring_minutes": 18.0,
+    "operator_clarity_improved_rate": 0.6667,
+    "validation_step_usage_rate": 0.6667
+  },
+  "calibration_context": {
+    "latest_readiness_status": "watch",
+    "top_learning_priorities": [
+      "Increase direct market testing when market assumptions dominate calibration misses.",
+      "Re-check timing assumptions for external actor reactions before treating timing forecasts as stable."
+    ],
+    "top_recurring_patterns": [
+      "type:market",
+      "actor_response:timing_mismatch"
+    ]
+  },
+  "proof_of_usefulness": {
+    "completed_run_rate_met": false,
+    "operator_clarity_rate_met": true,
+    "validation_step_usage_rate_met": true,
+    "pilot_is_useful": true
+  },
+  "recommended_next_bottleneck": {
+    "category": "packet_authoring",
+    "rationale": "The pilot produced useful decisions, but completed-run rate is still below target and the main friction is getting clean packets authored consistently."
+  },
+  "notes": [
+    "Operator brief usage was consistent across all pilot decisions.",
+    "The next bottleneck is packet authoring discipline, not simulation depth."
+  ]
+}

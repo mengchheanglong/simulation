@@ -1,0 +1,203 @@
+[
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_branch_compare_001",
+    "scenario_id": "scenario_mixed_mode",
+    "observed_at": "2026-05-20T10:30:00+07:00",
+    "outcome_status": "observed",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "c1",
+        "statement": "A mixed path will not create too much coordination drag for the operator.",
+        "type": "coordination",
+        "confidence": 0.55,
+        "sensitivity": "high",
+        "source_ref": null,
+        "source_type": null
+      },
+      {
+        "assumption_id": "c2",
+        "statement": "Service insights will translate cleanly into one reusable automation step.",
+        "type": "learning",
+        "confidence": 0.64,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": "historical_run"
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 5.6777,
+      "scenario_confidence": 0.4794,
+      "upside": [
+        "Reversibility looks strong because the scenario scores 9.5/10 on this criterion.",
+        "Learning Value looks strong because the scenario scores 7.9/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 0.4/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 2.7/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {
+      "realized_score": 6.1,
+      "evidence_strength": 0.62,
+      "observed_upside": [
+        "Buyer conversations produced useful pricing and workflow signal.",
+        "The mixed path preserved enough flexibility to adjust the next test."
+      ],
+      "observed_downside": [
+        "Coordination drag was real, though not fatal."
+      ],
+      "actor_response_signals": []
+    },
+    "delta_notes": [
+      "Realized score closely matched prediction (delta +0.42).",
+      "Observed evidence strength was stronger than predicted confidence (0.62 vs 0.48).",
+      "No observed external actor response signals were recorded.",
+      "Outcome status moved to 'observed'.",
+      "Mixed mode generated usable signal faster than expected."
+    ],
+    "confidence_adjustment_note": "Hold confidence nearly steady; observed reality remained close enough to the original prediction.",
+    "source_result_lineage_id": "lineage.packet.sim_branch_compare_001.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_branch_compare_001.result.calibration.scenario_mixed_mode",
+      "parent_lineage_id": "lineage.packet.sim_branch_compare_001.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_mixed_mode"
+    }
+  },
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_branch_compare_001",
+    "scenario_id": "scenario_service_first",
+    "observed_at": "2026-05-20T10:30:00+07:00",
+    "outcome_status": "partial",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a1",
+        "statement": "Prospects will pay for a narrow high-touch offer before a product exists.",
+        "type": "market",
+        "confidence": 0.62,
+        "sensitivity": "high",
+        "source_ref": "customer_interviews_apr_2026",
+        "source_type": "interview"
+      },
+      {
+        "assumption_id": "a2",
+        "statement": "The operator can sustain delivery and learning loops for one narrow service lane.",
+        "type": "resource",
+        "confidence": 0.68,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": "operator_judgment"
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 4.4091,
+      "scenario_confidence": 0.5553,
+      "upside": [
+        "Reversibility looks strong because the scenario scores 6.0/10 on this criterion.",
+        "Learning Value looks strong because the scenario scores 5.9/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 0.0/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.6/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {
+      "realized_score": 4.4,
+      "evidence_strength": 0.48,
+      "observed_upside": [
+        "A narrow service offer clarified buyer language."
+      ],
+      "observed_downside": [
+        "Operator burden remained high.",
+        "The offer did not convert as strongly as hoped."
+      ],
+      "actor_response_signals": []
+    },
+    "delta_notes": [
+      "Realized score closely matched prediction (delta -0.01).",
+      "Observed evidence strength was close to predicted confidence (0.48 vs 0.56).",
+      "No observed external actor response signals were recorded.",
+      "Outcome status moved to 'partial'.",
+      "Service-first produced insight but strained operator capacity."
+    ],
+    "confidence_adjustment_note": "Hold confidence nearly steady; observed reality remained close enough to the original prediction.",
+    "source_result_lineage_id": "lineage.packet.sim_branch_compare_001.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_branch_compare_001.result.calibration.scenario_service_first",
+      "parent_lineage_id": "lineage.packet.sim_branch_compare_001.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_service_first"
+    }
+  },
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_branch_compare_001",
+    "scenario_id": "scenario_tool_first",
+    "observed_at": "2026-05-20T10:30:00+07:00",
+    "outcome_status": "invalidated",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "b1",
+        "statement": "Users will adopt a prototype before receiving high-touch service support.",
+        "type": "market",
+        "confidence": 0.49,
+        "sensitivity": "high",
+        "source_ref": null,
+        "source_type": "operator_judgment"
+      },
+      {
+        "assumption_id": "b2",
+        "statement": "The team can build a useful prototype quickly enough to preserve runway.",
+        "type": "timing",
+        "confidence": 0.57,
+        "sensitivity": "high",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 3.9984,
+      "scenario_confidence": 0.417,
+      "upside": [
+        "Reversibility looks strong because the scenario scores 6.9/10 on this criterion.",
+        "Learning Value looks strong because the scenario scores 6.3/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 1.2/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 1.5/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {
+      "realized_score": 2.9,
+      "evidence_strength": 0.31,
+      "observed_upside": [
+        "Prototype clarified one reusable workflow step."
+      ],
+      "observed_downside": [
+        "Adoption was weaker than expected.",
+        "The team did not reach a strong market signal before drag accumulated."
+      ],
+      "actor_response_signals": []
+    },
+    "delta_notes": [
+      "Realized score lagged prediction by 1.10 points.",
+      "Observed evidence strength was weaker than predicted confidence (0.31 vs 0.42).",
+      "No observed external actor response signals were recorded.",
+      "Outcome status moved to 'invalidated'.",
+      "Tool-first underperformed and should not be treated as the default next path."
+    ],
+    "confidence_adjustment_note": "Reduce confidence for similar scenarios; the observed outcome invalidated the predicted path.",
+    "source_result_lineage_id": "lineage.packet.sim_branch_compare_001.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_branch_compare_001.result.calibration.scenario_tool_first",
+      "parent_lineage_id": "lineage.packet.sim_branch_compare_001.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_tool_first"
+    }
+  }
+]

@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WorldRuntimeSummary",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "simulation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "favored_scenario_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cycle_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "runtime_budget": {
+      "type": "string",
+      "minLength": 1
+    },
+    "runtime_mode": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dominant_runtime_signal": {
+      "type": "string",
+      "minLength": 1
+    },
+    "final_uncertainty_pressure": {
+      "type": "number",
+      "minimum": 0.0
+    },
+    "final_watchpoint_pressure": {
+      "type": "number",
+      "minimum": 0.0
+    },
+    "final_ecosystem_pressure": {
+      "type": "number",
+      "minimum": 0.0
+    },
+    "intervention_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "cycle_summaries": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "generated_at",
+    "simulation_id",
+    "favored_scenario_id",
+    "cycle_count",
+    "runtime_budget",
+    "runtime_mode",
+    "dominant_runtime_signal",
+    "final_uncertainty_pressure",
+    "final_watchpoint_pressure",
+    "final_ecosystem_pressure",
+    "intervention_count",
+    "cycle_summaries"
+  ]
+}

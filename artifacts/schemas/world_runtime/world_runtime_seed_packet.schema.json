@@ -1,0 +1,158 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WorldRuntimeSeedPacket",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "simulation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "goal_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "decision_question": {
+      "type": "string",
+      "minLength": 1
+    },
+    "favored_scenario_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "runtime_budget": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cycle_limit": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "stress_note": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "runtime_mode": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_artifacts": {
+      "type": "object"
+    },
+    "interventions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "intervention_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "intervention_kind": {
+            "type": "string",
+            "minLength": 1
+          },
+          "trigger_source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target_actor_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "intensity": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 10.0
+          },
+          "expected_effect": {
+            "type": "string",
+            "minLength": 1
+          },
+          "notes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "intervention_id",
+          "intervention_kind",
+          "trigger_source",
+          "target_actor_ids",
+          "intensity",
+          "expected_effect",
+          "notes"
+        ]
+      }
+    },
+    "activation_sets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "cycle_index": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "active_actor_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "applied_intervention_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "activation_reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "cycle_index",
+          "active_actor_ids",
+          "applied_intervention_ids",
+          "activation_reason"
+        ]
+      }
+    },
+    "seed_state": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "schema_version",
+    "generated_at",
+    "simulation_id",
+    "goal_id",
+    "decision_question",
+    "favored_scenario_id",
+    "runtime_budget",
+    "cycle_limit",
+    "stress_note",
+    "runtime_mode",
+    "source_artifacts",
+    "interventions",
+    "activation_sets",
+    "seed_state"
+  ]
+}

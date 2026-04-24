@@ -1,0 +1,71 @@
+[
+  {
+    "schema_version": "sim.v0.observed_outcome.1",
+    "simulation_id": "sim_branch_compare_001",
+    "scenario_id": "scenario_mixed_mode",
+    "observed_at": "2026-05-20T10:30:00+07:00",
+    "outcome_status": "observed",
+    "actual_outcome_summary": {
+      "realized_score": 6.1,
+      "evidence_strength": 0.62,
+      "observed_upside": [
+        "Buyer conversations produced useful pricing and workflow signal.",
+        "The mixed path preserved enough flexibility to adjust the next test."
+      ],
+      "observed_downside": [
+        "Coordination drag was real, though not fatal."
+      ]
+    },
+    "actor_response_signals": [],
+    "observation_notes": [
+      "Mixed mode generated usable signal faster than expected."
+    ],
+    "source_observation_ref": "observation:mixed_mode:2026-05-20"
+  },
+  {
+    "schema_version": "sim.v0.observed_outcome.1",
+    "simulation_id": "sim_branch_compare_001",
+    "scenario_id": "scenario_service_first",
+    "observed_at": "2026-05-20T10:30:00+07:00",
+    "outcome_status": "partial",
+    "actual_outcome_summary": {
+      "realized_score": 4.4,
+      "evidence_strength": 0.48,
+      "observed_upside": [
+        "A narrow service offer clarified buyer language."
+      ],
+      "observed_downside": [
+        "Operator burden remained high.",
+        "The offer did not convert as strongly as hoped."
+      ]
+    },
+    "actor_response_signals": [],
+    "observation_notes": [
+      "Service-first produced insight but strained operator capacity."
+    ],
+    "source_observation_ref": "observation:service_first:2026-05-20"
+  },
+  {
+    "schema_version": "sim.v0.observed_outcome.1",
+    "simulation_id": "sim_branch_compare_001",
+    "scenario_id": "scenario_tool_first",
+    "observed_at": "2026-05-20T10:30:00+07:00",
+    "outcome_status": "invalidated",
+    "actual_outcome_summary": {
+      "realized_score": 2.9,
+      "evidence_strength": 0.31,
+      "observed_upside": [
+        "Prototype clarified one reusable workflow step."
+      ],
+      "observed_downside": [
+        "Adoption was weaker than expected.",
+        "The team did not reach a strong market signal before drag accumulated."
+      ]
+    },
+    "actor_response_signals": [],
+    "observation_notes": [
+      "Tool-first underperformed and should not be treated as the default next path."
+    ],
+    "source_observation_ref": "observation:tool_first:2026-05-20"
+  }
+]

@@ -1,0 +1,304 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CalibrationFollowUpView",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "lineage": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "lineage_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "parent_lineage_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_kind": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_result_lineage_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "lineage_id",
+        "parent_lineage_id",
+        "source_kind",
+        "source_ref",
+        "source_result_lineage_ids"
+      ]
+    },
+    "observed_records": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "calibration_readiness": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "ready",
+            "watch",
+            "needs_attention"
+          ]
+        },
+        "observed_coverage": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "actor_response_coverage": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "status",
+        "observed_coverage",
+        "actor_response_coverage",
+        "reasons"
+      ]
+    },
+    "calibration_health": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "mean_absolute_score_error": {
+          "type": "number",
+          "minimum": 0.0
+        },
+        "mean_absolute_evidence_gap": {
+          "type": "number",
+          "minimum": 0.0
+        },
+        "invalidated_rate": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "partial_rate": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        }
+      },
+      "required": [
+        "mean_absolute_score_error",
+        "mean_absolute_evidence_gap",
+        "invalidated_rate",
+        "partial_rate"
+      ]
+    },
+    "actor_response_health": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "observed_actor_response_records": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "actor_response_kind_match_rate": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "actor_response_timing_match_rate": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "mean_actor_response_intensity_gap": {
+          "type": "number",
+          "minimum": 0.0
+        }
+      },
+      "required": [
+        "observed_actor_response_records",
+        "actor_response_kind_match_rate",
+        "actor_response_timing_match_rate",
+        "mean_actor_response_intensity_gap"
+      ]
+    },
+    "mismatch_breakdown": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "score_mismatch": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "mean_absolute_error": {
+              "type": "number",
+              "minimum": 0.0
+            },
+            "worst_scenarios": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            }
+          },
+          "required": [
+            "mean_absolute_error",
+            "worst_scenarios"
+          ]
+        },
+        "evidence_mismatch": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "mean_absolute_gap": {
+              "type": "number",
+              "minimum": 0.0
+            },
+            "worst_scenarios": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            }
+          },
+          "required": [
+            "mean_absolute_gap",
+            "worst_scenarios"
+          ]
+        },
+        "actor_response_mismatch": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "observed_records": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "mean_kind_match_rate": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            },
+            "mean_timing_match_rate": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            },
+            "mean_intensity_gap": {
+              "type": "number",
+              "minimum": 0.0
+            },
+            "worst_scenarios": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            }
+          },
+          "required": [
+            "observed_records",
+            "mean_kind_match_rate",
+            "mean_timing_match_rate",
+            "mean_intensity_gap",
+            "worst_scenarios"
+          ]
+        }
+      },
+      "required": [
+        "score_mismatch",
+        "evidence_mismatch",
+        "actor_response_mismatch"
+      ]
+    },
+    "priority_patterns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "pattern": {
+            "type": "string",
+            "minLength": 1
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "pattern",
+          "count"
+        ]
+      }
+    },
+    "follow_up_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "review_targets": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "worst_calibrated_scenarios": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "best_calibrated_scenarios": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      },
+      "required": [
+        "worst_calibrated_scenarios",
+        "best_calibrated_scenarios"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "generated_at",
+    "lineage",
+    "observed_records",
+    "calibration_readiness",
+    "calibration_health",
+    "actor_response_health",
+    "mismatch_breakdown",
+    "priority_patterns",
+    "follow_up_actions",
+    "review_targets"
+  ]
+}

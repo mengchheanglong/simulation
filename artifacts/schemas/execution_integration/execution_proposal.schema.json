@@ -1,0 +1,179 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ExecutionProposal",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "simulation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "goal_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "favored_scenario_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "decision_reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "proposed",
+        "approved_for_handoff",
+        "handed_off"
+      ]
+    },
+    "approval": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "approved_by": {
+          "type": "string",
+          "minLength": 1
+        },
+        "approval_reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "approved_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "source_review_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "approved_by",
+        "approval_reason",
+        "approved_at",
+        "source_review_ref"
+      ]
+    },
+    "execution_intent": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "intent_kind": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scenario_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "validation_step_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "validation_step_description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "why_this_next": {
+          "type": "string",
+          "minLength": 1
+        },
+        "destination_system": {
+          "type": "string",
+          "minLength": 1
+        },
+        "execution_mode": {
+          "type": "string",
+          "enum": [
+            "manual_handoff",
+            "queued_request"
+          ]
+        },
+        "requested_by": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "intent_kind",
+        "scenario_id",
+        "validation_step_name",
+        "validation_step_description",
+        "why_this_next",
+        "destination_system",
+        "execution_mode",
+        "requested_by"
+      ]
+    },
+    "source_artifacts": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "source_bundle_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_bundle_schema_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "packet_lineage_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "result_lineage_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "decision_review_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "decision_review_posture": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "source_bundle_ref",
+        "source_bundle_schema_version",
+        "packet_lineage_id",
+        "result_lineage_id",
+        "decision_review_ref",
+        "decision_review_posture"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "generated_at",
+    "simulation_id",
+    "goal_id",
+    "favored_scenario_id",
+    "decision_reason",
+    "status",
+    "approval",
+    "execution_intent",
+    "source_artifacts"
+  ]
+}

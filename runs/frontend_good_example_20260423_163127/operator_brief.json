@@ -1,0 +1,92 @@
+{
+  "schema_version": "sim.v0.operator_brief.1",
+  "simulation_id": "sim_minimal_branch_compare_001",
+  "simulator_version": "sim-layer.v0.1.0",
+  "evaluated_at": "2026-04-23T09:31:29.608456+00:00",
+  "lineage": {
+    "source_packet_lineage_id": "lineage.packet.sim_minimal_branch_compare_001",
+    "result_lineage_id": "lineage.packet.sim_minimal_branch_compare_001.result"
+  },
+  "brief": {
+    "decision_question": "Which path should we test next with the least coordination overhead?",
+    "goal_statement": "Choose the next path to test for an early market signal.",
+    "time_horizon": "30d",
+    "recommended_path": "scenario_service_probe",
+    "recommended_path_label": "Service Probe",
+    "why_it_wins": "scenario_service_probe leads because Time to Signal is its strongest weighted advantage under the declared scoring framework.",
+    "overall_confidence": 0.5983,
+    "confidence_label": "low",
+    "confidence_caveats": [
+      "The favored scenario still rests on moderate confidence assumptions.",
+      "scenario_service_probe confidence is 0.62.",
+      "scenario_tool_probe confidence is 0.57."
+    ],
+    "top_decision_assumptions": [
+      {
+        "assumption_id": "minimal_a1",
+        "scope": "scenario",
+        "scenario_id": "scenario_service_probe",
+        "statement": "Buyers will respond to a narrow high-touch offer before a product exists.",
+        "confidence": 0.63,
+        "sensitivity": "high",
+        "source_type": null
+      },
+      {
+        "assumption_id": "minimal_shared_2",
+        "scope": "shared",
+        "scenario_id": null,
+        "statement": "Operator time is the main limiting factor for the next test.",
+        "confidence": 0.8,
+        "sensitivity": "high",
+        "source_type": null
+      },
+      {
+        "assumption_id": "minimal_shared_1",
+        "scope": "shared",
+        "scenario_id": null,
+        "statement": "Fast learning is more valuable than polish in the next 30 days.",
+        "confidence": 0.72,
+        "sensitivity": "medium",
+        "source_type": null
+      }
+    ],
+    "top_watchpoints": [
+      {
+        "step_label": "Record what buyers actually ask for",
+        "trigger": "If 'Buyers will respond to a narrow high-touch offer before a product exists.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+        "projected_risk": 3.6154,
+        "recommended_adjustment": "Re-open assumption review and run one narrower evidence loop before advancing."
+      },
+      {
+        "step_label": "Offer one narrow manual service",
+        "trigger": "If 'Buyers will respond to a narrow high-touch offer before a product exists.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+        "projected_risk": 3.5327,
+        "recommended_adjustment": "Reduce delivery breadth and retest willingness-to-pay before scaling the offer."
+      },
+      {
+        "step_label": "Interview likely buyers",
+        "trigger": "If 'Buyers will respond to a narrow high-touch offer before a product exists.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+        "projected_risk": 3.2,
+        "recommended_adjustment": "Re-open assumption review and run one narrower evidence loop before advancing."
+      }
+    ],
+    "missing_information": [
+      "Evidence for 'Buyers will respond to a narrow high-touch offer before a product exists.' could materially change the ranking.",
+      "Evidence for 'A thin prototype can create a useful demand signal without a full product build.' could materially change the ranking."
+    ],
+    "decision_reversal_signals": [
+      "Evidence for 'Buyers will respond to a narrow high-touch offer before a product exists.' could materially change the ranking.",
+      "Evidence for 'A thin prototype can create a useful demand signal without a full product build.' could materially change the ranking."
+    ],
+    "recommended_validation_step": {
+      "name": "Validate Service Probe weakest assumption",
+      "description": "Run a narrow buyer-conversation and paid-offer test against the favored scenario's core assumption.",
+      "why_this_next": "This next step reduces uncertainty around 'Buyers will respond to a narrow high-touch offer before a product exists.', which remains decision-critical."
+    },
+    "drilldown_artifacts": [
+      "decision_summary.json",
+      "risk_review.json",
+      "mission_control_bundle.json"
+    ]
+  }
+}

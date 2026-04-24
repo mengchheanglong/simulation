@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CalibrationHistoryView",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "report_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "simulation_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "readiness_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status_counts": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "latest_status": {
+          "type": "string",
+          "enum": [
+            "ready",
+            "watch",
+            "needs_attention"
+          ]
+        },
+        "status_changed": {
+          "type": "boolean"
+        },
+        "latest_reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "status_counts",
+        "latest_status",
+        "status_changed",
+        "latest_reasons"
+      ]
+    },
+    "metric_trends": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "mean_absolute_score_error_summary": {
+          "type": "object"
+        },
+        "mean_absolute_evidence_gap_summary": {
+          "type": "object"
+        },
+        "actor_response_kind_match_rate_summary": {
+          "type": "object"
+        },
+        "actor_response_timing_match_rate_summary": {
+          "type": "object"
+        },
+        "mean_actor_response_intensity_gap_summary": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "mean_absolute_score_error_summary",
+        "mean_absolute_evidence_gap_summary",
+        "actor_response_kind_match_rate_summary",
+        "actor_response_timing_match_rate_summary",
+        "mean_actor_response_intensity_gap_summary"
+      ]
+    },
+    "recurring_pattern_totals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "pattern": {
+            "type": "string",
+            "minLength": 1
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "pattern",
+          "count"
+        ]
+      }
+    },
+    "learning_priorities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "report_summaries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "simulation_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "generated_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "readiness_status": {
+            "type": "string",
+            "enum": [
+              "ready",
+              "watch",
+              "needs_attention"
+            ]
+          },
+          "observed_records": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "mean_absolute_score_error": {
+            "type": "number",
+            "minimum": 0.0
+          },
+          "mean_absolute_evidence_gap": {
+            "type": "number",
+            "minimum": 0.0
+          },
+          "observed_actor_response_records": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "top_recurring_pattern": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "simulation_id",
+          "generated_at",
+          "readiness_status",
+          "observed_records",
+          "mean_absolute_score_error",
+          "mean_absolute_evidence_gap",
+          "observed_actor_response_records",
+          "top_recurring_pattern"
+        ]
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "generated_at",
+    "report_count",
+    "simulation_ids",
+    "readiness_summary",
+    "metric_trends",
+    "recurring_pattern_totals",
+    "learning_priorities",
+    "report_summaries"
+  ]
+}

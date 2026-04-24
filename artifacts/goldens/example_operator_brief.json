@@ -1,0 +1,94 @@
+{
+  "schema_version": "sim.v0.operator_brief.1",
+  "simulation_id": "sim_branch_compare_001",
+  "simulator_version": "sim-layer.v0.1.0",
+  "evaluated_at": "2026-04-21T10:00:00+07:00",
+  "lineage": {
+    "source_packet_lineage_id": "lineage.packet.sim_branch_compare_001",
+    "result_lineage_id": "lineage.packet.sim_branch_compare_001.result"
+  },
+  "brief": {
+    "decision_question": "Which path should we test next to get a credible market signal without overloading the operator?",
+    "goal_statement": "Validate a sustainable research-driven business path.",
+    "time_horizon": "90d",
+    "recommended_path": "scenario_mixed_mode",
+    "recommended_path_label": "Mixed Mode",
+    "why_it_wins": "scenario_mixed_mode leads because Learning Value is its strongest weighted advantage under the declared scoring framework.",
+    "overall_confidence": 0.4839,
+    "confidence_label": "low",
+    "confidence_caveats": [
+      "The favored scenario still rests on moderate confidence assumptions.",
+      "scenario_mixed_mode confidence is 0.48.",
+      "scenario_service_first confidence is 0.56."
+    ],
+    "top_decision_assumptions": [
+      {
+        "assumption_id": "c1",
+        "scope": "scenario",
+        "scenario_id": "scenario_mixed_mode",
+        "statement": "A mixed path will not create too much coordination drag for the operator.",
+        "confidence": 0.55,
+        "sensitivity": "high",
+        "source_type": null
+      },
+      {
+        "assumption_id": "shared_2",
+        "scope": "shared",
+        "scenario_id": null,
+        "statement": "Operator attention will remain the main limiting factor over the next 90 days.",
+        "confidence": 0.78,
+        "sensitivity": "high",
+        "source_type": "historical_run"
+      },
+      {
+        "assumption_id": "c2",
+        "scope": "scenario",
+        "scenario_id": "scenario_mixed_mode",
+        "statement": "Service insights will translate cleanly into one reusable automation step.",
+        "confidence": 0.64,
+        "sensitivity": "medium",
+        "source_type": "historical_run"
+      }
+    ],
+    "top_watchpoints": [
+      {
+        "step_label": "Prototype one repeatable internal tool from the service workflow",
+        "trigger": "If 'A mixed path will not create too much coordination drag for the operator.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+        "projected_risk": 4.9813,
+        "recommended_adjustment": "Reduce delivery breadth and retest willingness-to-pay before scaling the offer."
+      },
+      {
+        "step_label": "Pilot a narrow manual service",
+        "trigger": "If 'A mixed path will not create too much coordination drag for the operator.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+        "projected_risk": 4.5793,
+        "recommended_adjustment": "Reduce delivery breadth and retest willingness-to-pay before scaling the offer."
+      },
+      {
+        "step_label": "Run research interviews",
+        "trigger": "If 'A mixed path will not create too much coordination drag for the operator.' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+        "projected_risk": 4.1773,
+        "recommended_adjustment": "Re-open assumption review and run one narrower evidence loop before advancing."
+      }
+    ],
+    "missing_information": [
+      "Evidence for 'Prospects will pay for a narrow high-touch offer before a product exists.' could materially change the ranking.",
+      "Evidence for 'Users will adopt a prototype before receiving high-touch service support.' could materially change the ranking.",
+      "Evidence for 'The team can build a useful prototype quickly enough to preserve runway.' could materially change the ranking."
+    ],
+    "decision_reversal_signals": [
+      "Evidence for 'Prospects will pay for a narrow high-touch offer before a product exists.' could materially change the ranking.",
+      "Evidence for 'Users will adopt a prototype before receiving high-touch service support.' could materially change the ranking.",
+      "Evidence for 'The team can build a useful prototype quickly enough to preserve runway.' could materially change the ranking."
+    ],
+    "recommended_validation_step": {
+      "name": "Validate Mixed Mode weakest assumption",
+      "description": "Run a narrow buyer-conversation and paid-offer test against the favored scenario's core assumption.",
+      "why_this_next": "This next step reduces uncertainty around 'A mixed path will not create too much coordination drag for the operator.', which remains decision-critical."
+    },
+    "drilldown_artifacts": [
+      "decision_summary.json",
+      "risk_review.json",
+      "mission_control_bundle.json"
+    ]
+  }
+}

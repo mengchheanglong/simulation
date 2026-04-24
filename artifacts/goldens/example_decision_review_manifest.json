@@ -1,0 +1,39 @@
+{
+  "schema_version": "sim.v0.decision_review_manifest.1",
+  "generated_at": "2026-05-20T11:05:00+07:00",
+  "inputs": {
+    "bundle_paths": [
+      "artifacts/goldens/example_mission_control_bundle.json",
+      "artifacts/goldens/example_alternative_mission_control_bundle.json"
+    ],
+    "bundle_count": 2,
+    "baseline_simulation_id": "sim_branch_compare_001",
+    "policy_reference": {
+      "policy_id": "decision_review_policy_default",
+      "policy_version": "sim.v0.decision_review_policy.1",
+      "source_kind": "embedded_default",
+      "source_ref": null
+    }
+  },
+  "outputs": {
+    "decision_change_review_path": "artifacts/goldens/example_decision_change_review.json",
+    "decision_review_manifest_path": "artifacts/goldens/decision_review_manifest.json"
+  },
+  "review_summary": {
+    "baseline_simulation_id": "sim_branch_compare_001",
+    "latest_simulation_id": "sim_branch_compare_002",
+    "favored_path_changed": true,
+    "overall_change_severity": "high",
+    "operator_posture": "reconsider_favored_path",
+    "review_focus": [
+      "risk",
+      "recommendation",
+      "favored_path",
+      "external_actors",
+      "confidence",
+      "missing_information",
+      "calibration",
+      "assumptions"
+    ]
+  }
+}

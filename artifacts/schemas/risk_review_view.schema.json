@@ -1,0 +1,338 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RiskReviewView",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "simulation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evaluated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "lineage": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "source_packet_lineage_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "result_lineage_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "source_packet_lineage_id",
+        "result_lineage_id"
+      ]
+    },
+    "confidence_band": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "low": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "high": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "overall_confidence": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "low",
+        "high",
+        "overall_confidence",
+        "label"
+      ]
+    },
+    "scenario_risk_reviews": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "scenario_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "weighted_score": {
+            "type": "number",
+            "minimum": 0.0
+          },
+          "scenario_confidence": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 1.0
+          },
+          "primary_roles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "constrained_roles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "coordination_cost": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 10.0
+          },
+          "throughput_pressure": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 10.0
+          },
+          "review_bottleneck": {
+            "type": "string",
+            "minLength": 1
+          },
+          "primary_factors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "external_pressure_score": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 10.0
+          },
+          "delay_risk_score": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 10.0
+          },
+          "primary_external_actors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "competition_pressure": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 10.0
+          },
+          "adoption_friction": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 10.0
+          },
+          "ecosystem_volatility": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 10.0
+          },
+          "actor_responses": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "actor_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "actor_label": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "response_kind": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "effect_direction": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "response_timing": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "response_intensity": {
+                  "type": "number",
+                  "minimum": 0.0,
+                  "maximum": 10.0
+                }
+              },
+              "required": [
+                "actor_id",
+                "actor_label",
+                "response_kind",
+                "effect_direction",
+                "response_timing",
+                "response_intensity"
+              ]
+            }
+          },
+          "interaction_kinds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "relationship_edge_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "support_edge_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "pressure_edge_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "highest_centrality_actor_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "projected_signal_window": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "low": {
+                "type": "number"
+              },
+              "expected": {
+                "type": "number"
+              },
+              "high": {
+                "type": "number"
+              },
+              "unit": {
+                "type": "string",
+                "minLength": 1
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "low",
+              "expected",
+              "high",
+              "unit",
+              "label"
+            ]
+          },
+          "breaks_first": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "uncertainties": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "lock_in_risks": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "operator_attention_dependencies": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "fragile_points": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "bottlenecks": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "scenario_id",
+          "weighted_score",
+          "scenario_confidence",
+          "primary_roles",
+          "constrained_roles",
+          "coordination_cost",
+          "throughput_pressure",
+          "review_bottleneck",
+          "primary_factors",
+          "external_pressure_score",
+          "delay_risk_score",
+          "primary_external_actors",
+          "competition_pressure",
+          "adoption_friction",
+          "ecosystem_volatility",
+          "actor_responses",
+          "interaction_kinds",
+          "relationship_edge_count",
+          "support_edge_count",
+          "pressure_edge_count",
+          "highest_centrality_actor_ids",
+          "projected_signal_window",
+          "breaks_first",
+          "uncertainties",
+          "lock_in_risks",
+          "operator_attention_dependencies",
+          "fragile_points",
+          "bottlenecks"
+        ]
+      }
+    },
+    "global_watchpoints": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "simulation_id",
+    "evaluated_at",
+    "lineage",
+    "confidence_band",
+    "scenario_risk_reviews",
+    "global_watchpoints"
+  ]
+}
