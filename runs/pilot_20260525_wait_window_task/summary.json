@@ -1,0 +1,72 @@
+{
+  "schema_version": "sim.v0.result_report.compact.1",
+  "simulation_id": "sim_ask_1779723656535_4d9978",
+  "simulator_version": "sim-layer.v0.1.0",
+  "evaluated_at": "2026-05-25T15:40:56.537822+00:00",
+  "lineage": {
+    "source_packet_lineage_id": "lineage.packet.sim_ask_1779723656535_4d9978",
+    "result_lineage_id": "lineage.packet.sim_ask_1779723656535_4d9978.result"
+  },
+  "favored_scenario_id": "scenario_counterfactual_replay_scaffolding",
+  "ranking": [
+    "scenario_counterfactual_replay_scaffolding",
+    "scenario_sensitivity_findings_persistence",
+    "scenario_gate_a_first_time_user_test"
+  ],
+  "overall_confidence": 0.4848,
+  "confidence_label": "low",
+  "main_reason": "scenario_counterfactual_replay_scaffolding leads because Time to Signal is its strongest weighted advantage under the declared scoring framework.",
+  "recommended_validation_step": {
+    "name": "Validate Counterfactual replay scaffolding weakest assumption",
+    "description": "Run the smallest external validation loop that directly tests the favored scenario's weakest assumption.",
+    "why_this_next": "This next step reduces uncertainty around 'Having replay ready before the first outcome will make the calibration review sharper and prevent manual hindsight analysis', which remains decision-critical."
+  },
+  "favored_uncertainty_range": {
+    "low": 4.6699,
+    "expected": 5.2699,
+    "high": 5.8699,
+    "label": "tight"
+  },
+  "favored_projected_signal_window": {
+    "low": 4.55,
+    "expected": 7.0,
+    "high": 7.0,
+    "unit": "days",
+    "label": "fast"
+  },
+  "scenario_scoreboard": [
+    {
+      "scenario_id": "scenario_counterfactual_replay_scaffolding",
+      "weighted_score": 5.2699,
+      "scenario_confidence": 0.4848,
+      "constrained_roles": [],
+      "primary_factors": [],
+      "primary_external_actors": [],
+      "ecosystem_volatility": 0.0,
+      "primary_actor_response_kinds": [],
+      "score_range_label": "tight"
+    },
+    {
+      "scenario_id": "scenario_sensitivity_findings_persistence",
+      "weighted_score": 4.9423,
+      "scenario_confidence": 0.4848,
+      "constrained_roles": [],
+      "primary_factors": [],
+      "primary_external_actors": [],
+      "ecosystem_volatility": 0.0,
+      "primary_actor_response_kinds": [],
+      "score_range_label": "tight"
+    },
+    {
+      "scenario_id": "scenario_gate_a_first_time_user_test",
+      "weighted_score": 4.9423,
+      "scenario_confidence": 0.4848,
+      "constrained_roles": [],
+      "primary_factors": [],
+      "primary_external_actors": [],
+      "ecosystem_volatility": 0.0,
+      "primary_actor_response_kinds": [],
+      "score_range_label": "tight"
+    }
+  ]
+}

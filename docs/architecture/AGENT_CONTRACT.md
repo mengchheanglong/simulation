@@ -74,6 +74,26 @@ It is a bounded summary of:
 - recommended next action
 - stable refs to the deeper artifacts
 
+## Sensitivity Checks
+
+Use the one-call result object's `with_overrides(...)` method when you need to answer "what would change the ranking?"
+
+```python
+from simulation_layer.examples import simulate_decision
+
+run = simulate_decision(
+    decision_question="Which path should we test?",
+    candidates=[
+        {"name": "Service Probe", "core_assumption": "Buyers will pay for the narrow offer."},
+        {"name": "Tool Probe", "core_assumption": "Users will adopt a thin prototype."},
+    ],
+)
+shifted = run.with_overrides({"a_1_service_probe.confidence": 0.25})
+```
+
+Override keys may use `assumption_id`, `assumption_id.confidence`, `shared.assumption_id`, or `scenario_id.assumption_id`.
+The method re-runs the existing deterministic engine against a copied packet and returns another typed result object.
+
 ## Secondary Stable Artifacts
 
 Agents may then read:
@@ -107,6 +127,7 @@ Do not default to changing:
 - scoring heuristics to solve a UX problem
 - adjacent packages when the problem is in the core operator or agent path
 - `references/oasis` or `references/MiroFish`
+- MiroFish CLI integration unless `docs/runbooks/MIROFISH_CLI_SMOKE_TEST_REPORT.md` has been superseded by a passing smoke test
 - schemas or goldens unless the real contract changed
 - world-runtime, execution-integration, or learning-pipeline behavior when the issue is default-path clarity
 

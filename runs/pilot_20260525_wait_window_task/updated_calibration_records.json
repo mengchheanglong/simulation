@@ -1,0 +1,178 @@
+[
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1779723656535_4d9978",
+    "scenario_id": "scenario_counterfactual_replay_scaffolding",
+    "observed_at": "2026-07-14T12:05:00+00:00",
+    "outcome_status": "observed",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_1_counterfactual_replay_scaffolding",
+        "statement": "Having replay ready before the first outcome will make the calibration review sharper and prevent manual hindsight analysis",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 5.2699,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Time to Signal looks strong because the scenario scores 6.2/10 on this criterion.",
+        "Reversibility looks strong because the scenario scores 5.9/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {
+      "realized_score": 7.1,
+      "evidence_strength": 0.8,
+      "observed_upside": [
+        "Counterfactual replay scaffolding landed in simulation_layer/calibration/counterfactual.py with unit and CLI coverage.",
+        "First real observed outcomes can now populate counterfactual_replay_corpus.json without inventing parallel realities.",
+        "Scaffolding reused existing deterministic evaluation and calibration contracts rather than new scoring semantics."
+      ],
+      "observed_downside": [
+        "Value was latent until outcomes were recorded; the wait-window benefit only fully appears at the first calibration review."
+      ],
+      "actor_response_signals": []
+    },
+    "delta_notes": [
+      "Realized score exceeded prediction by 1.83 points.",
+      "Observed evidence strength was stronger than predicted confidence (0.80 vs 0.48).",
+      "No observed external actor response signals were recorded.",
+      "Outcome status moved to 'observed'.",
+      "Operator followed the recommendation. Replay scaffolding is ready and is being exercised by the first outcome close-out."
+    ],
+    "confidence_adjustment_note": "Increase confidence modestly for similar scenarios; reality outperformed prediction with stronger evidence.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1779723656535_4d9978.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1779723656535_4d9978.result.calibration.scenario_counterfactual_replay_scaffolding",
+      "parent_lineage_id": "lineage.packet.sim_ask_1779723656535_4d9978.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_counterfactual_replay_scaffolding"
+    }
+  },
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1779723656535_4d9978",
+    "scenario_id": "scenario_sensitivity_findings_persistence",
+    "observed_at": "2026-07-14T12:05:00+00:00",
+    "outcome_status": "partial",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_2_sensitivity_findings_persistence",
+        "statement": "Saving slider discoveries will preserve operator learning that currently disappears after exploration",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 4.9423,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 5.5/10 on this criterion.",
+        "Time to Signal looks strong because the scenario scores 5.5/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {
+      "realized_score": 5.0,
+      "evidence_strength": 0.55,
+      "observed_upside": [
+        "Sensitivity re-evaluation exists for Python callers via with_overrides and evaluate_with_assumption_confidence_overrides.",
+        "Pilot log captured manual sensitivity findings for both early decisions."
+      ],
+      "observed_downside": [
+        "There is no first-class persisted sensitivity-findings artifact written by default run/update flows.",
+        "Findings still depend on operator notes rather than a durable machine-readable sensitivity report per run."
+      ],
+      "actor_response_signals": []
+    },
+    "delta_notes": [
+      "Realized score closely matched prediction (delta +0.06).",
+      "Observed evidence strength was close to predicted confidence (0.55 vs 0.48).",
+      "No observed external actor response signals were recorded.",
+      "Outcome status moved to 'partial'.",
+      "Backend sensitivity is real; persistence as a default pilot artifact is still incomplete."
+    ],
+    "confidence_adjustment_note": "Hold confidence nearly steady; observed reality remained close enough to the original prediction.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1779723656535_4d9978.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1779723656535_4d9978.result.calibration.scenario_sensitivity_findings_persistence",
+      "parent_lineage_id": "lineage.packet.sim_ask_1779723656535_4d9978.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_sensitivity_findings_persistence"
+    }
+  },
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1779723656535_4d9978",
+    "scenario_id": "scenario_gate_a_first_time_user_test",
+    "observed_at": "2026-07-14T12:05:00+00:00",
+    "outcome_status": "invalidated",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_3_gate_a_first_time_user_test",
+        "statement": "A real first-time user test will expose onboarding friction before more engineering",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 4.9423,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 5.5/10 on this criterion.",
+        "Time to Signal looks strong because the scenario scores 5.5/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {
+      "realized_score": 2.5,
+      "evidence_strength": 0.35,
+      "observed_upside": [
+        "Infrastructure for Gate A exists: ask CLI and simulate_decision can produce a brief quickly."
+      ],
+      "observed_downside": [
+        "No external first-time user test was executed; Gate A remains unchecked in PHASE_1_EXIT_GATE_REPORT.md.",
+        "Choosing this wait-window task would not have closed the calibration loop or produced observed outcomes."
+      ],
+      "actor_response_signals": []
+    },
+    "delta_notes": [
+      "Realized score lagged prediction by 2.44 points.",
+      "Observed evidence strength was weaker than predicted confidence (0.35 vs 0.48).",
+      "No observed external actor response signals were recorded.",
+      "Outcome status moved to 'invalidated'.",
+      "Still valuable later, but not shipped as the wait-window task and not completed by the outcome check date."
+    ],
+    "confidence_adjustment_note": "Reduce confidence for similar scenarios; the observed outcome invalidated the predicted path.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1779723656535_4d9978.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1779723656535_4d9978.result.calibration.scenario_gate_a_first_time_user_test",
+      "parent_lineage_id": "lineage.packet.sim_ask_1779723656535_4d9978.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_gate_a_first_time_user_test"
+    }
+  }
+]

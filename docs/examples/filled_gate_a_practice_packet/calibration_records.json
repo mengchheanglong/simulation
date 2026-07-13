@@ -1,0 +1,131 @@
+[
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1783963403488_1e82a9",
+    "scenario_id": "scenario_customer_interviews",
+    "observed_at": null,
+    "outcome_status": "pending",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_1_customer_interviews",
+        "statement": "Five targeted interviews will surface whether demand is real",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 5.5411,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 6.5/10 on this criterion.",
+        "Time to Signal looks strong because the scenario scores 6.2/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {},
+    "delta_notes": [
+      "Awaiting real-world observation."
+    ],
+    "confidence_adjustment_note": "No adjustment yet; reality has not been observed.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1783963403488_1e82a9.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783963403488_1e82a9.result.calibration.scenario_customer_interviews",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783963403488_1e82a9.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_customer_interviews"
+    }
+  },
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1783963403488_1e82a9",
+    "scenario_id": "scenario_landing_page_waitlist",
+    "observed_at": null,
+    "outcome_status": "pending",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_2_landing_page_waitlist",
+        "statement": "A simple waitlist conversion rate will prove or kill interest faster than interviews",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 5.4982,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 6.5/10 on this criterion.",
+        "Time to Signal looks strong because the scenario scores 6.1/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {},
+    "delta_notes": [
+      "Awaiting real-world observation."
+    ],
+    "confidence_adjustment_note": "No adjustment yet; reality has not been observed.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1783963403488_1e82a9.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783963403488_1e82a9.result.calibration.scenario_landing_page_waitlist",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783963403488_1e82a9.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_landing_page_waitlist"
+    }
+  },
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1783963403488_1e82a9",
+    "scenario_id": "scenario_manual_concierge_service",
+    "observed_at": null,
+    "outcome_status": "pending",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_3_manual_concierge_service",
+        "statement": "Doing the service by hand will teach the workflow before any build",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 5.2937,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Reversibility looks strong because the scenario scores 6.8/10 on this criterion.",
+        "Time to Signal looks strong because the scenario scores 5.9/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {},
+    "delta_notes": [
+      "Awaiting real-world observation."
+    ],
+    "confidence_adjustment_note": "No adjustment yet; reality has not been observed.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1783963403488_1e82a9.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783963403488_1e82a9.result.calibration.scenario_manual_concierge_service",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783963403488_1e82a9.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_manual_concierge_service"
+    }
+  }
+]

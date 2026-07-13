@@ -1,0 +1,60 @@
+{
+  "schema_version": "sim.v0.operator_brief.1",
+  "simulation_id": "sim_ask_1783963403488_1e82a9",
+  "simulator_version": "sim-layer.v0.1.0",
+  "evaluated_at": "2026-07-13T17:23:23.490356+00:00",
+  "lineage": {
+    "source_packet_lineage_id": "lineage.packet.sim_ask_1783963403488_1e82a9",
+    "result_lineage_id": "lineage.packet.sim_ask_1783963403488_1e82a9.result"
+  },
+  "brief": {
+    "decision_question": "Which validation experiment should we run next for a narrow offer?",
+    "goal_statement": "Which validation experiment should we run next for a narrow offer?",
+    "time_horizon": "30d",
+    "recommended_path": "scenario_customer_interviews",
+    "recommended_path_label": "Customer interviews",
+    "why_it_wins": "scenario_customer_interviews leads because Learning Value is its strongest weighted advantage under the declared scoring framework.",
+    "overall_confidence": 0.4848,
+    "confidence_label": "low",
+    "confidence_caveats": [
+      "The favored scenario still rests on moderate confidence assumptions.",
+      "The top-two scenarios are close enough that a small evidence update could change the ranking.",
+      "scenario_customer_interviews confidence is 0.48."
+    ],
+    "top_decision_assumptions": [
+      {
+        "assumption_id": "a_1_customer_interviews",
+        "scope": "scenario",
+        "scenario_id": "scenario_customer_interviews",
+        "statement": "Five targeted interviews will surface whether demand is real",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_type": null
+      }
+    ],
+    "top_watchpoints": [
+      {
+        "step_label": "Test: Customer interviews",
+        "trigger": "If 'Five targeted interviews will surface whether demand is real' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+        "projected_risk": 3.2,
+        "recommended_adjustment": "Re-open assumption review and run one narrower evidence loop before advancing."
+      }
+    ],
+    "missing_information": [
+      "Additional market feedback would still improve calibration against reality."
+    ],
+    "decision_reversal_signals": [
+      "Additional market feedback would still improve calibration against reality."
+    ],
+    "recommended_validation_step": {
+      "name": "Validate Customer interviews weakest assumption",
+      "description": "Run the smallest external validation loop that directly tests the favored scenario's weakest assumption.",
+      "why_this_next": "This next step reduces uncertainty around 'Five targeted interviews will surface whether demand is real', which remains decision-critical."
+    },
+    "drilldown_artifacts": [
+      "decision_summary.json",
+      "risk_review.json",
+      "mission_control_bundle.json"
+    ]
+  }
+}

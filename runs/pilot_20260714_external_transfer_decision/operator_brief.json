@@ -1,0 +1,60 @@
+{
+  "schema_version": "sim.v0.operator_brief.1",
+  "simulation_id": "sim_ask_1783963380683_fabb88",
+  "simulator_version": "sim-layer.v0.1.0",
+  "evaluated_at": "2026-07-13T17:23:00.684827+00:00",
+  "lineage": {
+    "source_packet_lineage_id": "lineage.packet.sim_ask_1783963380683_fabb88",
+    "result_lineage_id": "lineage.packet.sim_ask_1783963380683_fabb88.result"
+  },
+  "brief": {
+    "decision_question": "For a solo operator with limited weekly focus time, which personal work commitment should get the next two-week block?",
+    "goal_statement": "For a solo operator with limited weekly focus time, which personal work commitment should get the next two-week block?",
+    "time_horizon": "30d",
+    "recommended_path": "scenario_health_and_schedule_reset",
+    "recommended_path_label": "Health and schedule reset",
+    "why_it_wins": "scenario_health_and_schedule_reset leads because Learning Value is its strongest weighted advantage under the declared scoring framework.",
+    "overall_confidence": 0.4848,
+    "confidence_label": "low",
+    "confidence_caveats": [
+      "The favored scenario still rests on moderate confidence assumptions.",
+      "The top-two scenarios are close enough that a small evidence update could change the ranking.",
+      "scenario_health_and_schedule_reset confidence is 0.48."
+    ],
+    "top_decision_assumptions": [
+      {
+        "assumption_id": "a_3_health_and_schedule_reset",
+        "scope": "scenario",
+        "scenario_id": "scenario_health_and_schedule_reset",
+        "statement": "Without a sustainable weekly schedule, both project and portfolio work will slip again",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_type": null
+      }
+    ],
+    "top_watchpoints": [
+      {
+        "step_label": "Test: Health and schedule reset",
+        "trigger": "If 'Without a sustainable weekly schedule, both project and portfolio work will slip again' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+        "projected_risk": 2.725,
+        "recommended_adjustment": "Re-open assumption review and run one narrower evidence loop before advancing."
+      }
+    ],
+    "missing_information": [
+      "Additional market feedback would still improve calibration against reality."
+    ],
+    "decision_reversal_signals": [
+      "Additional market feedback would still improve calibration against reality."
+    ],
+    "recommended_validation_step": {
+      "name": "Validate Health and schedule reset weakest assumption",
+      "description": "Run the smallest external validation loop that directly tests the favored scenario's weakest assumption.",
+      "why_this_next": "This next step reduces uncertainty around 'Without a sustainable weekly schedule, both project and portfolio work will slip again', which remains decision-critical."
+    },
+    "drilldown_artifacts": [
+      "decision_summary.json",
+      "risk_review.json",
+      "mission_control_bundle.json"
+    ]
+  }
+}

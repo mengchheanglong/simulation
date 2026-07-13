@@ -1,0 +1,689 @@
+{
+  "schema_version": "sim.v0.result.1",
+  "simulator_version": "sim-layer.v0.1.0",
+  "simulation_id": "sim_ask_1783962817254_8568d5",
+  "evaluated_at": "2026-07-13T17:13:37.261059+00:00",
+  "scenario_results": [
+    {
+      "scenario_id": "scenario_author_three_more_pilot_decisions_this_week",
+      "assumptions": [
+        {
+          "assumption_id": "a_1_author_three_more_pilot_decisions_this_week",
+          "statement": "Pilot volume is the main missing input for useful calibration patterns",
+          "type": "operational",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "scores": [
+        {
+          "criterion_id": "progress",
+          "criterion_label": "Expected Progress",
+          "value": 5.045,
+          "weighted_value": 0.7567,
+          "rationale": "Progress combines assumption strength, learning speed, leverage, downside control, role throughput drag, and environment pressure."
+        },
+        {
+          "criterion_id": "time_to_signal",
+          "criterion_label": "Time to Signal",
+          "value": 6.357,
+          "weighted_value": 1.9071,
+          "rationale": "Time-to-signal is estimated from plan words plus copied-state coordination friction and delay pressure."
+        },
+        {
+          "criterion_id": "learning_value",
+          "criterion_label": "Learning Value",
+          "value": 6.5,
+          "weighted_value": 1.95,
+          "rationale": "Learning value increases when the scenario is rich in interview, experiment, and validation moves."
+        },
+        {
+          "criterion_id": "reversibility",
+          "criterion_label": "Reversibility",
+          "value": 5.9,
+          "weighted_value": 0.59,
+          "rationale": "Reversibility rewards narrow, pilot-like plans and penalizes lock-in heavy moves."
+        },
+        {
+          "criterion_id": "operator_load",
+          "criterion_label": "Operator Load",
+          "value": 2.65,
+          "weighted_value": 0.1325,
+          "rationale": "Operator-load score is the inverse of expected attention and coordination burden."
+        },
+        {
+          "criterion_id": "risk_exposure",
+          "criterion_label": "Risk Exposure",
+          "value": 3.23,
+          "weighted_value": 0.323,
+          "rationale": "Risk exposure is derived from burden, assumption fragility, lock-in indicators, and external pressure."
+        }
+      ],
+      "weighted_score": 5.6593,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 6.5/10 on this criterion.",
+        "Time to Signal looks strong because the scenario scores 6.4/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "bottlenecks": [
+        "limited operator attention"
+      ],
+      "fragile_points": [
+        "The scenario has no high-sensitivity assumptions flagged in the input."
+      ],
+      "hidden_dependencies": [
+        "No dominant hidden dependency surfaced by the heuristic pass."
+      ],
+      "second_order_effects": [
+        "Second-order effects remain modest or ambiguous under the current heuristic pass."
+      ],
+      "risk_map": {
+        "breaks_first": [
+          "Operator throughput breaks first under sustained review pressure.",
+          "Cross-role coordination breaks first if decisions stack up.",
+          "Budget runway breaks first if signal takes longer than expected."
+        ],
+        "uncertainties": [
+          "Uncertainty remains high around: Pilot volume is the main missing input for useful calibration patterns"
+        ],
+        "operator_attention_dependencies": [
+          "Operator attention demand appears bounded in the current plan shape.",
+          "No dominant review bottleneck is projected from the copied org-state slice."
+        ],
+        "lock_in_risks": [
+          "Major lock-in signals are limited in the current scenario description."
+        ],
+        "reversibility_risks": [
+          "The scenario remains reasonably reversible under early evidence."
+        ]
+      },
+      "role_interaction": {
+        "primary_roles": [
+          "tester"
+        ],
+        "constrained_roles": [],
+        "coordination_cost": 1.4,
+        "throughput_pressure": 2.5,
+        "review_bottleneck": "No dominant review bottleneck is projected from the copied org-state slice.",
+        "interaction_notes": [
+          "Testing and validation roles can slow unsafe commitments while improving evidence quality."
+        ]
+      },
+      "environment_assessment": {
+        "primary_factors": [],
+        "external_pressure_score": 3.5,
+        "delay_risk_score": 2.5,
+        "market_signal_clarity": 5.0,
+        "uncertainty_penalty": 0.35,
+        "assessment_notes": [
+          "Environment conditions remain bounded in the current copied-state projection."
+        ]
+      },
+      "weighted_score_range": {
+        "low": 5.1133,
+        "expected": 5.6593,
+        "high": 6.2053,
+        "unit": "weighted_score",
+        "label": "tight",
+        "notes": [
+          "Range widens when copied-state constraints and uncertainty penalties are higher.",
+          "This is a deterministic uncertainty band, not a probabilistic forecast."
+        ]
+      },
+      "projected_signal_window": {
+        "low": 7.09,
+        "expected": 10.9,
+        "high": 14.72,
+        "unit": "days",
+        "label": "fast",
+        "notes": [
+          "Signal timing reflects plan length plus copied-state coordination and delay pressure.",
+          "High-end timing assumes slower evidence loops under friction."
+        ]
+      },
+      "progression_steps": [
+        {
+          "step_id": "scenario_author_three_more_pilot_decisions_this_week.step_1",
+          "label": "Test: Author three more pilot decisions this week",
+          "phase_index": 1,
+          "timing_range": {
+            "low": 7.09,
+            "expected": 10.9,
+            "high": 14.72,
+            "unit": "days",
+            "label": "projected_step_window",
+            "notes": [
+              "Step timing is cumulative and deterministic from the scenario progression model."
+            ]
+          },
+          "gating_factor": "normal bounded execution pacing",
+          "uncertainty_note": "Evidence quality at this step can shift the later ranking materially."
+        }
+      ],
+      "shadow_execution_trace": [
+        {
+          "step_id": "scenario_author_three_more_pilot_decisions_this_week.step_1",
+          "label": "Test: Author three more pilot decisions this week",
+          "phase_index": 1,
+          "step_type": "validation",
+          "cumulative_progress": 1.0,
+          "cumulative_learning": 1.325,
+          "cumulative_risk": 1.75,
+          "cumulative_decision_debt": 1.025,
+          "confidence_after_step": 0.5237,
+          "signal_reached": false,
+          "phase_adaptation_status": "none",
+          "branch_selected_adjustment": null,
+          "branch_outcomes": [
+            {
+              "branch_kind": "early_signal",
+              "trigger": "If 'Test: Author three more pilot decisions this week' resolves uncertainty materially faster than the expected 10.9 days, branch into focused validation.",
+              "projected_progress": 2.1,
+              "projected_learning": 2.175,
+              "projected_risk": 1.25,
+              "projected_decision_debt": 0.35,
+              "projected_confidence": 0.6037,
+              "recommended_adjustment": "Tighten scope and run an external validation loop before broadening the plan."
+            },
+            {
+              "branch_kind": "assumption_failure",
+              "trigger": "If 'Pilot volume is the main missing input for useful calibration patterns' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+              "projected_progress": 0.0,
+              "projected_learning": 1.65,
+              "projected_risk": 2.725,
+              "projected_decision_debt": 1.875,
+              "projected_confidence": 0.3937,
+              "recommended_adjustment": "Re-open assumption review and run one narrower evidence loop before advancing."
+            }
+          ],
+          "notes": [
+            "Step type: validation.",
+            "Evidence quality at this step can shift the later ranking materially."
+          ]
+        }
+      ],
+      "external_actor_assessment": null
+    },
+    {
+      "scenario_id": "scenario_run_gate_a_first_time_user_test",
+      "assumptions": [
+        {
+          "assumption_id": "a_3_run_gate_a_first_time_user_test",
+          "statement": "Without an external user timing Gate A, Phase 1 completion and adoption claims stay unproven",
+          "type": "operational",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "scores": [
+        {
+          "criterion_id": "progress",
+          "criterion_label": "Expected Progress",
+          "value": 4.709,
+          "weighted_value": 0.7063,
+          "rationale": "Progress combines assumption strength, learning speed, leverage, downside control, role throughput drag, and environment pressure."
+        },
+        {
+          "criterion_id": "time_to_signal",
+          "criterion_label": "Time to Signal",
+          "value": 5.457,
+          "weighted_value": 1.6371,
+          "rationale": "Time-to-signal is estimated from plan words plus copied-state coordination friction and delay pressure."
+        },
+        {
+          "criterion_id": "learning_value",
+          "criterion_label": "Learning Value",
+          "value": 5.5,
+          "weighted_value": 1.65,
+          "rationale": "Learning value increases when the scenario is rich in interview, experiment, and validation moves."
+        },
+        {
+          "criterion_id": "reversibility",
+          "criterion_label": "Reversibility",
+          "value": 5.0,
+          "weighted_value": 0.5,
+          "rationale": "Reversibility rewards narrow, pilot-like plans and penalizes lock-in heavy moves."
+        },
+        {
+          "criterion_id": "operator_load",
+          "criterion_label": "Operator Load",
+          "value": 2.65,
+          "weighted_value": 0.1325,
+          "rationale": "Operator-load score is the inverse of expected attention and coordination burden."
+        },
+        {
+          "criterion_id": "risk_exposure",
+          "criterion_label": "Risk Exposure",
+          "value": 3.23,
+          "weighted_value": 0.323,
+          "rationale": "Risk exposure is derived from burden, assumption fragility, lock-in indicators, and external pressure."
+        }
+      ],
+      "weighted_score": 4.9489,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 5.5/10 on this criterion.",
+        "Time to Signal looks strong because the scenario scores 5.5/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "bottlenecks": [
+        "limited operator attention"
+      ],
+      "fragile_points": [
+        "The scenario has no high-sensitivity assumptions flagged in the input."
+      ],
+      "hidden_dependencies": [
+        "No dominant hidden dependency surfaced by the heuristic pass."
+      ],
+      "second_order_effects": [
+        "Second-order effects remain modest or ambiguous under the current heuristic pass."
+      ],
+      "risk_map": {
+        "breaks_first": [
+          "Operator throughput breaks first under sustained review pressure.",
+          "Cross-role coordination breaks first if decisions stack up.",
+          "Budget runway breaks first if signal takes longer than expected."
+        ],
+        "uncertainties": [
+          "Uncertainty remains high around: Without an external user timing Gate A, Phase 1 completion and adoption claims stay unproven"
+        ],
+        "operator_attention_dependencies": [
+          "Operator attention demand appears bounded in the current plan shape.",
+          "No dominant review bottleneck is projected from the copied org-state slice."
+        ],
+        "lock_in_risks": [
+          "Major lock-in signals are limited in the current scenario description."
+        ],
+        "reversibility_risks": [
+          "The scenario remains reasonably reversible under early evidence."
+        ]
+      },
+      "role_interaction": {
+        "primary_roles": [
+          "tester"
+        ],
+        "constrained_roles": [],
+        "coordination_cost": 1.4,
+        "throughput_pressure": 2.5,
+        "review_bottleneck": "No dominant review bottleneck is projected from the copied org-state slice.",
+        "interaction_notes": [
+          "Testing and validation roles can slow unsafe commitments while improving evidence quality."
+        ]
+      },
+      "environment_assessment": {
+        "primary_factors": [],
+        "external_pressure_score": 3.5,
+        "delay_risk_score": 2.5,
+        "market_signal_clarity": 5.55,
+        "uncertainty_penalty": 0.35,
+        "assessment_notes": [
+          "Environment conditions remain bounded in the current copied-state projection."
+        ]
+      },
+      "weighted_score_range": {
+        "low": 4.4029,
+        "expected": 4.9489,
+        "high": 5.4949,
+        "unit": "weighted_score",
+        "label": "tight",
+        "notes": [
+          "Range widens when copied-state constraints and uncertainty penalties are higher.",
+          "This is a deterministic uncertainty band, not a probabilistic forecast."
+        ]
+      },
+      "projected_signal_window": {
+        "low": 7.09,
+        "expected": 10.9,
+        "high": 14.72,
+        "unit": "days",
+        "label": "fast",
+        "notes": [
+          "Signal timing reflects plan length plus copied-state coordination and delay pressure.",
+          "High-end timing assumes slower evidence loops under friction."
+        ]
+      },
+      "progression_steps": [
+        {
+          "step_id": "scenario_run_gate_a_first_time_user_test.step_1",
+          "label": "Test: Run Gate A first-time user test",
+          "phase_index": 1,
+          "timing_range": {
+            "low": 7.09,
+            "expected": 10.9,
+            "high": 14.72,
+            "unit": "days",
+            "label": "projected_step_window",
+            "notes": [
+              "Step timing is cumulative and deterministic from the scenario progression model."
+            ]
+          },
+          "gating_factor": "normal bounded execution pacing",
+          "uncertainty_note": "Evidence quality at this step can shift the later ranking materially."
+        }
+      ],
+      "shadow_execution_trace": [
+        {
+          "step_id": "scenario_run_gate_a_first_time_user_test.step_1",
+          "label": "Test: Run Gate A first-time user test",
+          "phase_index": 1,
+          "step_type": "validation",
+          "cumulative_progress": 1.0,
+          "cumulative_learning": 1.325,
+          "cumulative_risk": 1.75,
+          "cumulative_decision_debt": 1.025,
+          "confidence_after_step": 0.5237,
+          "signal_reached": false,
+          "phase_adaptation_status": "none",
+          "branch_selected_adjustment": null,
+          "branch_outcomes": [
+            {
+              "branch_kind": "early_signal",
+              "trigger": "If 'Test: Run Gate A first-time user test' resolves uncertainty materially faster than the expected 10.9 days, branch into focused validation.",
+              "projected_progress": 2.144,
+              "projected_learning": 2.2025,
+              "projected_risk": 1.2335,
+              "projected_decision_debt": 0.35,
+              "projected_confidence": 0.607,
+              "recommended_adjustment": "Tighten scope and run an external validation loop before broadening the plan."
+            },
+            {
+              "branch_kind": "assumption_failure",
+              "trigger": "If 'Without an external user timing Gate A, Phase 1 completion and adoption claims stay unproven' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+              "projected_progress": 0.0,
+              "projected_learning": 1.65,
+              "projected_risk": 2.725,
+              "projected_decision_debt": 1.875,
+              "projected_confidence": 0.3937,
+              "recommended_adjustment": "Re-open assumption review and run one narrower evidence loop before advancing."
+            }
+          ],
+          "notes": [
+            "Step type: validation.",
+            "Evidence quality at this step can shift the later ranking materially."
+          ]
+        }
+      ],
+      "external_actor_assessment": null
+    },
+    {
+      "scenario_id": "scenario_persist_sensitivity_findings_by_default",
+      "assumptions": [
+        {
+          "assumption_id": "a_2_persist_sensitivity_findings_by_default",
+          "statement": "Operators lose decision-changing sensitivity insights without a durable artifact",
+          "type": "operational",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "scores": [
+        {
+          "criterion_id": "progress",
+          "criterion_label": "Expected Progress",
+          "value": 4.665,
+          "weighted_value": 0.6997,
+          "rationale": "Progress combines assumption strength, learning speed, leverage, downside control, role throughput drag, and environment pressure."
+        },
+        {
+          "criterion_id": "time_to_signal",
+          "criterion_label": "Time to Signal",
+          "value": 5.457,
+          "weighted_value": 1.6371,
+          "rationale": "Time-to-signal is estimated from plan words plus copied-state coordination friction and delay pressure."
+        },
+        {
+          "criterion_id": "learning_value",
+          "criterion_label": "Learning Value",
+          "value": 5.5,
+          "weighted_value": 1.65,
+          "rationale": "Learning value increases when the scenario is rich in interview, experiment, and validation moves."
+        },
+        {
+          "criterion_id": "reversibility",
+          "criterion_label": "Reversibility",
+          "value": 5.0,
+          "weighted_value": 0.5,
+          "rationale": "Reversibility rewards narrow, pilot-like plans and penalizes lock-in heavy moves."
+        },
+        {
+          "criterion_id": "operator_load",
+          "criterion_label": "Operator Load",
+          "value": 2.65,
+          "weighted_value": 0.1325,
+          "rationale": "Operator-load score is the inverse of expected attention and coordination burden."
+        },
+        {
+          "criterion_id": "risk_exposure",
+          "criterion_label": "Risk Exposure",
+          "value": 3.23,
+          "weighted_value": 0.323,
+          "rationale": "Risk exposure is derived from burden, assumption fragility, lock-in indicators, and external pressure."
+        }
+      ],
+      "weighted_score": 4.9423,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 5.5/10 on this criterion.",
+        "Time to Signal looks strong because the scenario scores 5.5/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "bottlenecks": [
+        "limited operator attention"
+      ],
+      "fragile_points": [
+        "The scenario has no high-sensitivity assumptions flagged in the input."
+      ],
+      "hidden_dependencies": [
+        "No dominant hidden dependency surfaced by the heuristic pass."
+      ],
+      "second_order_effects": [
+        "Second-order effects remain modest or ambiguous under the current heuristic pass."
+      ],
+      "risk_map": {
+        "breaks_first": [
+          "Operator throughput breaks first under sustained review pressure.",
+          "Cross-role coordination breaks first if decisions stack up.",
+          "Budget runway breaks first if signal takes longer than expected."
+        ],
+        "uncertainties": [
+          "Uncertainty remains high around: Operators lose decision-changing sensitivity insights without a durable artifact"
+        ],
+        "operator_attention_dependencies": [
+          "Operator attention demand appears bounded in the current plan shape.",
+          "No dominant review bottleneck is projected from the copied org-state slice."
+        ],
+        "lock_in_risks": [
+          "Major lock-in signals are limited in the current scenario description."
+        ],
+        "reversibility_risks": [
+          "The scenario remains reasonably reversible under early evidence."
+        ]
+      },
+      "role_interaction": {
+        "primary_roles": [
+          "tester"
+        ],
+        "constrained_roles": [],
+        "coordination_cost": 1.4,
+        "throughput_pressure": 2.5,
+        "review_bottleneck": "No dominant review bottleneck is projected from the copied org-state slice.",
+        "interaction_notes": [
+          "Testing and validation roles can slow unsafe commitments while improving evidence quality."
+        ]
+      },
+      "environment_assessment": {
+        "primary_factors": [],
+        "external_pressure_score": 3.5,
+        "delay_risk_score": 2.5,
+        "market_signal_clarity": 5.0,
+        "uncertainty_penalty": 0.35,
+        "assessment_notes": [
+          "Environment conditions remain bounded in the current copied-state projection."
+        ]
+      },
+      "weighted_score_range": {
+        "low": 4.3963,
+        "expected": 4.9423,
+        "high": 5.4883,
+        "unit": "weighted_score",
+        "label": "tight",
+        "notes": [
+          "Range widens when copied-state constraints and uncertainty penalties are higher.",
+          "This is a deterministic uncertainty band, not a probabilistic forecast."
+        ]
+      },
+      "projected_signal_window": {
+        "low": 7.09,
+        "expected": 10.9,
+        "high": 14.72,
+        "unit": "days",
+        "label": "fast",
+        "notes": [
+          "Signal timing reflects plan length plus copied-state coordination and delay pressure.",
+          "High-end timing assumes slower evidence loops under friction."
+        ]
+      },
+      "progression_steps": [
+        {
+          "step_id": "scenario_persist_sensitivity_findings_by_default.step_1",
+          "label": "Test: Persist sensitivity findings by default",
+          "phase_index": 1,
+          "timing_range": {
+            "low": 7.09,
+            "expected": 10.9,
+            "high": 14.72,
+            "unit": "days",
+            "label": "projected_step_window",
+            "notes": [
+              "Step timing is cumulative and deterministic from the scenario progression model."
+            ]
+          },
+          "gating_factor": "normal bounded execution pacing",
+          "uncertainty_note": "Evidence quality at this step can shift the later ranking materially."
+        }
+      ],
+      "shadow_execution_trace": [
+        {
+          "step_id": "scenario_persist_sensitivity_findings_by_default.step_1",
+          "label": "Test: Persist sensitivity findings by default",
+          "phase_index": 1,
+          "step_type": "validation",
+          "cumulative_progress": 1.0,
+          "cumulative_learning": 1.325,
+          "cumulative_risk": 1.75,
+          "cumulative_decision_debt": 1.025,
+          "confidence_after_step": 0.5237,
+          "signal_reached": false,
+          "phase_adaptation_status": "none",
+          "branch_selected_adjustment": null,
+          "branch_outcomes": [
+            {
+              "branch_kind": "early_signal",
+              "trigger": "If 'Test: Persist sensitivity findings by default' resolves uncertainty materially faster than the expected 10.9 days, branch into focused validation.",
+              "projected_progress": 2.1,
+              "projected_learning": 2.175,
+              "projected_risk": 1.25,
+              "projected_decision_debt": 0.35,
+              "projected_confidence": 0.6037,
+              "recommended_adjustment": "Tighten scope and run an external validation loop before broadening the plan."
+            },
+            {
+              "branch_kind": "assumption_failure",
+              "trigger": "If 'Operators lose decision-changing sensitivity insights without a durable artifact' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+              "projected_progress": 0.0,
+              "projected_learning": 1.65,
+              "projected_risk": 2.725,
+              "projected_decision_debt": 1.875,
+              "projected_confidence": 0.3937,
+              "recommended_adjustment": "Re-open assumption review and run one narrower evidence loop before advancing."
+            }
+          ],
+          "notes": [
+            "Step type: validation.",
+            "Evidence quality at this step can shift the later ranking materially."
+          ]
+        }
+      ],
+      "external_actor_assessment": null
+    }
+  ],
+  "comparison": {
+    "ranking": [
+      "scenario_author_three_more_pilot_decisions_this_week",
+      "scenario_run_gate_a_first_time_user_test",
+      "scenario_persist_sensitivity_findings_by_default"
+    ],
+    "favored_scenario_id": "scenario_author_three_more_pilot_decisions_this_week",
+    "main_reason": "scenario_author_three_more_pilot_decisions_this_week leads because Learning Value is its strongest weighted advantage under the declared scoring framework.",
+    "confidence_notes": [
+      "The favored scenario still rests on moderate confidence assumptions.",
+      "The top-two scenarios are close enough that a small evidence update could change the ranking.",
+      "scenario_author_three_more_pilot_decisions_this_week confidence is 0.48.",
+      "scenario_run_gate_a_first_time_user_test confidence is 0.48.",
+      "scenario_persist_sensitivity_findings_by_default confidence is 0.48."
+    ],
+    "missing_information": [
+      "Additional market feedback would still improve calibration against reality."
+    ]
+  },
+  "recommended_validation_step": {
+    "name": "Validate Author three more pilot decisions this week weakest assumption",
+    "description": "Run the smallest external validation loop that directly tests the favored scenario's weakest assumption.",
+    "why_this_next": "This next step reduces uncertainty around 'Pilot volume is the main missing input for useful calibration patterns', which remains decision-critical.",
+    "success_signal": "The test increases confidence in the scenario's key assumption.",
+    "failure_signal": "The test weakens confidence in the scenario's key assumption."
+  },
+  "confidence_band": {
+    "low": 0.4848,
+    "high": 0.4848,
+    "overall_confidence": 0.4848,
+    "label": "low",
+    "notes": [
+      "Confidence is derived from explicit assumption confidence plus review-pressure penalties.",
+      "This band expresses model certainty, not real-world truth."
+    ]
+  },
+  "reasoning_basis": [
+    "Explicit goal packet",
+    "Read-only kernel snapshot",
+    "Copied-state role projections when provided",
+    "Declared scoring framework",
+    "Explicit scenario and shared assumptions",
+    "Deterministic heuristic branch comparison"
+  ],
+  "run_metadata": {
+    "created_at": "2026-07-13T17:13:37.260002+00:00",
+    "purpose": "five_question_builder",
+    "notes": [],
+    "random_seed": null,
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5.run_metadata",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5",
+      "source_kind": "run_metadata",
+      "source_ref": "builders.simulate_decision"
+    }
+  },
+  "source_packet_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5",
+  "lineage": {
+    "lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5.result",
+    "parent_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5",
+    "source_kind": "simulation_result",
+    "source_ref": "sim_ask_1783962817254_8568d5"
+  }
+}

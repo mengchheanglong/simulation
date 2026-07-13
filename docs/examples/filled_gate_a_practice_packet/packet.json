@@ -1,0 +1,211 @@
+{
+  "schema_version": "sim.v0.packet.1",
+  "simulation_id": "sim_ask_1783963403488_1e82a9",
+  "decision_question": "Which validation experiment should we run next for a narrow offer?",
+  "goal": {
+    "goal_id": "goal_sim_ask_1783963403488_1e82a9",
+    "goal_statement": "Which validation experiment should we run next for a narrow offer?",
+    "why_now": "Operator authored a bounded five-question decision packet.",
+    "constraints": [
+      "solo operator",
+      "under $500"
+    ],
+    "success_criteria": [
+      "one credible demand signal within 14 days"
+    ],
+    "time_horizon": "30d",
+    "adoption_target": null,
+    "goal_owner": null,
+    "source_ref": null
+  },
+  "kernel_snapshot": {
+    "snapshot_id": "ksnap_sim_ask_1783963403488_1e82a9",
+    "captured_at": "2026-07-13T17:23:23.488241+00:00",
+    "copied_state_source": "five_question_builder",
+    "system_status_summary": "Operator-authored bounded decision packet.",
+    "org_state": {
+      "roles": [
+        "operator"
+      ],
+      "coordination_notes": [
+        "Operator review is the main approval bottleneck for this decision."
+      ]
+    },
+    "active_capabilities": [
+      "operator_review"
+    ],
+    "current_bottlenecks": [
+      "limited operator attention"
+    ],
+    "review_pressure": "medium",
+    "candidate_plan_refs": [
+      "candidate_plan:customer_interviews",
+      "candidate_plan:landing_page_waitlist",
+      "candidate_plan:manual_concierge_service"
+    ],
+    "role_projections": [],
+    "environment_factors": [],
+    "external_actor_projections": [],
+    "external_actor_relationships": [],
+    "source_ref": null
+  },
+  "scenarios": [
+    {
+      "scenario_id": "scenario_customer_interviews",
+      "name": "Customer interviews",
+      "hypothesis": "Five targeted interviews will surface whether demand is real",
+      "plan_outline": [
+        "Test: Customer interviews"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "a_1_customer_interviews",
+          "statement": "Five targeted interviews will surface whether demand is real",
+          "type": "operational",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "time_horizon": "30d",
+      "resource_profile": {
+        "operator_load": "medium",
+        "cash_requirement": "medium",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [],
+      "environment_focus": [],
+      "source_candidate_ref": "scenario_customer_interviews"
+    },
+    {
+      "scenario_id": "scenario_landing_page_waitlist",
+      "name": "Landing page waitlist",
+      "hypothesis": "A simple waitlist conversion rate will prove or kill interest faster than interviews",
+      "plan_outline": [
+        "Test: Landing page waitlist"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "a_2_landing_page_waitlist",
+          "statement": "A simple waitlist conversion rate will prove or kill interest faster than interviews",
+          "type": "operational",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "time_horizon": "30d",
+      "resource_profile": {
+        "operator_load": "medium",
+        "cash_requirement": "medium",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [],
+      "environment_focus": [],
+      "source_candidate_ref": "scenario_landing_page_waitlist"
+    },
+    {
+      "scenario_id": "scenario_manual_concierge_service",
+      "name": "Manual concierge service",
+      "hypothesis": "Doing the service by hand will teach the workflow before any build",
+      "plan_outline": [
+        "Test: Manual concierge service"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "a_3_manual_concierge_service",
+          "statement": "Doing the service by hand will teach the workflow before any build",
+          "type": "operational",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "time_horizon": "30d",
+      "resource_profile": {
+        "operator_load": "medium",
+        "cash_requirement": "medium",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [],
+      "environment_focus": [],
+      "source_candidate_ref": "scenario_manual_concierge_service"
+    }
+  ],
+  "scoring_framework": {
+    "framework_id": "lean_validation",
+    "criteria": [
+      {
+        "criterion_id": "progress",
+        "label": "Expected Progress",
+        "description": "Estimated movement toward the explicit goal.",
+        "weight": 0.15,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "time_to_signal",
+        "label": "Time to Signal",
+        "description": "How quickly the scenario produces meaningful evidence.",
+        "weight": 0.3,
+        "direction": "lower_is_better"
+      },
+      {
+        "criterion_id": "learning_value",
+        "label": "Learning Value",
+        "description": "How much uncertainty the scenario can reduce.",
+        "weight": 0.3,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "reversibility",
+        "label": "Reversibility",
+        "description": "Ease of changing course after early evidence arrives.",
+        "weight": 0.1,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "operator_load",
+        "label": "Operator Load",
+        "description": "Expected attention and review burden placed on the operator.",
+        "weight": 0.05,
+        "direction": "lower_is_better"
+      },
+      {
+        "criterion_id": "risk_exposure",
+        "label": "Risk Exposure",
+        "description": "Aggregate downside and fragility exposure.",
+        "weight": 0.1,
+        "direction": "lower_is_better"
+      }
+    ],
+    "aggregation_method": "weighted_sum",
+    "confidence_method": "assumption_weighted_confidence",
+    "score_scale": {
+      "min": 0.0,
+      "max": 10.0
+    }
+  },
+  "shared_assumptions": [],
+  "requested_by": "operator",
+  "run_metadata": {
+    "created_at": "2026-07-13T17:23:23.488285+00:00",
+    "purpose": "five_question_builder",
+    "notes": [],
+    "random_seed": null,
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783963403488_1e82a9.run_metadata",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783963403488_1e82a9",
+      "source_kind": "run_metadata",
+      "source_ref": "builders.simulate_decision"
+    }
+  },
+  "lineage": {
+    "lineage_id": "lineage.packet.sim_ask_1783963403488_1e82a9",
+    "parent_lineage_id": null,
+    "source_kind": "simulation_packet",
+    "source_ref": "builders.simulate_decision"
+  }
+}

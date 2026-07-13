@@ -6,6 +6,7 @@ _EXPORTS_BY_MODULE = {
     ".version": ["SIMULATOR_VERSION"],
     ".calibration.analysis": ["build_calibration_history_view", "build_calibration_report"],
     ".calibration": [
+        "build_counterfactual_replay_corpus",
         "build_pending_calibration_records",
         "update_calibration_record",
         "update_calibration_records",
@@ -69,6 +70,10 @@ _EXPORTS_BY_MODULE = {
         "ValidationStep",
     ],
     ".scoring.engine": ["BranchComparisonEngine"],
+    ".scoring.sensitivity": [
+        "evaluate_with_assumption_confidence_overrides",
+        "packet_with_assumption_confidence_overrides",
+    ],
     ".examples.fixtures": [
         "build_example_simulation_packet",
         "build_example_simulation_result",

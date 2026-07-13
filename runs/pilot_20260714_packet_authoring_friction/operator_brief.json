@@ -1,0 +1,60 @@
+{
+  "schema_version": "sim.v0.operator_brief.1",
+  "simulation_id": "sim_ask_1783963177927_0586b8",
+  "simulator_version": "sim-layer.v0.1.0",
+  "evaluated_at": "2026-07-13T17:19:37.949484+00:00",
+  "lineage": {
+    "source_packet_lineage_id": "lineage.packet.sim_ask_1783963177927_0586b8",
+    "result_lineage_id": "lineage.packet.sim_ask_1783963177927_0586b8.result"
+  },
+  "brief": {
+    "decision_question": "How should we reduce packet authoring friction for the next five pilot decisions?",
+    "goal_statement": "How should we reduce packet authoring friction for the next five pilot decisions?",
+    "time_horizon": "30d",
+    "recommended_path": "scenario_add_packet_templates_for_recurring_decision_classes",
+    "recommended_path_label": "Add packet templates for recurring decision classes",
+    "why_it_wins": "scenario_add_packet_templates_for_recurring_decision_classes leads because Learning Value is its strongest weighted advantage under the declared scoring framework.",
+    "overall_confidence": 0.4848,
+    "confidence_label": "low",
+    "confidence_caveats": [
+      "The favored scenario still rests on moderate confidence assumptions.",
+      "The top-two scenarios are close enough that a small evidence update could change the ranking.",
+      "scenario_add_packet_templates_for_recurring_decision_classes confidence is 0.48."
+    ],
+    "top_decision_assumptions": [
+      {
+        "assumption_id": "a_2_add_packet_templates_for_recurring_decision_classes",
+        "scope": "scenario",
+        "scenario_id": "scenario_add_packet_templates_for_recurring_decision_classes",
+        "statement": "Most pilot decisions reuse the same shapes and templates will cut authoring time under 10 minutes",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_type": null
+      }
+    ],
+    "top_watchpoints": [
+      {
+        "step_label": "Test: Add packet templates for recurring decision classes",
+        "trigger": "If 'Most pilot decisions reuse the same shapes and templates will cut authoring time under 10 minutes' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+        "projected_risk": 2.725,
+        "recommended_adjustment": "Re-open assumption review and run one narrower evidence loop before advancing."
+      }
+    ],
+    "missing_information": [
+      "Additional market feedback would still improve calibration against reality."
+    ],
+    "decision_reversal_signals": [
+      "Additional market feedback would still improve calibration against reality."
+    ],
+    "recommended_validation_step": {
+      "name": "Validate Add packet templates for recurring decision classes weakest assumption",
+      "description": "Run the smallest external validation loop that directly tests the favored scenario's weakest assumption.",
+      "why_this_next": "This next step reduces uncertainty around 'Most pilot decisions reuse the same shapes and templates will cut authoring time under 10 minutes', which remains decision-critical."
+    },
+    "drilldown_artifacts": [
+      "decision_summary.json",
+      "risk_review.json",
+      "mission_control_bundle.json"
+    ]
+  }
+}

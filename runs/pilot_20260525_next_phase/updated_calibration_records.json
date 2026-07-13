@@ -1,0 +1,181 @@
+[
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1779723225481_02cef6",
+    "scenario_id": "scenario_polish_slider_and_agent_path",
+    "observed_at": "2026-07-14T12:00:00+00:00",
+    "outcome_status": "partial",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_3_polish_slider_and_agent_path",
+        "statement": "Small interaction polish and agent APIs will improve adoption before the pilot",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 5.6659,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 6.5/10 on this criterion.",
+        "Time to Signal looks strong because the scenario scores 6.4/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {
+      "realized_score": 5.2,
+      "evidence_strength": 0.58,
+      "observed_upside": [
+        "Agent/Python path improved: simulate_decision, ask CLI, with_overrides sensitivity, and agent_decision_contract are usable.",
+        "README and START_HERE now lead with a five-minute path instead of architecture-first framing."
+      ],
+      "observed_downside": [
+        "Frontend/UI polish was removed rather than improved, so slider-centric adoption polish did not land as a product surface.",
+        "The assumption that more polish before pilot use would unlock adoption was only partly true; real decisions mattered more."
+      ],
+      "actor_response_signals": []
+    },
+    "delta_notes": [
+      "Realized score closely matched prediction (delta -0.47).",
+      "Observed evidence strength was close to predicted confidence (0.58 vs 0.48).",
+      "No observed external actor response signals were recorded.",
+      "Outcome status moved to 'partial'.",
+      "Narrow agent-path polish helped; broad UI polish did not become the main adoption lever."
+    ],
+    "confidence_adjustment_note": "Hold confidence nearly steady; observed reality remained close enough to the original prediction.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1779723225481_02cef6.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1779723225481_02cef6.result.calibration.scenario_polish_slider_and_agent_path",
+      "parent_lineage_id": "lineage.packet.sim_ask_1779723225481_02cef6.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_polish_slider_and_agent_path"
+    }
+  },
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1779723225481_02cef6",
+    "scenario_id": "scenario_start_calibration_pilot",
+    "observed_at": "2026-07-14T12:00:00+00:00",
+    "outcome_status": "partial",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_1_start_calibration_pilot",
+        "statement": "Real pilot evidence will reveal the next bottleneck better than additional speculative engineering",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 5.6593,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 6.5/10 on this criterion.",
+        "Time to Signal looks strong because the scenario scores 6.4/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {
+      "realized_score": 6.4,
+      "evidence_strength": 0.72,
+      "observed_upside": [
+        "Calibration pilot was started and two real decisions were logged with operator briefs.",
+        "The pilot path correctly forced attention onto adoption and outcome recording rather than more engine depth.",
+        "Phase 1 friction-reduction infrastructure (ask CLI, simulate_decision, named frameworks) landed and tests pass."
+      ],
+      "observed_downside": [
+        "Only 2 of the target 8-12 pilot decisions were authored before the first outcome window closed.",
+        "Observed outcomes were not recorded until after the 2026-06-24 check date, so the calibration loop lagged."
+      ],
+      "actor_response_signals": []
+    },
+    "delta_notes": [
+      "Realized score exceeded prediction by 0.74 points.",
+      "Observed evidence strength was stronger than predicted confidence (0.72 vs 0.48).",
+      "No observed external actor response signals were recorded.",
+      "Outcome status moved to 'partial'.",
+      "Operator decision was to start the pilot despite the model favoring polish; that call proved directionally useful.",
+      "Pilot usefulness is proven for decision clarity, but volume and timely outcome recording remain weak."
+    ],
+    "confidence_adjustment_note": "Hold confidence nearly steady; observed reality remained close enough to the original prediction.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1779723225481_02cef6.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1779723225481_02cef6.result.calibration.scenario_start_calibration_pilot",
+      "parent_lineage_id": "lineage.packet.sim_ask_1779723225481_02cef6.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_start_calibration_pilot"
+    }
+  },
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1779723225481_02cef6",
+    "scenario_id": "scenario_build_counterfactual_replay",
+    "observed_at": "2026-07-14T12:00:00+00:00",
+    "outcome_status": "partial",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_2_build_counterfactual_replay",
+        "statement": "Counterfactual replay will strengthen credibility once observed outcomes exist",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 4.6205,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 5.5/10 on this criterion.",
+        "Reversibility looks strong because the scenario scores 5.0/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {
+      "realized_score": 5.8,
+      "evidence_strength": 0.65,
+      "observed_upside": [
+        "Bounded counterfactual replay scaffolding was implemented and covered by tests.",
+        "update-calibration now emits counterfactual_replay_corpus.json when packet and result context exist."
+      ],
+      "observed_downside": [
+        "Replay could not produce learning until at least one observed outcome existed, so its value was deferred.",
+        "Building replay before pilot volume did not by itself increase adoption or decision count."
+      ],
+      "actor_response_signals": []
+    },
+    "delta_notes": [
+      "Realized score exceeded prediction by 1.18 points.",
+      "Observed evidence strength was stronger than predicted confidence (0.65 vs 0.48).",
+      "No observed external actor response signals were recorded.",
+      "Outcome status moved to 'partial'.",
+      "Useful scaffolding, but secondary to actually running and closing pilot decisions."
+    ],
+    "confidence_adjustment_note": "Increase confidence modestly for similar scenarios; reality outperformed prediction with stronger evidence.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1779723225481_02cef6.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1779723225481_02cef6.result.calibration.scenario_build_counterfactual_replay",
+      "parent_lineage_id": "lineage.packet.sim_ask_1779723225481_02cef6.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_build_counterfactual_replay"
+    }
+  }
+]

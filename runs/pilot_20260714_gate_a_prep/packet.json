@@ -1,0 +1,212 @@
+{
+  "schema_version": "sim.v0.packet.1",
+  "simulation_id": "sim_ask_1783963380570_4e40d3",
+  "decision_question": "How should we prepare for the Gate A first-time user test?",
+  "goal": {
+    "goal_id": "goal_sim_ask_1783963380570_4e40d3",
+    "goal_statement": "How should we prepare for the Gate A first-time user test?",
+    "why_now": "Operator authored a bounded five-question decision packet.",
+    "constraints": [
+      "no UI rebuild",
+      "cannot invent a volunteer today",
+      "must preserve unassisted Gate A criteria if claiming pass"
+    ],
+    "success_criteria": [
+      "Gate A attempt produces a brief and a clear pass/fail on the five-minute unassisted rule"
+    ],
+    "time_horizon": "30d",
+    "adoption_target": null,
+    "goal_owner": null,
+    "source_ref": null
+  },
+  "kernel_snapshot": {
+    "snapshot_id": "ksnap_sim_ask_1783963380570_4e40d3",
+    "captured_at": "2026-07-13T17:23:00.570335+00:00",
+    "copied_state_source": "five_question_builder",
+    "system_status_summary": "Operator-authored bounded decision packet.",
+    "org_state": {
+      "roles": [
+        "operator"
+      ],
+      "coordination_notes": [
+        "Operator review is the main approval bottleneck for this decision."
+      ]
+    },
+    "active_capabilities": [
+      "operator_review"
+    ],
+    "current_bottlenecks": [
+      "limited operator attention"
+    ],
+    "review_pressure": "medium",
+    "candidate_plan_refs": [
+      "candidate_plan:give_only_readme_five_minute_path",
+      "candidate_plan:give_readme_plus_one_filled_example_packet",
+      "candidate_plan:live_walkthrough_with_operator_present"
+    ],
+    "role_projections": [],
+    "environment_factors": [],
+    "external_actor_projections": [],
+    "external_actor_relationships": [],
+    "source_ref": null
+  },
+  "scenarios": [
+    {
+      "scenario_id": "scenario_give_only_readme_five_minute_path",
+      "name": "Give only README five-minute path",
+      "hypothesis": "The README alone is enough for a cold user to produce a brief in under five minutes",
+      "plan_outline": [
+        "Test: Give only README five-minute path"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "a_1_give_only_readme_five_minute_path",
+          "statement": "The README alone is enough for a cold user to produce a brief in under five minutes",
+          "type": "operational",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "time_horizon": "30d",
+      "resource_profile": {
+        "operator_load": "medium",
+        "cash_requirement": "medium",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [],
+      "environment_focus": [],
+      "source_candidate_ref": "scenario_give_only_readme_five_minute_path"
+    },
+    {
+      "scenario_id": "scenario_give_readme_plus_one_filled_example_packet",
+      "name": "Give README plus one filled example packet",
+      "hypothesis": "A worked example removes blank-page stall without coaching the user",
+      "plan_outline": [
+        "Test: Give README plus one filled example packet"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "a_2_give_readme_plus_one_filled_example_packet",
+          "statement": "A worked example removes blank-page stall without coaching the user",
+          "type": "operational",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "time_horizon": "30d",
+      "resource_profile": {
+        "operator_load": "medium",
+        "cash_requirement": "medium",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [],
+      "environment_focus": [],
+      "source_candidate_ref": "scenario_give_readme_plus_one_filled_example_packet"
+    },
+    {
+      "scenario_id": "scenario_live_walkthrough_with_operator_present",
+      "name": "Live walkthrough with operator present",
+      "hypothesis": "Unassisted Gate A will fail; guided success is still useful learning",
+      "plan_outline": [
+        "Test: Live walkthrough with operator present"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "a_3_live_walkthrough_with_operator_present",
+          "statement": "Unassisted Gate A will fail; guided success is still useful learning",
+          "type": "operational",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "time_horizon": "30d",
+      "resource_profile": {
+        "operator_load": "medium",
+        "cash_requirement": "medium",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [],
+      "environment_focus": [],
+      "source_candidate_ref": "scenario_live_walkthrough_with_operator_present"
+    }
+  ],
+  "scoring_framework": {
+    "framework_id": "lean_validation",
+    "criteria": [
+      {
+        "criterion_id": "progress",
+        "label": "Expected Progress",
+        "description": "Estimated movement toward the explicit goal.",
+        "weight": 0.15,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "time_to_signal",
+        "label": "Time to Signal",
+        "description": "How quickly the scenario produces meaningful evidence.",
+        "weight": 0.3,
+        "direction": "lower_is_better"
+      },
+      {
+        "criterion_id": "learning_value",
+        "label": "Learning Value",
+        "description": "How much uncertainty the scenario can reduce.",
+        "weight": 0.3,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "reversibility",
+        "label": "Reversibility",
+        "description": "Ease of changing course after early evidence arrives.",
+        "weight": 0.1,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "operator_load",
+        "label": "Operator Load",
+        "description": "Expected attention and review burden placed on the operator.",
+        "weight": 0.05,
+        "direction": "lower_is_better"
+      },
+      {
+        "criterion_id": "risk_exposure",
+        "label": "Risk Exposure",
+        "description": "Aggregate downside and fragility exposure.",
+        "weight": 0.1,
+        "direction": "lower_is_better"
+      }
+    ],
+    "aggregation_method": "weighted_sum",
+    "confidence_method": "assumption_weighted_confidence",
+    "score_scale": {
+      "min": 0.0,
+      "max": 10.0
+    }
+  },
+  "shared_assumptions": [],
+  "requested_by": "operator",
+  "run_metadata": {
+    "created_at": "2026-07-13T17:23:00.570385+00:00",
+    "purpose": "five_question_builder",
+    "notes": [],
+    "random_seed": null,
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783963380570_4e40d3.run_metadata",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783963380570_4e40d3",
+      "source_kind": "run_metadata",
+      "source_ref": "builders.simulate_decision"
+    }
+  },
+  "lineage": {
+    "lineage_id": "lineage.packet.sim_ask_1783963380570_4e40d3",
+    "parent_lineage_id": null,
+    "source_kind": "simulation_packet",
+    "source_ref": "builders.simulate_decision"
+  }
+}

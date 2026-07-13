@@ -1,0 +1,90 @@
+{
+  "schema_version": "sim.v0.mission_control.decision_summary.1",
+  "simulation_id": "sim_ask_1779723656535_4d9978",
+  "evaluated_at": "2026-05-25T15:40:56.537822+00:00",
+  "lineage": {
+    "source_packet_lineage_id": "lineage.packet.sim_ask_1779723656535_4d9978",
+    "result_lineage_id": "lineage.packet.sim_ask_1779723656535_4d9978.result"
+  },
+  "favored_scenario_id": "scenario_counterfactual_replay_scaffolding",
+  "ranking": [
+    "scenario_counterfactual_replay_scaffolding",
+    "scenario_sensitivity_findings_persistence",
+    "scenario_gate_a_first_time_user_test"
+  ],
+  "decision_summary": {
+    "recommended_path": "scenario_counterfactual_replay_scaffolding",
+    "main_reason": "scenario_counterfactual_replay_scaffolding leads because Time to Signal is its strongest weighted advantage under the declared scoring framework.",
+    "overall_confidence": 0.4848,
+    "confidence_label": "low"
+  },
+  "decision_anchors": {
+    "strongest_criterion": {
+      "criterion_id": "time_to_signal",
+      "criterion_label": "Time to Signal",
+      "weighted_value": 1.8477,
+      "rationale": "Time-to-signal is estimated from plan words plus copied-state coordination friction and delay pressure."
+    },
+    "watch_criterion": {
+      "criterion_id": "operator_load",
+      "criterion_label": "Operator Load",
+      "value": 2.65,
+      "rationale": "Operator-load score is the inverse of expected attention and coordination burden."
+    }
+  },
+  "role_interaction": {
+    "primary_roles": [
+      "tester"
+    ],
+    "constrained_roles": [],
+    "coordination_cost": 1.4,
+    "throughput_pressure": 2.5,
+    "review_bottleneck": "No dominant review bottleneck is projected from the copied org-state slice."
+  },
+  "environment_assessment": {
+    "primary_factors": [],
+    "external_pressure_score": 3.5,
+    "delay_risk_score": 4.3,
+    "market_signal_clarity": 5.0,
+    "uncertainty_penalty": 0.35
+  },
+  "external_actor_assessment": null,
+  "weighted_score_range": {
+    "low": 4.6699,
+    "expected": 5.2699,
+    "high": 5.8699,
+    "label": "tight"
+  },
+  "projected_signal_window": {
+    "low": 4.55,
+    "expected": 7.0,
+    "high": 7.0,
+    "unit": "days",
+    "label": "fast"
+  },
+  "phase_adaptation_overview": {
+    "applied_phase_count": 0,
+    "capped_phase_count": 0,
+    "queued_adjustments": []
+  },
+  "branch_watchpoints": [
+    {
+      "step_id": "scenario_counterfactual_replay_scaffolding.step_1",
+      "phase_index": 1,
+      "step_label": "Test: Counterfactual replay scaffolding",
+      "branch_kind": "assumption_failure",
+      "trigger": "If 'Having replay ready before the first outcome will make the calibration review sharper and prevent manual hindsight analysis' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+      "projected_risk": 2.725,
+      "projected_confidence": 0.3937,
+      "recommended_adjustment": "Re-open assumption review and run one narrower evidence loop before advancing."
+    }
+  ],
+  "missing_information": [
+    "Additional market feedback would still improve calibration against reality."
+  ],
+  "recommended_validation_step": {
+    "name": "Validate Counterfactual replay scaffolding weakest assumption",
+    "description": "Run the smallest external validation loop that directly tests the favored scenario's weakest assumption.",
+    "why_this_next": "This next step reduces uncertainty around 'Having replay ready before the first outcome will make the calibration review sharper and prevent manual hindsight analysis', which remains decision-critical."
+  }
+}

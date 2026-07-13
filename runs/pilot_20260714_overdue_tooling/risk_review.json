@@ -1,0 +1,185 @@
+{
+  "schema_version": "sim.v0.mission_control.risk_review.1",
+  "simulation_id": "sim_ask_1783963380653_e62c82",
+  "evaluated_at": "2026-07-13T17:23:00.654054+00:00",
+  "lineage": {
+    "source_packet_lineage_id": "lineage.packet.sim_ask_1783963380653_e62c82",
+    "result_lineage_id": "lineage.packet.sim_ask_1783963380653_e62c82.result"
+  },
+  "confidence_band": {
+    "low": 0.4848,
+    "high": 0.4848,
+    "overall_confidence": 0.4848,
+    "label": "low"
+  },
+  "scenario_risk_reviews": [
+    {
+      "scenario_id": "scenario_add_outcome_due_date_field_into_run_artifacts",
+      "weighted_score": 4.9423,
+      "scenario_confidence": 0.4848,
+      "primary_roles": [
+        "tester"
+      ],
+      "constrained_roles": [],
+      "coordination_cost": 1.4,
+      "throughput_pressure": 2.5,
+      "review_bottleneck": "No dominant review bottleneck is projected from the copied org-state slice.",
+      "primary_factors": [],
+      "external_pressure_score": 3.5,
+      "delay_risk_score": 2.5,
+      "primary_external_actors": [],
+      "competition_pressure": 0.0,
+      "adoption_friction": 0.0,
+      "ecosystem_volatility": 0.0,
+      "actor_responses": [],
+      "interaction_kinds": [],
+      "relationship_edge_count": 0,
+      "support_edge_count": 0,
+      "pressure_edge_count": 0,
+      "highest_centrality_actor_ids": [],
+      "projected_signal_window": {
+        "low": 7.09,
+        "expected": 10.9,
+        "high": 14.72,
+        "unit": "days",
+        "label": "fast"
+      },
+      "breaks_first": [
+        "Operator throughput breaks first under sustained review pressure.",
+        "Cross-role coordination breaks first if decisions stack up.",
+        "Budget runway breaks first if signal takes longer than expected."
+      ],
+      "uncertainties": [
+        "Uncertainty remains high around: The root miss is missing structured due dates in artifacts, not missing a list command"
+      ],
+      "lock_in_risks": [
+        "Major lock-in signals are limited in the current scenario description."
+      ],
+      "operator_attention_dependencies": [
+        "Operator attention demand appears bounded in the current plan shape.",
+        "No dominant review bottleneck is projected from the copied org-state slice."
+      ],
+      "fragile_points": [
+        "The scenario has no high-sensitivity assumptions flagged in the input."
+      ],
+      "bottlenecks": [
+        "limited operator attention"
+      ]
+    },
+    {
+      "scenario_id": "scenario_defer_tooling_rely_on_checklist_and_calendar",
+      "weighted_score": 4.6452,
+      "scenario_confidence": 0.4848,
+      "primary_roles": [
+        "builder",
+        "tester"
+      ],
+      "constrained_roles": [],
+      "coordination_cost": 2.55,
+      "throughput_pressure": 2.5,
+      "review_bottleneck": "No dominant review bottleneck is projected from the copied org-state slice.",
+      "primary_factors": [],
+      "external_pressure_score": 3.5,
+      "delay_risk_score": 2.5,
+      "primary_external_actors": [],
+      "competition_pressure": 0.0,
+      "adoption_friction": 0.0,
+      "ecosystem_volatility": 0.0,
+      "actor_responses": [],
+      "interaction_kinds": [],
+      "relationship_edge_count": 0,
+      "support_edge_count": 0,
+      "pressure_edge_count": 0,
+      "highest_centrality_actor_ids": [],
+      "projected_signal_window": {
+        "low": 7.83,
+        "expected": 12.05,
+        "high": 16.27,
+        "unit": "days",
+        "label": "fast"
+      },
+      "breaks_first": [
+        "Operator throughput breaks first under sustained review pressure.",
+        "Cross-role coordination breaks first if decisions stack up.",
+        "Budget runway breaks first if signal takes longer than expected."
+      ],
+      "uncertainties": [
+        "Uncertainty remains high around: Process controls from Decision 005 are enough until another late close-out proves otherwise"
+      ],
+      "lock_in_risks": [
+        "Major lock-in signals are limited in the current scenario description."
+      ],
+      "operator_attention_dependencies": [
+        "Operator attention demand appears bounded in the current plan shape.",
+        "No dominant review bottleneck is projected from the copied org-state slice."
+      ],
+      "fragile_points": [
+        "The scenario has no high-sensitivity assumptions flagged in the input."
+      ],
+      "bottlenecks": [
+        "limited operator attention"
+      ]
+    },
+    {
+      "scenario_id": "scenario_build_overdue_list_cli_now",
+      "weighted_score": 4.6205,
+      "scenario_confidence": 0.4848,
+      "primary_roles": [
+        "builder",
+        "tester"
+      ],
+      "constrained_roles": [],
+      "coordination_cost": 2.55,
+      "throughput_pressure": 2.5,
+      "review_bottleneck": "No dominant review bottleneck is projected from the copied org-state slice.",
+      "primary_factors": [],
+      "external_pressure_score": 3.5,
+      "delay_risk_score": 2.5,
+      "primary_external_actors": [],
+      "competition_pressure": 0.0,
+      "adoption_friction": 0.0,
+      "ecosystem_volatility": 0.0,
+      "actor_responses": [],
+      "interaction_kinds": [],
+      "relationship_edge_count": 0,
+      "support_edge_count": 0,
+      "pressure_edge_count": 0,
+      "highest_centrality_actor_ids": [],
+      "projected_signal_window": {
+        "low": 7.83,
+        "expected": 12.05,
+        "high": 16.27,
+        "unit": "days",
+        "label": "fast"
+      },
+      "breaks_first": [
+        "Operator throughput breaks first under sustained review pressure.",
+        "Cross-role coordination breaks first if decisions stack up.",
+        "Budget runway breaks first if signal takes longer than expected."
+      ],
+      "uncertainties": [
+        "Uncertainty remains high around: Without a machine-visible overdue list, late close-outs will repeat even with a checklist"
+      ],
+      "lock_in_risks": [
+        "Major lock-in signals are limited in the current scenario description."
+      ],
+      "operator_attention_dependencies": [
+        "Operator attention demand appears bounded in the current plan shape.",
+        "No dominant review bottleneck is projected from the copied org-state slice."
+      ],
+      "fragile_points": [
+        "The scenario has no high-sensitivity assumptions flagged in the input."
+      ],
+      "bottlenecks": [
+        "limited operator attention"
+      ]
+    }
+  ],
+  "global_watchpoints": [
+    "The favored scenario still rests on moderate confidence assumptions.",
+    "The top-two scenarios are close enough that a small evidence update could change the ranking.",
+    "scenario_add_outcome_due_date_field_into_run_artifacts confidence is 0.48.",
+    "scenario_defer_tooling_rely_on_checklist_and_calendar confidence is 0.48.",
+    "scenario_build_overdue_list_cli_now confidence is 0.48."
+  ]
+}

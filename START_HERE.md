@@ -5,7 +5,7 @@ This repo is already complete for its intended bounded scope.
 The question is not "what feature is missing?"
 The question is "what is the fastest correct path to use it well?"
 
-Simulation Layer is a copied-state shadow decision system.
+Simulation Layer is a copied-state decision review tool.
 
 It helps you answer:
 
@@ -70,11 +70,18 @@ Primary command:
 python -m simulation_layer run --input packet.json --output-dir out --with-calibration
 ```
 
+To test what would change the recommendation in Python:
+
+```python
+shifted = run.with_overrides({"assumption_id.confidence": 0.25})
+```
+
 Agent docs:
 
 - [AGENTS.md](/C:/Users/User/projects/simulation/AGENTS.md)
 - [AGENT_CONTRACT.md](/C:/Users/User/projects/simulation/docs/architecture/AGENT_CONTRACT.md)
 - [SIMULATION_LAYER_PRODUCT_BOUNDARY.md](/C:/Users/User/projects/simulation/docs/architecture/SIMULATION_LAYER_PRODUCT_BOUNDARY.md)
+- [MIROFISH_CLI_SMOKE_TEST_REPORT.md](/C:/Users/User/projects/simulation/docs/runbooks/MIROFISH_CLI_SMOKE_TEST_REPORT.md)
 
 ## Canonical Primary Outputs
 
@@ -109,4 +116,3 @@ Keep the product identity intact:
 - no live execution
 - no hidden autonomy
 - no Directive Kernel mutation
-

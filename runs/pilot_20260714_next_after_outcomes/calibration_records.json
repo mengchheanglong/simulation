@@ -1,0 +1,131 @@
+[
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1783962817254_8568d5",
+    "scenario_id": "scenario_author_three_more_pilot_decisions_this_week",
+    "observed_at": null,
+    "outcome_status": "pending",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_1_author_three_more_pilot_decisions_this_week",
+        "statement": "Pilot volume is the main missing input for useful calibration patterns",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 5.6593,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 6.5/10 on this criterion.",
+        "Time to Signal looks strong because the scenario scores 6.4/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {},
+    "delta_notes": [
+      "Awaiting real-world observation."
+    ],
+    "confidence_adjustment_note": "No adjustment yet; reality has not been observed.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5.result.calibration.scenario_author_three_more_pilot_decisions_this_week",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_author_three_more_pilot_decisions_this_week"
+    }
+  },
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1783962817254_8568d5",
+    "scenario_id": "scenario_run_gate_a_first_time_user_test",
+    "observed_at": null,
+    "outcome_status": "pending",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_3_run_gate_a_first_time_user_test",
+        "statement": "Without an external user timing Gate A, Phase 1 completion and adoption claims stay unproven",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 4.9489,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 5.5/10 on this criterion.",
+        "Time to Signal looks strong because the scenario scores 5.5/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {},
+    "delta_notes": [
+      "Awaiting real-world observation."
+    ],
+    "confidence_adjustment_note": "No adjustment yet; reality has not been observed.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5.result.calibration.scenario_run_gate_a_first_time_user_test",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_run_gate_a_first_time_user_test"
+    }
+  },
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1783962817254_8568d5",
+    "scenario_id": "scenario_persist_sensitivity_findings_by_default",
+    "observed_at": null,
+    "outcome_status": "pending",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_2_persist_sensitivity_findings_by_default",
+        "statement": "Operators lose decision-changing sensitivity insights without a durable artifact",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 4.9423,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 5.5/10 on this criterion.",
+        "Time to Signal looks strong because the scenario scores 5.5/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {},
+    "delta_notes": [
+      "Awaiting real-world observation."
+    ],
+    "confidence_adjustment_note": "No adjustment yet; reality has not been observed.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5.result.calibration.scenario_persist_sensitivity_findings_by_default",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_persist_sensitivity_findings_by_default"
+    }
+  }
+]

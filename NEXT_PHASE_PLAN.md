@@ -55,7 +55,7 @@ The stable boundary remains correct and explicit:
 - no task queue ownership
 - no Directive Kernel mutation
 - no hidden autonomy
-- no Mission Control frontend replacement
+- no Mission Control UI replacement
 - no open-ended autonomous runtime inside the core Simulation Layer
 
 ### 2.2 Current operator journey

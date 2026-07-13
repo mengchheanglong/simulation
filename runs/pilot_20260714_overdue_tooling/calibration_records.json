@@ -1,0 +1,131 @@
+[
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1783963380653_e62c82",
+    "scenario_id": "scenario_add_outcome_due_date_field_into_run_artifacts",
+    "observed_at": null,
+    "outcome_status": "pending",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_3_add_outcome_due_date_field_into_run_artifacts",
+        "statement": "The root miss is missing structured due dates in artifacts, not missing a list command",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 4.9423,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 5.5/10 on this criterion.",
+        "Time to Signal looks strong because the scenario scores 5.5/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {},
+    "delta_notes": [
+      "Awaiting real-world observation."
+    ],
+    "confidence_adjustment_note": "No adjustment yet; reality has not been observed.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1783963380653_e62c82.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783963380653_e62c82.result.calibration.scenario_add_outcome_due_date_field_into_run_artifacts",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783963380653_e62c82.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_add_outcome_due_date_field_into_run_artifacts"
+    }
+  },
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1783963380653_e62c82",
+    "scenario_id": "scenario_defer_tooling_rely_on_checklist_and_calendar",
+    "observed_at": null,
+    "outcome_status": "pending",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_1_defer_tooling_rely_on_checklist_and_calendar",
+        "statement": "Process controls from Decision 005 are enough until another late close-out proves otherwise",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 4.6452,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 5.5/10 on this criterion.",
+        "Reversibility looks strong because the scenario scores 5.0/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {},
+    "delta_notes": [
+      "Awaiting real-world observation."
+    ],
+    "confidence_adjustment_note": "No adjustment yet; reality has not been observed.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1783963380653_e62c82.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783963380653_e62c82.result.calibration.scenario_defer_tooling_rely_on_checklist_and_calendar",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783963380653_e62c82.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_defer_tooling_rely_on_checklist_and_calendar"
+    }
+  },
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1783963380653_e62c82",
+    "scenario_id": "scenario_build_overdue_list_cli_now",
+    "observed_at": null,
+    "outcome_status": "pending",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_2_build_overdue_list_cli_now",
+        "statement": "Without a machine-visible overdue list, late close-outs will repeat even with a checklist",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 4.6205,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 5.5/10 on this criterion.",
+        "Reversibility looks strong because the scenario scores 5.0/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {},
+    "delta_notes": [
+      "Awaiting real-world observation."
+    ],
+    "confidence_adjustment_note": "No adjustment yet; reality has not been observed.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1783963380653_e62c82.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783963380653_e62c82.result.calibration.scenario_build_overdue_list_cli_now",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783963380653_e62c82.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_build_overdue_list_cli_now"
+    }
+  }
+]

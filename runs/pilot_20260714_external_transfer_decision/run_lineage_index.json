@@ -1,0 +1,112 @@
+{
+  "schema_version": "sim.v0.run_lineage_index.1",
+  "simulation_id": "sim_ask_1783963380683_fabb88",
+  "decision_question": "For a solo operator with limited weekly focus time, which personal work commitment should get the next two-week block?",
+  "goal": {
+    "goal_id": "goal_sim_ask_1783963380683_fabb88",
+    "goal_statement": "For a solo operator with limited weekly focus time, which personal work commitment should get the next two-week block?",
+    "time_horizon": "30d"
+  },
+  "packet_artifact": {
+    "schema_version": "sim.v0.packet.1",
+    "created_at": "2026-07-13T17:23:00.683857+00:00",
+    "lineage_id": "lineage.packet.sim_ask_1783963380683_fabb88",
+    "source_kind": "simulation_packet",
+    "source_ref": "builders.simulate_decision",
+    "copied_state_source": "five_question_builder",
+    "kernel_snapshot_id": "ksnap_sim_ask_1783963380683_fabb88"
+  },
+  "result_artifact": {
+    "schema_version": "sim.v0.result.1",
+    "simulator_version": "sim-layer.v0.1.0",
+    "evaluated_at": "2026-07-13T17:23:00.684827+00:00",
+    "favored_scenario_id": "scenario_health_and_schedule_reset",
+    "overall_confidence": 0.4848,
+    "confidence_label": "low",
+    "lineage_id": "lineage.packet.sim_ask_1783963380683_fabb88.result",
+    "parent_lineage_id": "lineage.packet.sim_ask_1783963380683_fabb88",
+    "source_packet_lineage_id": "lineage.packet.sim_ask_1783963380683_fabb88"
+  },
+  "calibration_artifacts": {
+    "has_records": true,
+    "record_count": 3,
+    "observed_records": 0,
+    "status_counts": {
+      "pending": 3
+    },
+    "source_result_lineage_ids": [
+      "lineage.packet.sim_ask_1783963380683_fabb88.result"
+    ],
+    "report_available": false,
+    "report_generated_at": null,
+    "report_lineage_id": null,
+    "report_parent_lineage_id": null
+  },
+  "external_actor_summary": {
+    "has_external_actor_assessment": false,
+    "scenario_count_with_external_actor_assessment": 0,
+    "unique_actor_count": 0,
+    "unique_actor_ids": [],
+    "favored_scenario_id": "scenario_health_and_schedule_reset",
+    "favored_primary_actor_ids": [],
+    "favored_primary_response_kinds": [],
+    "favored_primary_interaction_kinds": [],
+    "favored_relationship_edge_count": 0,
+    "favored_support_edge_count": 0,
+    "favored_pressure_edge_count": 0,
+    "favored_highest_centrality_actor_ids": [],
+    "favored_competition_pressure": null,
+    "favored_adoption_friction": null,
+    "favored_ecosystem_support": null,
+    "favored_ecosystem_volatility": null,
+    "scenario_breakdown": [
+      {
+        "scenario_id": "scenario_health_and_schedule_reset",
+        "has_external_actor_assessment": false,
+        "primary_actor_ids": [],
+        "primary_response_kinds": [],
+        "primary_interaction_kinds": [],
+        "relationship_edge_count": 0,
+        "support_edge_count": 0,
+        "pressure_edge_count": 0,
+        "highest_centrality_actor_ids": []
+      },
+      {
+        "scenario_id": "scenario_deep_work_on_one_client_project_deliverable",
+        "has_external_actor_assessment": false,
+        "primary_actor_ids": [],
+        "primary_response_kinds": [],
+        "primary_interaction_kinds": [],
+        "relationship_edge_count": 0,
+        "support_edge_count": 0,
+        "pressure_edge_count": 0,
+        "highest_centrality_actor_ids": []
+      },
+      {
+        "scenario_id": "scenario_job_skills_portfolio_update",
+        "has_external_actor_assessment": false,
+        "primary_actor_ids": [],
+        "primary_response_kinds": [],
+        "primary_interaction_kinds": [],
+        "relationship_edge_count": 0,
+        "support_edge_count": 0,
+        "pressure_edge_count": 0,
+        "highest_centrality_actor_ids": []
+      }
+    ]
+  },
+  "scenario_ranking": [
+    "scenario_health_and_schedule_reset",
+    "scenario_deep_work_on_one_client_project_deliverable",
+    "scenario_job_skills_portfolio_update"
+  ],
+  "recommended_validation_step": {
+    "name": "Validate Health and schedule reset weakest assumption",
+    "why_this_next": "This next step reduces uncertainty around 'Without a sustainable weekly schedule, both project and portfolio work will slip again', which remains decision-critical."
+  },
+  "lineage_chain": {
+    "packet_lineage_id": "lineage.packet.sim_ask_1783963380683_fabb88",
+    "result_lineage_id": "lineage.packet.sim_ask_1783963380683_fabb88.result",
+    "calibration_report_lineage_id": null
+  }
+}

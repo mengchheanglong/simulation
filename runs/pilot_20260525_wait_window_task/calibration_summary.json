@@ -1,0 +1,7 @@
+{
+  "total_records": 3,
+  "updated_records": 3,
+  "invalidated_scenarios": [
+    "scenario_gate_a_first_time_user_test"
+  ]
+}

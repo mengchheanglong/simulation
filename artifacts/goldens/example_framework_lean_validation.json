@@ -1,0 +1,53 @@
+{
+  "framework_id": "lean_validation",
+  "criteria": [
+    {
+      "criterion_id": "progress",
+      "label": "Expected Progress",
+      "description": "Estimated movement toward the explicit goal.",
+      "weight": 0.15,
+      "direction": "higher_is_better"
+    },
+    {
+      "criterion_id": "time_to_signal",
+      "label": "Time to Signal",
+      "description": "How quickly the scenario produces meaningful evidence.",
+      "weight": 0.3,
+      "direction": "lower_is_better"
+    },
+    {
+      "criterion_id": "learning_value",
+      "label": "Learning Value",
+      "description": "How much uncertainty the scenario can reduce.",
+      "weight": 0.3,
+      "direction": "higher_is_better"
+    },
+    {
+      "criterion_id": "reversibility",
+      "label": "Reversibility",
+      "description": "Ease of changing course after early evidence arrives.",
+      "weight": 0.1,
+      "direction": "higher_is_better"
+    },
+    {
+      "criterion_id": "operator_load",
+      "label": "Operator Load",
+      "description": "Expected attention and review burden placed on the operator.",
+      "weight": 0.05,
+      "direction": "lower_is_better"
+    },
+    {
+      "criterion_id": "risk_exposure",
+      "label": "Risk Exposure",
+      "description": "Aggregate downside and fragility exposure.",
+      "weight": 0.1,
+      "direction": "lower_is_better"
+    }
+  ],
+  "aggregation_method": "weighted_sum",
+  "confidence_method": "assumption_weighted_confidence",
+  "score_scale": {
+    "min": 0.0,
+    "max": 10.0
+  }
+}

@@ -1,0 +1,73 @@
+[
+  {
+    "schema_version": "sim.v0.observed_outcome.1",
+    "simulation_id": "sim_ask_1779723656535_4d9978",
+    "scenario_id": "scenario_counterfactual_replay_scaffolding",
+    "observed_at": "2026-07-14T12:05:00+00:00",
+    "outcome_status": "observed",
+    "actual_outcome_summary": {
+      "realized_score": 7.1,
+      "evidence_strength": 0.8,
+      "observed_upside": [
+        "Counterfactual replay scaffolding landed in simulation_layer/calibration/counterfactual.py with unit and CLI coverage.",
+        "First real observed outcomes can now populate counterfactual_replay_corpus.json without inventing parallel realities.",
+        "Scaffolding reused existing deterministic evaluation and calibration contracts rather than new scoring semantics."
+      ],
+      "observed_downside": [
+        "Value was latent until outcomes were recorded; the wait-window benefit only fully appears at the first calibration review."
+      ]
+    },
+    "actor_response_signals": [],
+    "observation_notes": [
+      "Operator followed the recommendation. Replay scaffolding is ready and is being exercised by the first outcome close-out."
+    ],
+    "source_observation_ref": "observation:pilot_002:replay_scaffolding:2026-07-14"
+  },
+  {
+    "schema_version": "sim.v0.observed_outcome.1",
+    "simulation_id": "sim_ask_1779723656535_4d9978",
+    "scenario_id": "scenario_sensitivity_findings_persistence",
+    "observed_at": "2026-07-14T12:05:00+00:00",
+    "outcome_status": "partial",
+    "actual_outcome_summary": {
+      "realized_score": 5.0,
+      "evidence_strength": 0.55,
+      "observed_upside": [
+        "Sensitivity re-evaluation exists for Python callers via with_overrides and evaluate_with_assumption_confidence_overrides.",
+        "Pilot log captured manual sensitivity findings for both early decisions."
+      ],
+      "observed_downside": [
+        "There is no first-class persisted sensitivity-findings artifact written by default run/update flows.",
+        "Findings still depend on operator notes rather than a durable machine-readable sensitivity report per run."
+      ]
+    },
+    "actor_response_signals": [],
+    "observation_notes": [
+      "Backend sensitivity is real; persistence as a default pilot artifact is still incomplete."
+    ],
+    "source_observation_ref": "observation:pilot_002:sensitivity_persistence:2026-07-14"
+  },
+  {
+    "schema_version": "sim.v0.observed_outcome.1",
+    "simulation_id": "sim_ask_1779723656535_4d9978",
+    "scenario_id": "scenario_gate_a_first_time_user_test",
+    "observed_at": "2026-07-14T12:05:00+00:00",
+    "outcome_status": "invalidated",
+    "actual_outcome_summary": {
+      "realized_score": 2.5,
+      "evidence_strength": 0.35,
+      "observed_upside": [
+        "Infrastructure for Gate A exists: ask CLI and simulate_decision can produce a brief quickly."
+      ],
+      "observed_downside": [
+        "No external first-time user test was executed; Gate A remains unchecked in PHASE_1_EXIT_GATE_REPORT.md.",
+        "Choosing this wait-window task would not have closed the calibration loop or produced observed outcomes."
+      ]
+    },
+    "actor_response_signals": [],
+    "observation_notes": [
+      "Still valuable later, but not shipped as the wait-window task and not completed by the outcome check date."
+    ],
+    "source_observation_ref": "observation:pilot_002:gate_a:2026-07-14"
+  }
+]

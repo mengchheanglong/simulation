@@ -1,0 +1,212 @@
+{
+  "schema_version": "sim.v0.packet.1",
+  "simulation_id": "sim_ask_1783963178432_e0d4aa",
+  "decision_question": "What decision domain should the remaining pilot decisions use?",
+  "goal": {
+    "goal_id": "goal_sim_ask_1783963178432_e0d4aa",
+    "goal_statement": "What decision domain should the remaining pilot decisions use?",
+    "why_now": "Operator authored a bounded five-question decision packet.",
+    "constraints": [
+      "8-12 total pilot decisions",
+      "must be real decisions with observable outcomes",
+      "no fake hypothetical-only packets"
+    ],
+    "success_criteria": [
+      "remaining pilot decisions are easy to author weekly and produce comparable calibration notes"
+    ],
+    "time_horizon": "30d",
+    "adoption_target": null,
+    "goal_owner": null,
+    "source_ref": null
+  },
+  "kernel_snapshot": {
+    "snapshot_id": "ksnap_sim_ask_1783963178432_e0d4aa",
+    "captured_at": "2026-07-13T17:19:38.432615+00:00",
+    "copied_state_source": "five_question_builder",
+    "system_status_summary": "Operator-authored bounded decision packet.",
+    "org_state": {
+      "roles": [
+        "operator"
+      ],
+      "coordination_notes": [
+        "Operator review is the main approval bottleneck for this decision."
+      ]
+    },
+    "active_capabilities": [
+      "operator_review"
+    ],
+    "current_bottlenecks": [
+      "limited operator attention"
+    ],
+    "review_pressure": "medium",
+    "candidate_plan_refs": [
+      "candidate_plan:stay_on_simulation_layer_adoption_roadmap",
+      "candidate_plan:mix_in_personal_operator_work_decisions",
+      "candidate_plan:use_one_external_project_domain_only"
+    ],
+    "role_projections": [],
+    "environment_factors": [],
+    "external_actor_projections": [],
+    "external_actor_relationships": [],
+    "source_ref": null
+  },
+  "scenarios": [
+    {
+      "scenario_id": "scenario_stay_on_simulation_layer_adoption_roadmap",
+      "name": "Stay on Simulation Layer adoption/roadmap",
+      "hypothesis": "Same-domain decisions make calibration patterns comparable and improve the product itself",
+      "plan_outline": [
+        "Test: Stay on Simulation Layer adoption/roadmap"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "a_1_stay_on_simulation_layer_adoption_roadmap",
+          "statement": "Same-domain decisions make calibration patterns comparable and improve the product itself",
+          "type": "operational",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "time_horizon": "30d",
+      "resource_profile": {
+        "operator_load": "medium",
+        "cash_requirement": "medium",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [],
+      "environment_focus": [],
+      "source_candidate_ref": "scenario_stay_on_simulation_layer_adoption_roadmap"
+    },
+    {
+      "scenario_id": "scenario_mix_in_personal_operator_work_decisions",
+      "name": "Mix in personal/operator work decisions",
+      "hypothesis": "Broader real-life decisions prove general usefulness faster than product-only decisions",
+      "plan_outline": [
+        "Test: Mix in personal/operator work decisions"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "a_2_mix_in_personal_operator_work_decisions",
+          "statement": "Broader real-life decisions prove general usefulness faster than product-only decisions",
+          "type": "operational",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "time_horizon": "30d",
+      "resource_profile": {
+        "operator_load": "medium",
+        "cash_requirement": "medium",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [],
+      "environment_focus": [],
+      "source_candidate_ref": "scenario_mix_in_personal_operator_work_decisions"
+    },
+    {
+      "scenario_id": "scenario_use_one_external_project_domain_only",
+      "name": "Use one external project domain only",
+      "hypothesis": "A single non-meta domain avoids self-referential bias and tests transfer",
+      "plan_outline": [
+        "Test: Use one external project domain only"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "a_3_use_one_external_project_domain_only",
+          "statement": "A single non-meta domain avoids self-referential bias and tests transfer",
+          "type": "operational",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "time_horizon": "30d",
+      "resource_profile": {
+        "operator_load": "medium",
+        "cash_requirement": "medium",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [],
+      "environment_focus": [],
+      "source_candidate_ref": "scenario_use_one_external_project_domain_only"
+    }
+  ],
+  "scoring_framework": {
+    "framework_id": "research_priority",
+    "criteria": [
+      {
+        "criterion_id": "progress",
+        "label": "Expected Progress",
+        "description": "Estimated movement toward the explicit goal.",
+        "weight": 0.3,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "time_to_signal",
+        "label": "Time to Signal",
+        "description": "How quickly the scenario produces meaningful evidence.",
+        "weight": 0.1,
+        "direction": "lower_is_better"
+      },
+      {
+        "criterion_id": "learning_value",
+        "label": "Learning Value",
+        "description": "How much uncertainty the scenario can reduce.",
+        "weight": 0.3,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "reversibility",
+        "label": "Reversibility",
+        "description": "Ease of changing course after early evidence arrives.",
+        "weight": 0.1,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "operator_load",
+        "label": "Operator Load",
+        "description": "Expected attention and review burden placed on the operator.",
+        "weight": 0.05,
+        "direction": "lower_is_better"
+      },
+      {
+        "criterion_id": "risk_exposure",
+        "label": "Risk Exposure",
+        "description": "Aggregate downside and fragility exposure.",
+        "weight": 0.15,
+        "direction": "lower_is_better"
+      }
+    ],
+    "aggregation_method": "weighted_sum",
+    "confidence_method": "assumption_weighted_confidence",
+    "score_scale": {
+      "min": 0.0,
+      "max": 10.0
+    }
+  },
+  "shared_assumptions": [],
+  "requested_by": "operator",
+  "run_metadata": {
+    "created_at": "2026-07-13T17:19:38.432631+00:00",
+    "purpose": "five_question_builder",
+    "notes": [],
+    "random_seed": null,
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783963178432_e0d4aa.run_metadata",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783963178432_e0d4aa",
+      "source_kind": "run_metadata",
+      "source_ref": "builders.simulate_decision"
+    }
+  },
+  "lineage": {
+    "lineage_id": "lineage.packet.sim_ask_1783963178432_e0d4aa",
+    "parent_lineage_id": null,
+    "source_kind": "simulation_packet",
+    "source_ref": "builders.simulate_decision"
+  }
+}

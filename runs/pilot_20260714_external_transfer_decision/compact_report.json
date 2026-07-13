@@ -1,0 +1,72 @@
+{
+  "schema_version": "sim.v0.result_report.compact.1",
+  "simulation_id": "sim_ask_1783963380683_fabb88",
+  "simulator_version": "sim-layer.v0.1.0",
+  "evaluated_at": "2026-07-13T17:23:00.684827+00:00",
+  "lineage": {
+    "source_packet_lineage_id": "lineage.packet.sim_ask_1783963380683_fabb88",
+    "result_lineage_id": "lineage.packet.sim_ask_1783963380683_fabb88.result"
+  },
+  "favored_scenario_id": "scenario_health_and_schedule_reset",
+  "ranking": [
+    "scenario_health_and_schedule_reset",
+    "scenario_deep_work_on_one_client_project_deliverable",
+    "scenario_job_skills_portfolio_update"
+  ],
+  "overall_confidence": 0.4848,
+  "confidence_label": "low",
+  "main_reason": "scenario_health_and_schedule_reset leads because Learning Value is its strongest weighted advantage under the declared scoring framework.",
+  "recommended_validation_step": {
+    "name": "Validate Health and schedule reset weakest assumption",
+    "description": "Run the smallest external validation loop that directly tests the favored scenario's weakest assumption.",
+    "why_this_next": "This next step reduces uncertainty around 'Without a sustainable weekly schedule, both project and portfolio work will slip again', which remains decision-critical."
+  },
+  "favored_uncertainty_range": {
+    "low": 4.3963,
+    "expected": 4.9423,
+    "high": 5.4883,
+    "label": "tight"
+  },
+  "favored_projected_signal_window": {
+    "low": 7.09,
+    "expected": 10.9,
+    "high": 14.72,
+    "unit": "days",
+    "label": "fast"
+  },
+  "scenario_scoreboard": [
+    {
+      "scenario_id": "scenario_health_and_schedule_reset",
+      "weighted_score": 4.9423,
+      "scenario_confidence": 0.4848,
+      "constrained_roles": [],
+      "primary_factors": [],
+      "primary_external_actors": [],
+      "ecosystem_volatility": 0.0,
+      "primary_actor_response_kinds": [],
+      "score_range_label": "tight"
+    },
+    {
+      "scenario_id": "scenario_deep_work_on_one_client_project_deliverable",
+      "weighted_score": 4.6452,
+      "scenario_confidence": 0.4848,
+      "constrained_roles": [],
+      "primary_factors": [],
+      "primary_external_actors": [],
+      "ecosystem_volatility": 0.0,
+      "primary_actor_response_kinds": [],
+      "score_range_label": "tight"
+    },
+    {
+      "scenario_id": "scenario_job_skills_portfolio_update",
+      "weighted_score": 4.6452,
+      "scenario_confidence": 0.4848,
+      "constrained_roles": [],
+      "primary_factors": [],
+      "primary_external_actors": [],
+      "ecosystem_volatility": 0.0,
+      "primary_actor_response_kinds": [],
+      "score_range_label": "tight"
+    }
+  ]
+}

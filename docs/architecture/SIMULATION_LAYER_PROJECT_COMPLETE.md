@@ -78,7 +78,7 @@ It intentionally does not own:
 - live execution
 - Directive Kernel mutation
 - workflow orchestration
-- Mission Control frontend behavior
+- Mission Control UI behavior
 - open-ended agent-world runtime
 
 ## Verification Standard

@@ -1,0 +1,112 @@
+{
+  "schema_version": "sim.v0.run_lineage_index.1",
+  "simulation_id": "sim_ask_1783963380570_4e40d3",
+  "decision_question": "How should we prepare for the Gate A first-time user test?",
+  "goal": {
+    "goal_id": "goal_sim_ask_1783963380570_4e40d3",
+    "goal_statement": "How should we prepare for the Gate A first-time user test?",
+    "time_horizon": "30d"
+  },
+  "packet_artifact": {
+    "schema_version": "sim.v0.packet.1",
+    "created_at": "2026-07-13T17:23:00.570385+00:00",
+    "lineage_id": "lineage.packet.sim_ask_1783963380570_4e40d3",
+    "source_kind": "simulation_packet",
+    "source_ref": "builders.simulate_decision",
+    "copied_state_source": "five_question_builder",
+    "kernel_snapshot_id": "ksnap_sim_ask_1783963380570_4e40d3"
+  },
+  "result_artifact": {
+    "schema_version": "sim.v0.result.1",
+    "simulator_version": "sim-layer.v0.1.0",
+    "evaluated_at": "2026-07-13T17:23:00.571633+00:00",
+    "favored_scenario_id": "scenario_give_only_readme_five_minute_path",
+    "overall_confidence": 0.4848,
+    "confidence_label": "low",
+    "lineage_id": "lineage.packet.sim_ask_1783963380570_4e40d3.result",
+    "parent_lineage_id": "lineage.packet.sim_ask_1783963380570_4e40d3",
+    "source_packet_lineage_id": "lineage.packet.sim_ask_1783963380570_4e40d3"
+  },
+  "calibration_artifacts": {
+    "has_records": true,
+    "record_count": 3,
+    "observed_records": 0,
+    "status_counts": {
+      "pending": 3
+    },
+    "source_result_lineage_ids": [
+      "lineage.packet.sim_ask_1783963380570_4e40d3.result"
+    ],
+    "report_available": false,
+    "report_generated_at": null,
+    "report_lineage_id": null,
+    "report_parent_lineage_id": null
+  },
+  "external_actor_summary": {
+    "has_external_actor_assessment": false,
+    "scenario_count_with_external_actor_assessment": 0,
+    "unique_actor_count": 0,
+    "unique_actor_ids": [],
+    "favored_scenario_id": "scenario_give_only_readme_five_minute_path",
+    "favored_primary_actor_ids": [],
+    "favored_primary_response_kinds": [],
+    "favored_primary_interaction_kinds": [],
+    "favored_relationship_edge_count": 0,
+    "favored_support_edge_count": 0,
+    "favored_pressure_edge_count": 0,
+    "favored_highest_centrality_actor_ids": [],
+    "favored_competition_pressure": null,
+    "favored_adoption_friction": null,
+    "favored_ecosystem_support": null,
+    "favored_ecosystem_volatility": null,
+    "scenario_breakdown": [
+      {
+        "scenario_id": "scenario_give_only_readme_five_minute_path",
+        "has_external_actor_assessment": false,
+        "primary_actor_ids": [],
+        "primary_response_kinds": [],
+        "primary_interaction_kinds": [],
+        "relationship_edge_count": 0,
+        "support_edge_count": 0,
+        "pressure_edge_count": 0,
+        "highest_centrality_actor_ids": []
+      },
+      {
+        "scenario_id": "scenario_give_readme_plus_one_filled_example_packet",
+        "has_external_actor_assessment": false,
+        "primary_actor_ids": [],
+        "primary_response_kinds": [],
+        "primary_interaction_kinds": [],
+        "relationship_edge_count": 0,
+        "support_edge_count": 0,
+        "pressure_edge_count": 0,
+        "highest_centrality_actor_ids": []
+      },
+      {
+        "scenario_id": "scenario_live_walkthrough_with_operator_present",
+        "has_external_actor_assessment": false,
+        "primary_actor_ids": [],
+        "primary_response_kinds": [],
+        "primary_interaction_kinds": [],
+        "relationship_edge_count": 0,
+        "support_edge_count": 0,
+        "pressure_edge_count": 0,
+        "highest_centrality_actor_ids": []
+      }
+    ]
+  },
+  "scenario_ranking": [
+    "scenario_give_only_readme_five_minute_path",
+    "scenario_give_readme_plus_one_filled_example_packet",
+    "scenario_live_walkthrough_with_operator_present"
+  ],
+  "recommended_validation_step": {
+    "name": "Validate Give only README five-minute path weakest assumption",
+    "why_this_next": "This next step reduces uncertainty around 'The README alone is enough for a cold user to produce a brief in under five minutes', which remains decision-critical."
+  },
+  "lineage_chain": {
+    "packet_lineage_id": "lineage.packet.sim_ask_1783963380570_4e40d3",
+    "result_lineage_id": "lineage.packet.sim_ask_1783963380570_4e40d3.result",
+    "calibration_report_lineage_id": null
+  }
+}

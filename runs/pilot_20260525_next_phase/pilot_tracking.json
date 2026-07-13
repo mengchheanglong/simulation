@@ -1,0 +1,9 @@
+{
+  "schema_version": "sim.pilot.tracking.1",
+  "decision_id": "001",
+  "simulation_id": "sim_ask_1779723225481_02cef6",
+  "outcome_due_at": "2026-06-24T23:59:59+00:00",
+  "outcome_recorded": true,
+  "grace_days": 3,
+  "pilot_log_ref": "docs/runbooks/CALIBRATION_PILOT_LOG.md"
+}

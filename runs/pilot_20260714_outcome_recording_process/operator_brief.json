@@ -1,0 +1,60 @@
+{
+  "schema_version": "sim.v0.operator_brief.1",
+  "simulation_id": "sim_ask_1783963178370_12f3ac",
+  "simulator_version": "sim-layer.v0.1.0",
+  "evaluated_at": "2026-07-13T17:19:38.372402+00:00",
+  "lineage": {
+    "source_packet_lineage_id": "lineage.packet.sim_ask_1783963178370_12f3ac",
+    "result_lineage_id": "lineage.packet.sim_ask_1783963178370_12f3ac.result"
+  },
+  "brief": {
+    "decision_question": "How should we stop missing the 30-day outcome close-out?",
+    "goal_statement": "How should we stop missing the 30-day outcome close-out?",
+    "time_horizon": "30d",
+    "recommended_path": "scenario_calendar_reminder_plus_pilot_log_checklist",
+    "recommended_path_label": "Calendar reminder plus pilot log checklist",
+    "why_it_wins": "scenario_calendar_reminder_plus_pilot_log_checklist leads because Learning Value is its strongest weighted advantage under the declared scoring framework.",
+    "overall_confidence": 0.4848,
+    "confidence_label": "low",
+    "confidence_caveats": [
+      "The favored scenario still rests on moderate confidence assumptions.",
+      "The top-two scenarios are close enough that a small evidence update could change the ranking.",
+      "scenario_calendar_reminder_plus_pilot_log_checklist confidence is 0.48."
+    ],
+    "top_decision_assumptions": [
+      {
+        "assumption_id": "a_1_calendar_reminder_plus_pilot_log_checklist",
+        "scope": "scenario",
+        "scenario_id": "scenario_calendar_reminder_plus_pilot_log_checklist",
+        "statement": "The miss is process discipline, not missing software features",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_type": null
+      }
+    ],
+    "top_watchpoints": [
+      {
+        "step_label": "Test: Calendar reminder plus pilot log checklist",
+        "trigger": "If 'The miss is process discipline, not missing software features' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+        "projected_risk": 2.725,
+        "recommended_adjustment": "Re-open assumption review and run one narrower evidence loop before advancing."
+      }
+    ],
+    "missing_information": [
+      "Additional market feedback would still improve calibration against reality."
+    ],
+    "decision_reversal_signals": [
+      "Additional market feedback would still improve calibration against reality."
+    ],
+    "recommended_validation_step": {
+      "name": "Validate Calendar reminder plus pilot log checklist weakest assumption",
+      "description": "Run the smallest external validation loop that directly tests the favored scenario's weakest assumption.",
+      "why_this_next": "This next step reduces uncertainty around 'The miss is process discipline, not missing software features', which remains decision-critical."
+    },
+    "drilldown_artifacts": [
+      "decision_summary.json",
+      "risk_review.json",
+      "mission_control_bundle.json"
+    ]
+  }
+}

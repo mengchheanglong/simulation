@@ -1,0 +1,11 @@
+{
+  "observed_records": 3,
+  "readiness_status": "watch",
+  "mean_absolute_score_error": 0.7954,
+  "mean_absolute_evidence_gap": 0.1652,
+  "observed_actor_response_records": 0,
+  "top_recurring_pattern": {
+    "pattern": "type:operational",
+    "count": 1
+  }
+}

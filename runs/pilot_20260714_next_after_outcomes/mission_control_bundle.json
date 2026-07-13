@@ -1,0 +1,697 @@
+{
+  "schema_version": "sim.v0.mission_control_bundle.1",
+  "simulation_id": "sim_ask_1783962817254_8568d5",
+  "bundle_metadata": {
+    "goal_id": "goal_sim_ask_1783962817254_8568d5",
+    "goal_statement": "After closing the first two pilot outcomes, what should we do next for Simulation Layer adoption?",
+    "decision_question": "After closing the first two pilot outcomes, what should we do next for Simulation Layer adoption?",
+    "time_horizon": "30d",
+    "packet_created_at": "2026-07-13T17:13:37.260002+00:00",
+    "result_evaluated_at": "2026-07-13T17:13:37.261059+00:00"
+  },
+  "lineage": {
+    "packet_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5",
+    "result_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5.result",
+    "calibration_report_lineage_id": "calibration_report.sim_ask_1783962817254_8568d5"
+  },
+  "artifact_inventory": {
+    "has_packet": true,
+    "has_result": true,
+    "has_operator_brief": true,
+    "has_compact_report": true,
+    "has_decision_summary": true,
+    "has_risk_review": true,
+    "has_run_lineage_index": true,
+    "has_calibration_records": true,
+    "has_calibration_report": true,
+    "has_calibration_follow_up": true
+  },
+  "primary_brief": {
+    "schema_version": "sim.v0.operator_brief.1",
+    "simulation_id": "sim_ask_1783962817254_8568d5",
+    "simulator_version": "sim-layer.v0.1.0",
+    "evaluated_at": "2026-07-13T17:13:37.261059+00:00",
+    "lineage": {
+      "source_packet_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5",
+      "result_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5.result"
+    },
+    "brief": {
+      "decision_question": "After closing the first two pilot outcomes, what should we do next for Simulation Layer adoption?",
+      "goal_statement": "After closing the first two pilot outcomes, what should we do next for Simulation Layer adoption?",
+      "time_horizon": "30d",
+      "recommended_path": "scenario_author_three_more_pilot_decisions_this_week",
+      "recommended_path_label": "Author three more pilot decisions this week",
+      "why_it_wins": "scenario_author_three_more_pilot_decisions_this_week leads because Learning Value is its strongest weighted advantage under the declared scoring framework.",
+      "overall_confidence": 0.4848,
+      "confidence_label": "low",
+      "confidence_caveats": [
+        "The favored scenario still rests on moderate confidence assumptions.",
+        "The top-two scenarios are close enough that a small evidence update could change the ranking.",
+        "scenario_author_three_more_pilot_decisions_this_week confidence is 0.48."
+      ],
+      "top_decision_assumptions": [
+        {
+          "assumption_id": "a_1_author_three_more_pilot_decisions_this_week",
+          "scope": "scenario",
+          "scenario_id": "scenario_author_three_more_pilot_decisions_this_week",
+          "statement": "Pilot volume is the main missing input for useful calibration patterns",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_type": null
+        }
+      ],
+      "top_watchpoints": [
+        {
+          "step_label": "Test: Author three more pilot decisions this week",
+          "trigger": "If 'Pilot volume is the main missing input for useful calibration patterns' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+          "projected_risk": 2.725,
+          "recommended_adjustment": "Re-open assumption review and run one narrower evidence loop before advancing."
+        }
+      ],
+      "missing_information": [
+        "Additional market feedback would still improve calibration against reality."
+      ],
+      "decision_reversal_signals": [
+        "Additional market feedback would still improve calibration against reality."
+      ],
+      "recommended_validation_step": {
+        "name": "Validate Author three more pilot decisions this week weakest assumption",
+        "description": "Run the smallest external validation loop that directly tests the favored scenario's weakest assumption.",
+        "why_this_next": "This next step reduces uncertainty around 'Pilot volume is the main missing input for useful calibration patterns', which remains decision-critical."
+      },
+      "drilldown_artifacts": [
+        "decision_summary.json",
+        "risk_review.json",
+        "mission_control_bundle.json"
+      ]
+    }
+  },
+  "assumption_summary": {
+    "shared_assumption_count": 0,
+    "scenario_assumption_count": 3,
+    "total_assumption_count": 3,
+    "high_sensitivity_assumption_count": 0,
+    "scenario_breakdown": [
+      {
+        "scenario_id": "scenario_author_three_more_pilot_decisions_this_week",
+        "assumption_count": 1,
+        "high_sensitivity_assumption_count": 0
+      },
+      {
+        "scenario_id": "scenario_persist_sensitivity_findings_by_default",
+        "assumption_count": 1,
+        "high_sensitivity_assumption_count": 0
+      },
+      {
+        "scenario_id": "scenario_run_gate_a_first_time_user_test",
+        "assumption_count": 1,
+        "high_sensitivity_assumption_count": 0
+      }
+    ],
+    "high_sensitivity_assumptions": []
+  },
+  "external_actor_summary": {
+    "scenario_count_with_external_actor_assessment": 0,
+    "unique_actor_count": 0,
+    "unique_actor_ids": [],
+    "favored_scenario_id": "scenario_author_three_more_pilot_decisions_this_week",
+    "favored_primary_actor_ids": [],
+    "favored_primary_response_kinds": [],
+    "favored_primary_interaction_kinds": [],
+    "favored_relationship_edge_count": 0,
+    "favored_support_edge_count": 0,
+    "favored_pressure_edge_count": 0,
+    "favored_highest_centrality_actor_ids": [],
+    "favored_relationship_kinds": [],
+    "favored_competition_pressure": 0.0,
+    "favored_adoption_friction": 0.0,
+    "favored_ecosystem_support": 0.0,
+    "favored_ecosystem_volatility": 0.0,
+    "scenario_breakdown": [
+      {
+        "scenario_id": "scenario_author_three_more_pilot_decisions_this_week",
+        "has_external_actor_assessment": false,
+        "primary_actor_ids": [],
+        "primary_response_kinds": [],
+        "primary_interaction_kinds": [],
+        "relationship_edge_count": 0,
+        "support_edge_count": 0,
+        "pressure_edge_count": 0,
+        "highest_centrality_actor_ids": [],
+        "relationship_kinds": [],
+        "competition_pressure": 0.0,
+        "adoption_friction": 0.0,
+        "ecosystem_support": 0.0,
+        "ecosystem_volatility": 0.0
+      },
+      {
+        "scenario_id": "scenario_run_gate_a_first_time_user_test",
+        "has_external_actor_assessment": false,
+        "primary_actor_ids": [],
+        "primary_response_kinds": [],
+        "primary_interaction_kinds": [],
+        "relationship_edge_count": 0,
+        "support_edge_count": 0,
+        "pressure_edge_count": 0,
+        "highest_centrality_actor_ids": [],
+        "relationship_kinds": [],
+        "competition_pressure": 0.0,
+        "adoption_friction": 0.0,
+        "ecosystem_support": 0.0,
+        "ecosystem_volatility": 0.0
+      },
+      {
+        "scenario_id": "scenario_persist_sensitivity_findings_by_default",
+        "has_external_actor_assessment": false,
+        "primary_actor_ids": [],
+        "primary_response_kinds": [],
+        "primary_interaction_kinds": [],
+        "relationship_edge_count": 0,
+        "support_edge_count": 0,
+        "pressure_edge_count": 0,
+        "highest_centrality_actor_ids": [],
+        "relationship_kinds": [],
+        "competition_pressure": 0.0,
+        "adoption_friction": 0.0,
+        "ecosystem_support": 0.0,
+        "ecosystem_volatility": 0.0
+      }
+    ]
+  },
+  "compact_report": {
+    "schema_version": "sim.v0.result_report.compact.1",
+    "simulation_id": "sim_ask_1783962817254_8568d5",
+    "simulator_version": "sim-layer.v0.1.0",
+    "evaluated_at": "2026-07-13T17:13:37.261059+00:00",
+    "lineage": {
+      "source_packet_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5",
+      "result_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5.result"
+    },
+    "favored_scenario_id": "scenario_author_three_more_pilot_decisions_this_week",
+    "ranking": [
+      "scenario_author_three_more_pilot_decisions_this_week",
+      "scenario_run_gate_a_first_time_user_test",
+      "scenario_persist_sensitivity_findings_by_default"
+    ],
+    "overall_confidence": 0.4848,
+    "confidence_label": "low",
+    "main_reason": "scenario_author_three_more_pilot_decisions_this_week leads because Learning Value is its strongest weighted advantage under the declared scoring framework.",
+    "recommended_validation_step": {
+      "name": "Validate Author three more pilot decisions this week weakest assumption",
+      "description": "Run the smallest external validation loop that directly tests the favored scenario's weakest assumption.",
+      "why_this_next": "This next step reduces uncertainty around 'Pilot volume is the main missing input for useful calibration patterns', which remains decision-critical."
+    },
+    "favored_uncertainty_range": {
+      "low": 5.1133,
+      "expected": 5.6593,
+      "high": 6.2053,
+      "label": "tight"
+    },
+    "favored_projected_signal_window": {
+      "low": 7.09,
+      "expected": 10.9,
+      "high": 14.72,
+      "unit": "days",
+      "label": "fast"
+    },
+    "scenario_scoreboard": [
+      {
+        "scenario_id": "scenario_author_three_more_pilot_decisions_this_week",
+        "weighted_score": 5.6593,
+        "scenario_confidence": 0.4848,
+        "constrained_roles": [],
+        "primary_factors": [],
+        "primary_external_actors": [],
+        "ecosystem_volatility": 0.0,
+        "primary_actor_response_kinds": [],
+        "score_range_label": "tight"
+      },
+      {
+        "scenario_id": "scenario_run_gate_a_first_time_user_test",
+        "weighted_score": 4.9489,
+        "scenario_confidence": 0.4848,
+        "constrained_roles": [],
+        "primary_factors": [],
+        "primary_external_actors": [],
+        "ecosystem_volatility": 0.0,
+        "primary_actor_response_kinds": [],
+        "score_range_label": "tight"
+      },
+      {
+        "scenario_id": "scenario_persist_sensitivity_findings_by_default",
+        "weighted_score": 4.9423,
+        "scenario_confidence": 0.4848,
+        "constrained_roles": [],
+        "primary_factors": [],
+        "primary_external_actors": [],
+        "ecosystem_volatility": 0.0,
+        "primary_actor_response_kinds": [],
+        "score_range_label": "tight"
+      }
+    ]
+  },
+  "decision_summary": {
+    "schema_version": "sim.v0.mission_control.decision_summary.1",
+    "simulation_id": "sim_ask_1783962817254_8568d5",
+    "evaluated_at": "2026-07-13T17:13:37.261059+00:00",
+    "lineage": {
+      "source_packet_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5",
+      "result_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5.result"
+    },
+    "favored_scenario_id": "scenario_author_three_more_pilot_decisions_this_week",
+    "ranking": [
+      "scenario_author_three_more_pilot_decisions_this_week",
+      "scenario_run_gate_a_first_time_user_test",
+      "scenario_persist_sensitivity_findings_by_default"
+    ],
+    "decision_summary": {
+      "recommended_path": "scenario_author_three_more_pilot_decisions_this_week",
+      "main_reason": "scenario_author_three_more_pilot_decisions_this_week leads because Learning Value is its strongest weighted advantage under the declared scoring framework.",
+      "overall_confidence": 0.4848,
+      "confidence_label": "low"
+    },
+    "decision_anchors": {
+      "strongest_criterion": {
+        "criterion_id": "learning_value",
+        "criterion_label": "Learning Value",
+        "weighted_value": 1.95,
+        "rationale": "Learning value increases when the scenario is rich in interview, experiment, and validation moves."
+      },
+      "watch_criterion": {
+        "criterion_id": "operator_load",
+        "criterion_label": "Operator Load",
+        "value": 2.65,
+        "rationale": "Operator-load score is the inverse of expected attention and coordination burden."
+      }
+    },
+    "role_interaction": {
+      "primary_roles": [
+        "tester"
+      ],
+      "constrained_roles": [],
+      "coordination_cost": 1.4,
+      "throughput_pressure": 2.5,
+      "review_bottleneck": "No dominant review bottleneck is projected from the copied org-state slice."
+    },
+    "environment_assessment": {
+      "primary_factors": [],
+      "external_pressure_score": 3.5,
+      "delay_risk_score": 2.5,
+      "market_signal_clarity": 5.0,
+      "uncertainty_penalty": 0.35
+    },
+    "external_actor_assessment": null,
+    "weighted_score_range": {
+      "low": 5.1133,
+      "expected": 5.6593,
+      "high": 6.2053,
+      "label": "tight"
+    },
+    "projected_signal_window": {
+      "low": 7.09,
+      "expected": 10.9,
+      "high": 14.72,
+      "unit": "days",
+      "label": "fast"
+    },
+    "phase_adaptation_overview": {
+      "applied_phase_count": 0,
+      "capped_phase_count": 0,
+      "queued_adjustments": []
+    },
+    "branch_watchpoints": [
+      {
+        "step_id": "scenario_author_three_more_pilot_decisions_this_week.step_1",
+        "phase_index": 1,
+        "step_label": "Test: Author three more pilot decisions this week",
+        "branch_kind": "assumption_failure",
+        "trigger": "If 'Pilot volume is the main missing input for useful calibration patterns' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+        "projected_risk": 2.725,
+        "projected_confidence": 0.3937,
+        "recommended_adjustment": "Re-open assumption review and run one narrower evidence loop before advancing."
+      }
+    ],
+    "missing_information": [
+      "Additional market feedback would still improve calibration against reality."
+    ],
+    "recommended_validation_step": {
+      "name": "Validate Author three more pilot decisions this week weakest assumption",
+      "description": "Run the smallest external validation loop that directly tests the favored scenario's weakest assumption.",
+      "why_this_next": "This next step reduces uncertainty around 'Pilot volume is the main missing input for useful calibration patterns', which remains decision-critical."
+    }
+  },
+  "risk_review": {
+    "schema_version": "sim.v0.mission_control.risk_review.1",
+    "simulation_id": "sim_ask_1783962817254_8568d5",
+    "evaluated_at": "2026-07-13T17:13:37.261059+00:00",
+    "lineage": {
+      "source_packet_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5",
+      "result_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5.result"
+    },
+    "confidence_band": {
+      "low": 0.4848,
+      "high": 0.4848,
+      "overall_confidence": 0.4848,
+      "label": "low"
+    },
+    "scenario_risk_reviews": [
+      {
+        "scenario_id": "scenario_author_three_more_pilot_decisions_this_week",
+        "weighted_score": 5.6593,
+        "scenario_confidence": 0.4848,
+        "primary_roles": [
+          "tester"
+        ],
+        "constrained_roles": [],
+        "coordination_cost": 1.4,
+        "throughput_pressure": 2.5,
+        "review_bottleneck": "No dominant review bottleneck is projected from the copied org-state slice.",
+        "primary_factors": [],
+        "external_pressure_score": 3.5,
+        "delay_risk_score": 2.5,
+        "primary_external_actors": [],
+        "competition_pressure": 0.0,
+        "adoption_friction": 0.0,
+        "ecosystem_volatility": 0.0,
+        "actor_responses": [],
+        "interaction_kinds": [],
+        "relationship_edge_count": 0,
+        "support_edge_count": 0,
+        "pressure_edge_count": 0,
+        "highest_centrality_actor_ids": [],
+        "projected_signal_window": {
+          "low": 7.09,
+          "expected": 10.9,
+          "high": 14.72,
+          "unit": "days",
+          "label": "fast"
+        },
+        "breaks_first": [
+          "Operator throughput breaks first under sustained review pressure.",
+          "Cross-role coordination breaks first if decisions stack up.",
+          "Budget runway breaks first if signal takes longer than expected."
+        ],
+        "uncertainties": [
+          "Uncertainty remains high around: Pilot volume is the main missing input for useful calibration patterns"
+        ],
+        "lock_in_risks": [
+          "Major lock-in signals are limited in the current scenario description."
+        ],
+        "operator_attention_dependencies": [
+          "Operator attention demand appears bounded in the current plan shape.",
+          "No dominant review bottleneck is projected from the copied org-state slice."
+        ],
+        "fragile_points": [
+          "The scenario has no high-sensitivity assumptions flagged in the input."
+        ],
+        "bottlenecks": [
+          "limited operator attention"
+        ]
+      },
+      {
+        "scenario_id": "scenario_run_gate_a_first_time_user_test",
+        "weighted_score": 4.9489,
+        "scenario_confidence": 0.4848,
+        "primary_roles": [
+          "tester"
+        ],
+        "constrained_roles": [],
+        "coordination_cost": 1.4,
+        "throughput_pressure": 2.5,
+        "review_bottleneck": "No dominant review bottleneck is projected from the copied org-state slice.",
+        "primary_factors": [],
+        "external_pressure_score": 3.5,
+        "delay_risk_score": 2.5,
+        "primary_external_actors": [],
+        "competition_pressure": 0.0,
+        "adoption_friction": 0.0,
+        "ecosystem_volatility": 0.0,
+        "actor_responses": [],
+        "interaction_kinds": [],
+        "relationship_edge_count": 0,
+        "support_edge_count": 0,
+        "pressure_edge_count": 0,
+        "highest_centrality_actor_ids": [],
+        "projected_signal_window": {
+          "low": 7.09,
+          "expected": 10.9,
+          "high": 14.72,
+          "unit": "days",
+          "label": "fast"
+        },
+        "breaks_first": [
+          "Operator throughput breaks first under sustained review pressure.",
+          "Cross-role coordination breaks first if decisions stack up.",
+          "Budget runway breaks first if signal takes longer than expected."
+        ],
+        "uncertainties": [
+          "Uncertainty remains high around: Without an external user timing Gate A, Phase 1 completion and adoption claims stay unproven"
+        ],
+        "lock_in_risks": [
+          "Major lock-in signals are limited in the current scenario description."
+        ],
+        "operator_attention_dependencies": [
+          "Operator attention demand appears bounded in the current plan shape.",
+          "No dominant review bottleneck is projected from the copied org-state slice."
+        ],
+        "fragile_points": [
+          "The scenario has no high-sensitivity assumptions flagged in the input."
+        ],
+        "bottlenecks": [
+          "limited operator attention"
+        ]
+      },
+      {
+        "scenario_id": "scenario_persist_sensitivity_findings_by_default",
+        "weighted_score": 4.9423,
+        "scenario_confidence": 0.4848,
+        "primary_roles": [
+          "tester"
+        ],
+        "constrained_roles": [],
+        "coordination_cost": 1.4,
+        "throughput_pressure": 2.5,
+        "review_bottleneck": "No dominant review bottleneck is projected from the copied org-state slice.",
+        "primary_factors": [],
+        "external_pressure_score": 3.5,
+        "delay_risk_score": 2.5,
+        "primary_external_actors": [],
+        "competition_pressure": 0.0,
+        "adoption_friction": 0.0,
+        "ecosystem_volatility": 0.0,
+        "actor_responses": [],
+        "interaction_kinds": [],
+        "relationship_edge_count": 0,
+        "support_edge_count": 0,
+        "pressure_edge_count": 0,
+        "highest_centrality_actor_ids": [],
+        "projected_signal_window": {
+          "low": 7.09,
+          "expected": 10.9,
+          "high": 14.72,
+          "unit": "days",
+          "label": "fast"
+        },
+        "breaks_first": [
+          "Operator throughput breaks first under sustained review pressure.",
+          "Cross-role coordination breaks first if decisions stack up.",
+          "Budget runway breaks first if signal takes longer than expected."
+        ],
+        "uncertainties": [
+          "Uncertainty remains high around: Operators lose decision-changing sensitivity insights without a durable artifact"
+        ],
+        "lock_in_risks": [
+          "Major lock-in signals are limited in the current scenario description."
+        ],
+        "operator_attention_dependencies": [
+          "Operator attention demand appears bounded in the current plan shape.",
+          "No dominant review bottleneck is projected from the copied org-state slice."
+        ],
+        "fragile_points": [
+          "The scenario has no high-sensitivity assumptions flagged in the input."
+        ],
+        "bottlenecks": [
+          "limited operator attention"
+        ]
+      }
+    ],
+    "global_watchpoints": [
+      "The favored scenario still rests on moderate confidence assumptions.",
+      "The top-two scenarios are close enough that a small evidence update could change the ranking.",
+      "scenario_author_three_more_pilot_decisions_this_week confidence is 0.48.",
+      "scenario_run_gate_a_first_time_user_test confidence is 0.48.",
+      "scenario_persist_sensitivity_findings_by_default confidence is 0.48."
+    ]
+  },
+  "calibration_follow_up": {
+    "schema_version": "sim.v0.mission_control.calibration_follow_up.1",
+    "generated_at": "2026-07-13T17:13:37.318300+00:00",
+    "lineage": {
+      "lineage_id": "calibration_report.sim_ask_1783962817254_8568d5",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5.result",
+      "source_kind": "calibration_report",
+      "source_ref": "sim_ask_1783962817254_8568d5",
+      "source_result_lineage_ids": [
+        "lineage.packet.sim_ask_1783962817254_8568d5.result"
+      ]
+    },
+    "observed_records": 0,
+    "calibration_readiness": {
+      "status": "needs_attention",
+      "observed_coverage": 0.0,
+      "actor_response_coverage": 0.0,
+      "reasons": [
+        "Observed outcome coverage is still thin relative to total calibration records."
+      ]
+    },
+    "calibration_health": {
+      "mean_absolute_score_error": 0.0,
+      "mean_absolute_evidence_gap": 0.0,
+      "invalidated_rate": 0.0,
+      "partial_rate": 0.0
+    },
+    "actor_response_health": {
+      "observed_actor_response_records": 0,
+      "actor_response_kind_match_rate": 0.0,
+      "actor_response_timing_match_rate": 0.0,
+      "mean_actor_response_intensity_gap": 0.0
+    },
+    "mismatch_breakdown": {
+      "score_mismatch": {
+        "mean_absolute_error": 0.0,
+        "worst_scenarios": []
+      },
+      "evidence_mismatch": {
+        "mean_absolute_gap": 0.0,
+        "worst_scenarios": []
+      },
+      "actor_response_mismatch": {
+        "observed_records": 0,
+        "mean_kind_match_rate": 0.0,
+        "mean_timing_match_rate": 0.0,
+        "mean_intensity_gap": 0.0,
+        "worst_scenarios": []
+      }
+    },
+    "priority_patterns": [],
+    "follow_up_actions": [
+      "Calibration is relatively stable; keep comparing predicted confidence against observed evidence strength."
+    ],
+    "review_targets": {
+      "worst_calibrated_scenarios": [],
+      "best_calibrated_scenarios": []
+    }
+  },
+  "run_lineage_index": {
+    "schema_version": "sim.v0.run_lineage_index.1",
+    "simulation_id": "sim_ask_1783962817254_8568d5",
+    "decision_question": "After closing the first two pilot outcomes, what should we do next for Simulation Layer adoption?",
+    "goal": {
+      "goal_id": "goal_sim_ask_1783962817254_8568d5",
+      "goal_statement": "After closing the first two pilot outcomes, what should we do next for Simulation Layer adoption?",
+      "time_horizon": "30d"
+    },
+    "packet_artifact": {
+      "schema_version": "sim.v0.packet.1",
+      "created_at": "2026-07-13T17:13:37.260002+00:00",
+      "lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5",
+      "source_kind": "simulation_packet",
+      "source_ref": "builders.simulate_decision",
+      "copied_state_source": "five_question_builder",
+      "kernel_snapshot_id": "ksnap_sim_ask_1783962817254_8568d5"
+    },
+    "result_artifact": {
+      "schema_version": "sim.v0.result.1",
+      "simulator_version": "sim-layer.v0.1.0",
+      "evaluated_at": "2026-07-13T17:13:37.261059+00:00",
+      "favored_scenario_id": "scenario_author_three_more_pilot_decisions_this_week",
+      "overall_confidence": 0.4848,
+      "confidence_label": "low",
+      "lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5.result",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5",
+      "source_packet_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5"
+    },
+    "calibration_artifacts": {
+      "has_records": true,
+      "record_count": 3,
+      "observed_records": 0,
+      "status_counts": {
+        "pending": 3
+      },
+      "source_result_lineage_ids": [
+        "lineage.packet.sim_ask_1783962817254_8568d5.result"
+      ],
+      "report_available": false,
+      "report_generated_at": null,
+      "report_lineage_id": null,
+      "report_parent_lineage_id": null
+    },
+    "external_actor_summary": {
+      "has_external_actor_assessment": false,
+      "scenario_count_with_external_actor_assessment": 0,
+      "unique_actor_count": 0,
+      "unique_actor_ids": [],
+      "favored_scenario_id": "scenario_author_three_more_pilot_decisions_this_week",
+      "favored_primary_actor_ids": [],
+      "favored_primary_response_kinds": [],
+      "favored_primary_interaction_kinds": [],
+      "favored_relationship_edge_count": 0,
+      "favored_support_edge_count": 0,
+      "favored_pressure_edge_count": 0,
+      "favored_highest_centrality_actor_ids": [],
+      "favored_competition_pressure": null,
+      "favored_adoption_friction": null,
+      "favored_ecosystem_support": null,
+      "favored_ecosystem_volatility": null,
+      "scenario_breakdown": [
+        {
+          "scenario_id": "scenario_author_three_more_pilot_decisions_this_week",
+          "has_external_actor_assessment": false,
+          "primary_actor_ids": [],
+          "primary_response_kinds": [],
+          "primary_interaction_kinds": [],
+          "relationship_edge_count": 0,
+          "support_edge_count": 0,
+          "pressure_edge_count": 0,
+          "highest_centrality_actor_ids": []
+        },
+        {
+          "scenario_id": "scenario_run_gate_a_first_time_user_test",
+          "has_external_actor_assessment": false,
+          "primary_actor_ids": [],
+          "primary_response_kinds": [],
+          "primary_interaction_kinds": [],
+          "relationship_edge_count": 0,
+          "support_edge_count": 0,
+          "pressure_edge_count": 0,
+          "highest_centrality_actor_ids": []
+        },
+        {
+          "scenario_id": "scenario_persist_sensitivity_findings_by_default",
+          "has_external_actor_assessment": false,
+          "primary_actor_ids": [],
+          "primary_response_kinds": [],
+          "primary_interaction_kinds": [],
+          "relationship_edge_count": 0,
+          "support_edge_count": 0,
+          "pressure_edge_count": 0,
+          "highest_centrality_actor_ids": []
+        }
+      ]
+    },
+    "scenario_ranking": [
+      "scenario_author_three_more_pilot_decisions_this_week",
+      "scenario_run_gate_a_first_time_user_test",
+      "scenario_persist_sensitivity_findings_by_default"
+    ],
+    "recommended_validation_step": {
+      "name": "Validate Author three more pilot decisions this week weakest assumption",
+      "why_this_next": "This next step reduces uncertainty around 'Pilot volume is the main missing input for useful calibration patterns', which remains decision-critical."
+    },
+    "lineage_chain": {
+      "packet_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5",
+      "result_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5.result",
+      "calibration_report_lineage_id": null
+    }
+  }
+}

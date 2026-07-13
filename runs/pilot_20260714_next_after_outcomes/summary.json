@@ -1,0 +1,72 @@
+{
+  "schema_version": "sim.v0.result_report.compact.1",
+  "simulation_id": "sim_ask_1783962817254_8568d5",
+  "simulator_version": "sim-layer.v0.1.0",
+  "evaluated_at": "2026-07-13T17:13:37.261059+00:00",
+  "lineage": {
+    "source_packet_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5",
+    "result_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5.result"
+  },
+  "favored_scenario_id": "scenario_author_three_more_pilot_decisions_this_week",
+  "ranking": [
+    "scenario_author_three_more_pilot_decisions_this_week",
+    "scenario_run_gate_a_first_time_user_test",
+    "scenario_persist_sensitivity_findings_by_default"
+  ],
+  "overall_confidence": 0.4848,
+  "confidence_label": "low",
+  "main_reason": "scenario_author_three_more_pilot_decisions_this_week leads because Learning Value is its strongest weighted advantage under the declared scoring framework.",
+  "recommended_validation_step": {
+    "name": "Validate Author three more pilot decisions this week weakest assumption",
+    "description": "Run the smallest external validation loop that directly tests the favored scenario's weakest assumption.",
+    "why_this_next": "This next step reduces uncertainty around 'Pilot volume is the main missing input for useful calibration patterns', which remains decision-critical."
+  },
+  "favored_uncertainty_range": {
+    "low": 5.1133,
+    "expected": 5.6593,
+    "high": 6.2053,
+    "label": "tight"
+  },
+  "favored_projected_signal_window": {
+    "low": 7.09,
+    "expected": 10.9,
+    "high": 14.72,
+    "unit": "days",
+    "label": "fast"
+  },
+  "scenario_scoreboard": [
+    {
+      "scenario_id": "scenario_author_three_more_pilot_decisions_this_week",
+      "weighted_score": 5.6593,
+      "scenario_confidence": 0.4848,
+      "constrained_roles": [],
+      "primary_factors": [],
+      "primary_external_actors": [],
+      "ecosystem_volatility": 0.0,
+      "primary_actor_response_kinds": [],
+      "score_range_label": "tight"
+    },
+    {
+      "scenario_id": "scenario_run_gate_a_first_time_user_test",
+      "weighted_score": 4.9489,
+      "scenario_confidence": 0.4848,
+      "constrained_roles": [],
+      "primary_factors": [],
+      "primary_external_actors": [],
+      "ecosystem_volatility": 0.0,
+      "primary_actor_response_kinds": [],
+      "score_range_label": "tight"
+    },
+    {
+      "scenario_id": "scenario_persist_sensitivity_findings_by_default",
+      "weighted_score": 4.9423,
+      "scenario_confidence": 0.4848,
+      "constrained_roles": [],
+      "primary_factors": [],
+      "primary_external_actors": [],
+      "ecosystem_volatility": 0.0,
+      "primary_actor_response_kinds": [],
+      "score_range_label": "tight"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "sim.v0.result_report.compact.1",
+  "simulation_id": "sim_ask_1779723225481_02cef6",
+  "simulator_version": "sim-layer.v0.1.0",
+  "evaluated_at": "2026-05-25T15:33:45.482909+00:00",
+  "lineage": {
+    "source_packet_lineage_id": "lineage.packet.sim_ask_1779723225481_02cef6",
+    "result_lineage_id": "lineage.packet.sim_ask_1779723225481_02cef6.result"
+  },
+  "favored_scenario_id": "scenario_polish_slider_and_agent_path",
+  "ranking": [
+    "scenario_polish_slider_and_agent_path",
+    "scenario_start_calibration_pilot",
+    "scenario_build_counterfactual_replay"
+  ],
+  "overall_confidence": 0.4848,
+  "confidence_label": "low",
+  "main_reason": "scenario_polish_slider_and_agent_path leads because Learning Value is its strongest weighted advantage under the declared scoring framework.",
+  "recommended_validation_step": {
+    "name": "Validate Polish slider and agent path weakest assumption",
+    "description": "Run the smallest external validation loop that directly tests the favored scenario's weakest assumption.",
+    "why_this_next": "This next step reduces uncertainty around 'Small interaction polish and agent APIs will improve adoption before the pilot', which remains decision-critical."
+  },
+  "favored_uncertainty_range": {
+    "low": 5.1199,
+    "expected": 5.6659,
+    "high": 6.2119,
+    "label": "tight"
+  },
+  "favored_projected_signal_window": {
+    "low": 7.09,
+    "expected": 10.9,
+    "high": 14.72,
+    "unit": "days",
+    "label": "fast"
+  },
+  "scenario_scoreboard": [
+    {
+      "scenario_id": "scenario_polish_slider_and_agent_path",
+      "weighted_score": 5.6659,
+      "scenario_confidence": 0.4848,
+      "constrained_roles": [],
+      "primary_factors": [],
+      "primary_external_actors": [],
+      "ecosystem_volatility": 0.0,
+      "primary_actor_response_kinds": [],
+      "score_range_label": "tight"
+    },
+    {
+      "scenario_id": "scenario_start_calibration_pilot",
+      "weighted_score": 5.6593,
+      "scenario_confidence": 0.4848,
+      "constrained_roles": [],
+      "primary_factors": [],
+      "primary_external_actors": [],
+      "ecosystem_volatility": 0.0,
+      "primary_actor_response_kinds": [],
+      "score_range_label": "tight"
+    },
+    {
+      "scenario_id": "scenario_build_counterfactual_replay",
+      "weighted_score": 4.6205,
+      "scenario_confidence": 0.4848,
+      "constrained_roles": [],
+      "primary_factors": [],
+      "primary_external_actors": [],
+      "ecosystem_volatility": 0.0,
+      "primary_actor_response_kinds": [],
+      "score_range_label": "tight"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+[
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1783963178370_12f3ac",
+    "scenario_id": "scenario_calendar_reminder_plus_pilot_log_checklist",
+    "observed_at": null,
+    "outcome_status": "pending",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_1_calendar_reminder_plus_pilot_log_checklist",
+        "statement": "The miss is process discipline, not missing software features",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 5.6593,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 6.5/10 on this criterion.",
+        "Time to Signal looks strong because the scenario scores 6.4/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {},
+    "delta_notes": [
+      "Awaiting real-world observation."
+    ],
+    "confidence_adjustment_note": "No adjustment yet; reality has not been observed.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1783963178370_12f3ac.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783963178370_12f3ac.result.calibration.scenario_calendar_reminder_plus_pilot_log_checklist",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783963178370_12f3ac.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_calendar_reminder_plus_pilot_log_checklist"
+    }
+  },
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1783963178370_12f3ac",
+    "scenario_id": "scenario_cli_command_that_lists_overdue_calibration_records",
+    "observed_at": null,
+    "outcome_status": "pending",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_2_cli_command_that_lists_overdue_calibration_records",
+        "statement": "Operators forget because the system never surfaces overdue outcomes",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 4.9671,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 5.5/10 on this criterion.",
+        "Time to Signal looks strong because the scenario scores 5.5/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {},
+    "delta_notes": [
+      "Awaiting real-world observation."
+    ],
+    "confidence_adjustment_note": "No adjustment yet; reality has not been observed.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1783963178370_12f3ac.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783963178370_12f3ac.result.calibration.scenario_cli_command_that_lists_overdue_calibration_records",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783963178370_12f3ac.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_cli_command_that_lists_overdue_calibration_records"
+    }
+  },
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1783963178370_12f3ac",
+    "scenario_id": "scenario_require_outcome_stub_at_decision_time",
+    "observed_at": null,
+    "outcome_status": "pending",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_3_require_outcome_stub_at_decision_time",
+        "statement": "Pre-writing the observation plan at decision time makes later recording much more likely",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 4.9423,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 5.5/10 on this criterion.",
+        "Time to Signal looks strong because the scenario scores 5.5/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {},
+    "delta_notes": [
+      "Awaiting real-world observation."
+    ],
+    "confidence_adjustment_note": "No adjustment yet; reality has not been observed.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1783963178370_12f3ac.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783963178370_12f3ac.result.calibration.scenario_require_outcome_stub_at_decision_time",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783963178370_12f3ac.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_require_outcome_stub_at_decision_time"
+    }
+  }
+]

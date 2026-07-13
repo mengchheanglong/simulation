@@ -1,0 +1,212 @@
+{
+  "schema_version": "sim.v0.packet.1",
+  "simulation_id": "sim_ask_1783963380683_fabb88",
+  "decision_question": "For a solo operator with limited weekly focus time, which personal work commitment should get the next two-week block?",
+  "goal": {
+    "goal_id": "goal_sim_ask_1783963380683_fabb88",
+    "goal_statement": "For a solo operator with limited weekly focus time, which personal work commitment should get the next two-week block?",
+    "why_now": "Operator authored a bounded five-question decision packet.",
+    "constraints": [
+      "solo operator",
+      "max two focused sessions per weekday",
+      "must be a real personal/work decision not about Simulation Layer features"
+    ],
+    "success_criteria": [
+      "one chosen commitment has a concrete two-week output and is either shipped or clearly blocked by a named constraint"
+    ],
+    "time_horizon": "30d",
+    "adoption_target": null,
+    "goal_owner": null,
+    "source_ref": null
+  },
+  "kernel_snapshot": {
+    "snapshot_id": "ksnap_sim_ask_1783963380683_fabb88",
+    "captured_at": "2026-07-13T17:23:00.683833+00:00",
+    "copied_state_source": "five_question_builder",
+    "system_status_summary": "Operator-authored bounded decision packet.",
+    "org_state": {
+      "roles": [
+        "operator"
+      ],
+      "coordination_notes": [
+        "Operator review is the main approval bottleneck for this decision."
+      ]
+    },
+    "active_capabilities": [
+      "operator_review"
+    ],
+    "current_bottlenecks": [
+      "limited operator attention"
+    ],
+    "review_pressure": "medium",
+    "candidate_plan_refs": [
+      "candidate_plan:deep_work_on_one_client_project_deliverable",
+      "candidate_plan:job_skills_portfolio_update",
+      "candidate_plan:health_and_schedule_reset"
+    ],
+    "role_projections": [],
+    "environment_factors": [],
+    "external_actor_projections": [],
+    "external_actor_relationships": [],
+    "source_ref": null
+  },
+  "scenarios": [
+    {
+      "scenario_id": "scenario_deep_work_on_one_client_project_deliverable",
+      "name": "Deep work on one client/project deliverable",
+      "hypothesis": "One finished external deliverable creates more leverage than splitting attention across tools",
+      "plan_outline": [
+        "Test: Deep work on one client/project deliverable"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "a_1_deep_work_on_one_client_project_deliverable",
+          "statement": "One finished external deliverable creates more leverage than splitting attention across tools",
+          "type": "operational",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "time_horizon": "30d",
+      "resource_profile": {
+        "operator_load": "medium",
+        "cash_requirement": "medium",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [],
+      "environment_focus": [],
+      "source_candidate_ref": "scenario_deep_work_on_one_client_project_deliverable"
+    },
+    {
+      "scenario_id": "scenario_job_skills_portfolio_update",
+      "name": "Job/skills portfolio update",
+      "hypothesis": "Visible portfolio proof unlocks more options than finishing one more internal tool loop",
+      "plan_outline": [
+        "Test: Job/skills portfolio update"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "a_2_job_skills_portfolio_update",
+          "statement": "Visible portfolio proof unlocks more options than finishing one more internal tool loop",
+          "type": "operational",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "time_horizon": "30d",
+      "resource_profile": {
+        "operator_load": "medium",
+        "cash_requirement": "medium",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [],
+      "environment_focus": [],
+      "source_candidate_ref": "scenario_job_skills_portfolio_update"
+    },
+    {
+      "scenario_id": "scenario_health_and_schedule_reset",
+      "name": "Health and schedule reset",
+      "hypothesis": "Without a sustainable weekly schedule, both project and portfolio work will slip again",
+      "plan_outline": [
+        "Test: Health and schedule reset"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "a_3_health_and_schedule_reset",
+          "statement": "Without a sustainable weekly schedule, both project and portfolio work will slip again",
+          "type": "operational",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "time_horizon": "30d",
+      "resource_profile": {
+        "operator_load": "medium",
+        "cash_requirement": "medium",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [],
+      "environment_focus": [],
+      "source_candidate_ref": "scenario_health_and_schedule_reset"
+    }
+  ],
+  "scoring_framework": {
+    "framework_id": "lean_validation",
+    "criteria": [
+      {
+        "criterion_id": "progress",
+        "label": "Expected Progress",
+        "description": "Estimated movement toward the explicit goal.",
+        "weight": 0.15,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "time_to_signal",
+        "label": "Time to Signal",
+        "description": "How quickly the scenario produces meaningful evidence.",
+        "weight": 0.3,
+        "direction": "lower_is_better"
+      },
+      {
+        "criterion_id": "learning_value",
+        "label": "Learning Value",
+        "description": "How much uncertainty the scenario can reduce.",
+        "weight": 0.3,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "reversibility",
+        "label": "Reversibility",
+        "description": "Ease of changing course after early evidence arrives.",
+        "weight": 0.1,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "operator_load",
+        "label": "Operator Load",
+        "description": "Expected attention and review burden placed on the operator.",
+        "weight": 0.05,
+        "direction": "lower_is_better"
+      },
+      {
+        "criterion_id": "risk_exposure",
+        "label": "Risk Exposure",
+        "description": "Aggregate downside and fragility exposure.",
+        "weight": 0.1,
+        "direction": "lower_is_better"
+      }
+    ],
+    "aggregation_method": "weighted_sum",
+    "confidence_method": "assumption_weighted_confidence",
+    "score_scale": {
+      "min": 0.0,
+      "max": 10.0
+    }
+  },
+  "shared_assumptions": [],
+  "requested_by": "operator",
+  "run_metadata": {
+    "created_at": "2026-07-13T17:23:00.683857+00:00",
+    "purpose": "five_question_builder",
+    "notes": [],
+    "random_seed": null,
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783963380683_fabb88.run_metadata",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783963380683_fabb88",
+      "source_kind": "run_metadata",
+      "source_ref": "builders.simulate_decision"
+    }
+  },
+  "lineage": {
+    "lineage_id": "lineage.packet.sim_ask_1783963380683_fabb88",
+    "parent_lineage_id": null,
+    "source_kind": "simulation_packet",
+    "source_ref": "builders.simulate_decision"
+  }
+}

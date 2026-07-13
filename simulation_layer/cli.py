@@ -7,7 +7,12 @@ import json
 from pathlib import Path
 
 from .calibration.analysis import build_calibration_history_view, build_calibration_report
-from .calibration import build_pending_calibration_records, update_calibration_records
+from .calibration import (
+    build_counterfactual_replay_corpus,
+    build_pending_calibration_records,
+    update_calibration_records,
+)
+from .contracts import SimulationPacket, SimulationResultPacket
 from .scoring.engine import BranchComparisonEngine
 from .examples.fixtures import (
     build_minimal_example_simulation_packet,
@@ -153,6 +158,38 @@ def build_parser() -> argparse.ArgumentParser:
     decision_review.add_argument("--output", required=True, help="Path to write the decision change review JSON")
     decision_review.add_argument("--baseline-simulation-id", help="Optional simulation_id to use as comparison baseline")
     decision_review.add_argument("--policy-config", help="Optional decision review policy JSON file")
+
+    ask = subparsers.add_parser(
+        "ask",
+        help="Build and evaluate a SimulationPacket from a five-question input shape.",
+    )
+    ask.add_argument("decision_question", help="The decision question to evaluate.")
+    ask.add_argument(
+        "--candidates",
+        required=True,
+        nargs="+",
+        metavar="NAME:ASSUMPTION",
+        help="Two to five candidate paths. Each value has the form 'Name:core assumption'.",
+    )
+    ask.add_argument(
+        "--framework",
+        default="lean_validation",
+        help="Named scoring framework. Defaults to lean_validation.",
+    )
+    ask.add_argument("--output-dir", required=True, help="Directory for run artifacts.")
+    ask.add_argument("--time-horizon", default="30d", help="Time horizon, e.g. 30d, 90d.")
+    ask.add_argument(
+        "--success-criteria",
+        nargs="*",
+        default=None,
+        help="Optional success criteria, repeated.",
+    )
+    ask.add_argument(
+        "--constraints",
+        nargs="*",
+        default=None,
+        help="Optional hard constraints, repeated.",
+    )
     return parser
 
 
@@ -167,22 +204,25 @@ def cmd_write_example(output: str, include_external_actors: bool, mode: str) -> 
     return 0
 
 
-def cmd_run(
-    input_path: str,
-    output_dir: str,
+def _write_run_artifacts(
+    packet: SimulationPacket,
+    result: SimulationResultPacket,
+    output_dir: str | Path,
+    *,
     with_calibration: bool,
-    scoring_config_path: str | None,
-    enable_external_actors: bool,
-) -> int:
-    packet = load_simulation_packet(input_path)
-    config = load_scoring_config(scoring_config_path) if scoring_config_path else None
-    result = BranchComparisonEngine(
-        config=config,
-        enable_external_actor_preview=enable_external_actors,
-    ).evaluate(packet)
+) -> Path:
+    """Write all run artifacts to ``output_dir`` and return the resolved path.
+
+    Writes the same files in the same order as ``cmd_run``: source packet,
+    simulation result, operator brief (Markdown + JSON), agent decision contract, compact and
+    verbose result reports, decision summary, risk review, summary alias of the
+    compact report, optional pending calibration records, run lineage index,
+    and the Mission Control bundle.
+    """
 
     output_root = Path(output_dir)
     output_root.mkdir(parents=True, exist_ok=True)
+    write_json(output_root / "packet.json", packet.to_dict())
     write_json(output_root / "simulation_result.json", result.to_dict())
     compact_report = build_compact_result_report(result)
     verbose_report = build_verbose_result_report(result)
@@ -222,6 +262,24 @@ def cmd_run(
             run_lineage_index=run_lineage_index,
         ),
     )
+    return output_root
+
+
+def cmd_run(
+    input_path: str,
+    output_dir: str,
+    with_calibration: bool,
+    scoring_config_path: str | None,
+    enable_external_actors: bool,
+) -> int:
+    packet = load_simulation_packet(input_path)
+    config = load_scoring_config(scoring_config_path) if scoring_config_path else None
+    result = BranchComparisonEngine(
+        config=config,
+        enable_external_actor_preview=enable_external_actors,
+    ).evaluate(packet)
+
+    _write_run_artifacts(packet, result, output_dir, with_calibration=with_calibration)
     return 0
 
 
@@ -253,6 +311,20 @@ def cmd_update_calibration(records_path: str, observed_outcomes_path: str, outpu
     output_root = Path(output_dir)
     output_root.mkdir(parents=True, exist_ok=True)
     write_json(output_root / "updated_calibration_records.json", [record.to_dict() for record in updated_records])
+    packet_path = output_root / "packet.json"
+    result_path = output_root / "simulation_result.json"
+    if packet_path.exists() and result_path.exists():
+        packet = load_simulation_packet(packet_path)
+        result = load_simulation_result(result_path)
+        write_json(
+            output_root / "counterfactual_replay_corpus.json",
+            build_counterfactual_replay_corpus(
+                packet,
+                result,
+                updated_records,
+                observed_outcomes,
+            ),
+        )
     write_json(
         output_root / "calibration_summary.json",
         {
@@ -435,6 +507,53 @@ def cmd_review_decision_change(
     return 0
 
 
+def _parse_candidate_arg(value: str) -> tuple[str, str]:
+    """Parse a single ``--candidates`` value of the form ``"Name:assumption"``.
+
+    Splits on the first ``:`` and strips both halves. Raises
+    :class:`argparse.ArgumentTypeError` (which argparse surfaces as a non-zero
+    exit) when the value lacks a ``:`` separator or either half is empty
+    after stripping.
+    """
+
+    if ":" not in value:
+        raise argparse.ArgumentTypeError(
+            f"Each --candidates value must be 'Name:assumption' (got: {value!r})."
+        )
+    raw_name, raw_assumption = value.split(":", 1)
+    name = raw_name.strip()
+    assumption = raw_assumption.strip()
+    if not name or not assumption:
+        raise argparse.ArgumentTypeError(
+            f"Each --candidates value must be 'Name:assumption' (got: {value!r})."
+        )
+    return name, assumption
+
+
+def cmd_ask(
+    decision_question: str,
+    candidates: list[str],
+    framework: str,
+    output_dir: str,
+    time_horizon: str,
+    success_criteria: list[str] | None,
+    constraints: list[str] | None,
+) -> int:
+    from .examples.builders import simulate_decision
+
+    parsed = [_parse_candidate_arg(item) for item in candidates]
+    fqr = simulate_decision(
+        decision_question=decision_question,
+        time_horizon=time_horizon,
+        candidates=parsed,
+        success_criteria=success_criteria,
+        constraints=constraints,
+        framework=framework,
+    )
+    fqr.to_run_dir(output_dir)
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
@@ -489,6 +608,16 @@ def main(argv: list[str] | None = None) -> int:
             args.with_calibration,
             args.scoring_config,
             args.enable_external_actors,
+        )
+    if args.command == "ask":
+        return cmd_ask(
+            args.decision_question,
+            args.candidates,
+            args.framework,
+            args.output_dir,
+            args.time_horizon,
+            args.success_criteria,
+            args.constraints,
         )
     parser.error(f"Unknown command: {args.command}")
     return 2

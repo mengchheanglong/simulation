@@ -1,0 +1,131 @@
+[
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1783963178432_e0d4aa",
+    "scenario_id": "scenario_use_one_external_project_domain_only",
+    "observed_at": null,
+    "outcome_status": "pending",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_3_use_one_external_project_domain_only",
+        "statement": "A single non-meta domain avoids self-referential bias and tests transfer",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 4.7122,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 5.5/10 on this criterion.",
+        "Time to Signal looks strong because the scenario scores 5.5/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {},
+    "delta_notes": [
+      "Awaiting real-world observation."
+    ],
+    "confidence_adjustment_note": "No adjustment yet; reality has not been observed.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1783963178432_e0d4aa.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783963178432_e0d4aa.result.calibration.scenario_use_one_external_project_domain_only",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783963178432_e0d4aa.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_use_one_external_project_domain_only"
+    }
+  },
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1783963178432_e0d4aa",
+    "scenario_id": "scenario_stay_on_simulation_layer_adoption_roadmap",
+    "observed_at": null,
+    "outcome_status": "pending",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_1_stay_on_simulation_layer_adoption_roadmap",
+        "statement": "Same-domain decisions make calibration patterns comparable and improve the product itself",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 4.5451,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 5.5/10 on this criterion.",
+        "Expected Progress looks strong because the scenario scores 4.7/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {},
+    "delta_notes": [
+      "Awaiting real-world observation."
+    ],
+    "confidence_adjustment_note": "No adjustment yet; reality has not been observed.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1783963178432_e0d4aa.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783963178432_e0d4aa.result.calibration.scenario_stay_on_simulation_layer_adoption_roadmap",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783963178432_e0d4aa.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_stay_on_simulation_layer_adoption_roadmap"
+    }
+  },
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1783963178432_e0d4aa",
+    "scenario_id": "scenario_mix_in_personal_operator_work_decisions",
+    "observed_at": null,
+    "outcome_status": "pending",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_2_mix_in_personal_operator_work_decisions",
+        "statement": "Broader real-life decisions prove general usefulness faster than product-only decisions",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 4.4519,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 5.5/10 on this criterion.",
+        "Expected Progress looks strong because the scenario scores 4.7/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {},
+    "delta_notes": [
+      "Awaiting real-world observation."
+    ],
+    "confidence_adjustment_note": "No adjustment yet; reality has not been observed.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1783963178432_e0d4aa.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783963178432_e0d4aa.result.calibration.scenario_mix_in_personal_operator_work_decisions",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783963178432_e0d4aa.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_mix_in_personal_operator_work_decisions"
+    }
+  }
+]

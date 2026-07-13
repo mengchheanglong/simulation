@@ -1,0 +1,29 @@
+{
+  "schema_version": "sim.v0.counterfactual_replay_corpus.1",
+  "generated_at": "2026-07-13T17:13:07.131029+00:00",
+  "corpus_summary": {
+    "case_count": 1,
+    "favored_path_change_count": 1,
+    "actor_enabled_case_count": 0
+  },
+  "replay_cases": [
+    {
+      "case_id": "replay_observed_outcomes_sim_ask_1779723225481_02cef6",
+      "baseline_simulation_id": "sim_ask_1779723225481_02cef6",
+      "latest_simulation_id": "sim_ask_1779723225481_02cef6.observed",
+      "baseline_favored_scenario_id": "scenario_polish_slider_and_agent_path",
+      "latest_favored_scenario_id": "scenario_start_calibration_pilot",
+      "favored_path_changed": true,
+      "confidence_delta": 0.2352,
+      "changed_sections": [
+        "calibration",
+        "favored_path",
+        "confidence",
+        "risk",
+        "assumptions",
+        "recommendation"
+      ],
+      "learning_priority": "Review favored-path sensitivity to observed outcome evidence."
+    }
+  ]
+}

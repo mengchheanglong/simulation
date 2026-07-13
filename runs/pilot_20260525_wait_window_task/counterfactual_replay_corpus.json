@@ -1,0 +1,28 @@
+{
+  "schema_version": "sim.v0.counterfactual_replay_corpus.1",
+  "generated_at": "2026-07-13T17:13:07.797871+00:00",
+  "corpus_summary": {
+    "case_count": 1,
+    "favored_path_change_count": 0,
+    "actor_enabled_case_count": 0
+  },
+  "replay_cases": [
+    {
+      "case_id": "replay_observed_outcomes_sim_ask_1779723656535_4d9978",
+      "baseline_simulation_id": "sim_ask_1779723656535_4d9978",
+      "latest_simulation_id": "sim_ask_1779723656535_4d9978.observed",
+      "baseline_favored_scenario_id": "scenario_counterfactual_replay_scaffolding",
+      "latest_favored_scenario_id": "scenario_counterfactual_replay_scaffolding",
+      "favored_path_changed": false,
+      "confidence_delta": 0.3152,
+      "changed_sections": [
+        "calibration",
+        "confidence",
+        "risk",
+        "assumptions",
+        "recommendation"
+      ],
+      "learning_priority": "Review invalidated scenario assumptions before reusing similar decisions."
+    }
+  ]
+}

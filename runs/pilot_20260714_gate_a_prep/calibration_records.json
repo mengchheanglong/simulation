@@ -1,0 +1,131 @@
+[
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1783963380570_4e40d3",
+    "scenario_id": "scenario_give_only_readme_five_minute_path",
+    "observed_at": null,
+    "outcome_status": "pending",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_1_give_only_readme_five_minute_path",
+        "statement": "The README alone is enough for a cold user to produce a brief in under five minutes",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 4.9423,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 5.5/10 on this criterion.",
+        "Time to Signal looks strong because the scenario scores 5.5/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {},
+    "delta_notes": [
+      "Awaiting real-world observation."
+    ],
+    "confidence_adjustment_note": "No adjustment yet; reality has not been observed.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1783963380570_4e40d3.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783963380570_4e40d3.result.calibration.scenario_give_only_readme_five_minute_path",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783963380570_4e40d3.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_give_only_readme_five_minute_path"
+    }
+  },
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1783963380570_4e40d3",
+    "scenario_id": "scenario_give_readme_plus_one_filled_example_packet",
+    "observed_at": null,
+    "outcome_status": "pending",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_2_give_readme_plus_one_filled_example_packet",
+        "statement": "A worked example removes blank-page stall without coaching the user",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 4.9423,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 5.5/10 on this criterion.",
+        "Time to Signal looks strong because the scenario scores 5.5/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {},
+    "delta_notes": [
+      "Awaiting real-world observation."
+    ],
+    "confidence_adjustment_note": "No adjustment yet; reality has not been observed.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1783963380570_4e40d3.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783963380570_4e40d3.result.calibration.scenario_give_readme_plus_one_filled_example_packet",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783963380570_4e40d3.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_give_readme_plus_one_filled_example_packet"
+    }
+  },
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1783963380570_4e40d3",
+    "scenario_id": "scenario_live_walkthrough_with_operator_present",
+    "observed_at": null,
+    "outcome_status": "pending",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_3_live_walkthrough_with_operator_present",
+        "statement": "Unassisted Gate A will fail; guided success is still useful learning",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 4.9423,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 5.5/10 on this criterion.",
+        "Time to Signal looks strong because the scenario scores 5.5/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {},
+    "delta_notes": [
+      "Awaiting real-world observation."
+    ],
+    "confidence_adjustment_note": "No adjustment yet; reality has not been observed.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1783963380570_4e40d3.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783963380570_4e40d3.result.calibration.scenario_live_walkthrough_with_operator_present",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783963380570_4e40d3.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_live_walkthrough_with_operator_present"
+    }
+  }
+]

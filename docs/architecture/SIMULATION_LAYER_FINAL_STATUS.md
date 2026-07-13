@@ -4,7 +4,7 @@
 
 Simulation Layer is finished in its intended bounded product form.
 
-This repo now provides a copied-state shadow-decision system that can:
+This repo now provides a copied-state decision review system that can:
 
 - compare bounded candidate paths
 - model role and environment pressure
@@ -80,7 +80,7 @@ These are not blockers for project completion:
 - queue or orchestration ownership
 - recursive/open-ended many-agent world simulation
 - generic assistant UX
-- Mission Control frontend implementation
+- Mission Control UI implementation
 
 ## Finish Definition
 

@@ -2,6 +2,9 @@
 
 from importlib import import_module
 
+from .builders import FiveQuestionResult, simulate_decision
+from .frameworks import get_framework, get_framework_names
+
 __all__ = [
     "build_example_alternative_calibration_report",
     "build_example_alternative_mission_control_bundle",
@@ -28,6 +31,10 @@ __all__ = [
     "build_example_run_lineage_index",
     "build_example_simulation_packet",
     "build_example_simulation_result",
+    "FiveQuestionResult",
+    "get_framework",
+    "get_framework_names",
+    "simulate_decision",
     "write_default_decision_review_policy_artifact",
     "write_default_scoring_config_artifact",
     "write_golden_fixture_artifacts",

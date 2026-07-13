@@ -1,0 +1,131 @@
+[
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1783963177927_0586b8",
+    "scenario_id": "scenario_add_packet_templates_for_recurring_decision_classes",
+    "observed_at": null,
+    "outcome_status": "pending",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_2_add_packet_templates_for_recurring_decision_classes",
+        "statement": "Most pilot decisions reuse the same shapes and templates will cut authoring time under 10 minutes",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 5.6593,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 6.5/10 on this criterion.",
+        "Time to Signal looks strong because the scenario scores 6.4/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {},
+    "delta_notes": [
+      "Awaiting real-world observation."
+    ],
+    "confidence_adjustment_note": "No adjustment yet; reality has not been observed.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1783963177927_0586b8.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783963177927_0586b8.result.calibration.scenario_add_packet_templates_for_recurring_decision_classes",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783963177927_0586b8.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_add_packet_templates_for_recurring_decision_classes"
+    }
+  },
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1783963177927_0586b8",
+    "scenario_id": "scenario_add_interactive_prompt_wizard_in_cli",
+    "observed_at": null,
+    "outcome_status": "pending",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_3_add_interactive_prompt_wizard_in_cli",
+        "statement": "Guided prompts will unblock operators who stall on blank-page packet authoring",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 4.9423,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 5.5/10 on this criterion.",
+        "Time to Signal looks strong because the scenario scores 5.5/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {},
+    "delta_notes": [
+      "Awaiting real-world observation."
+    ],
+    "confidence_adjustment_note": "No adjustment yet; reality has not been observed.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1783963177927_0586b8.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783963177927_0586b8.result.calibration.scenario_add_interactive_prompt_wizard_in_cli",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783963177927_0586b8.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_add_interactive_prompt_wizard_in_cli"
+    }
+  },
+  {
+    "schema_version": "sim.v0.calibration.1",
+    "simulation_id": "sim_ask_1783963177927_0586b8",
+    "scenario_id": "scenario_keep_ask_cli_only",
+    "observed_at": null,
+    "outcome_status": "pending",
+    "recorded_assumptions": [
+      {
+        "assumption_id": "a_1_keep_ask_cli_only",
+        "statement": "CLI friction is already low enough; practice and templates will beat more tooling",
+        "type": "operational",
+        "confidence": 0.5,
+        "sensitivity": "medium",
+        "source_ref": null,
+        "source_type": null
+      }
+    ],
+    "predicted_outcome_summary": {
+      "weighted_score": 4.6452,
+      "scenario_confidence": 0.4848,
+      "upside": [
+        "Learning Value looks strong because the scenario scores 5.5/10 on this criterion.",
+        "Reversibility looks strong because the scenario scores 5.0/10 on this criterion."
+      ],
+      "downside": [
+        "Operator Load is exposed because the scenario scores only 2.6/10 on this criterion.",
+        "Risk Exposure is exposed because the scenario scores only 3.2/10 on this criterion."
+      ],
+      "actor_response_predictions": []
+    },
+    "actual_outcome_summary": {},
+    "delta_notes": [
+      "Awaiting real-world observation."
+    ],
+    "confidence_adjustment_note": "No adjustment yet; reality has not been observed.",
+    "source_result_lineage_id": "lineage.packet.sim_ask_1783963177927_0586b8.result",
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783963177927_0586b8.result.calibration.scenario_keep_ask_cli_only",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783963177927_0586b8.result",
+      "source_kind": "calibration_record",
+      "source_ref": "scenario_keep_ask_cli_only"
+    }
+  }
+]

@@ -1,0 +1,214 @@
+{
+  "schema_version": "sim.v0.packet.1",
+  "simulation_id": "sim_ask_1779723225481_02cef6",
+  "decision_question": "Which next step should we take after shipping live sensitivity sliders?",
+  "goal": {
+    "goal_id": "goal_sim_ask_1779723225481_02cef6",
+    "goal_statement": "Which next step should we take after shipping live sensitivity sliders?",
+    "why_now": "Operator authored a bounded five-question decision packet.",
+    "constraints": [
+      "copied-state only",
+      "no live execution",
+      "do not expand simulation depth before pilot evidence"
+    ],
+    "success_criteria": [
+      "first real decision logged with a 30-day follow-up",
+      "operator can name which assumptions are load-bearing",
+      "next bottleneck becomes clearer from real use"
+    ],
+    "time_horizon": "30d",
+    "adoption_target": null,
+    "goal_owner": null,
+    "source_ref": null
+  },
+  "kernel_snapshot": {
+    "snapshot_id": "ksnap_sim_ask_1779723225481_02cef6",
+    "captured_at": "2026-05-25T15:33:45.481916+00:00",
+    "copied_state_source": "five_question_builder",
+    "system_status_summary": "Operator-authored bounded decision packet.",
+    "org_state": {
+      "roles": [
+        "operator"
+      ],
+      "coordination_notes": [
+        "Operator review is the main approval bottleneck for this decision."
+      ]
+    },
+    "active_capabilities": [
+      "operator_review"
+    ],
+    "current_bottlenecks": [
+      "limited operator attention"
+    ],
+    "review_pressure": "medium",
+    "candidate_plan_refs": [
+      "candidate_plan:start_calibration_pilot",
+      "candidate_plan:build_counterfactual_replay",
+      "candidate_plan:polish_slider_and_agent_path"
+    ],
+    "role_projections": [],
+    "environment_factors": [],
+    "external_actor_projections": [],
+    "external_actor_relationships": [],
+    "source_ref": null
+  },
+  "scenarios": [
+    {
+      "scenario_id": "scenario_start_calibration_pilot",
+      "name": "Start calibration pilot",
+      "hypothesis": "Real pilot evidence will reveal the next bottleneck better than additional speculative engineering",
+      "plan_outline": [
+        "Test: Start calibration pilot"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "a_1_start_calibration_pilot",
+          "statement": "Real pilot evidence will reveal the next bottleneck better than additional speculative engineering",
+          "type": "operational",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "time_horizon": "30d",
+      "resource_profile": {
+        "operator_load": "medium",
+        "cash_requirement": "medium",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [],
+      "environment_focus": [],
+      "source_candidate_ref": "scenario_start_calibration_pilot"
+    },
+    {
+      "scenario_id": "scenario_build_counterfactual_replay",
+      "name": "Build counterfactual replay",
+      "hypothesis": "Counterfactual replay will strengthen credibility once observed outcomes exist",
+      "plan_outline": [
+        "Test: Build counterfactual replay"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "a_2_build_counterfactual_replay",
+          "statement": "Counterfactual replay will strengthen credibility once observed outcomes exist",
+          "type": "operational",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "time_horizon": "30d",
+      "resource_profile": {
+        "operator_load": "medium",
+        "cash_requirement": "medium",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [],
+      "environment_focus": [],
+      "source_candidate_ref": "scenario_build_counterfactual_replay"
+    },
+    {
+      "scenario_id": "scenario_polish_slider_and_agent_path",
+      "name": "Polish slider and agent path",
+      "hypothesis": "Small interaction polish and agent APIs will improve adoption before the pilot",
+      "plan_outline": [
+        "Test: Polish slider and agent path"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "a_3_polish_slider_and_agent_path",
+          "statement": "Small interaction polish and agent APIs will improve adoption before the pilot",
+          "type": "operational",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "time_horizon": "30d",
+      "resource_profile": {
+        "operator_load": "medium",
+        "cash_requirement": "medium",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [],
+      "environment_focus": [],
+      "source_candidate_ref": "scenario_polish_slider_and_agent_path"
+    }
+  ],
+  "scoring_framework": {
+    "framework_id": "lean_validation",
+    "criteria": [
+      {
+        "criterion_id": "progress",
+        "label": "Expected Progress",
+        "description": "Estimated movement toward the explicit goal.",
+        "weight": 0.15,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "time_to_signal",
+        "label": "Time to Signal",
+        "description": "How quickly the scenario produces meaningful evidence.",
+        "weight": 0.3,
+        "direction": "lower_is_better"
+      },
+      {
+        "criterion_id": "learning_value",
+        "label": "Learning Value",
+        "description": "How much uncertainty the scenario can reduce.",
+        "weight": 0.3,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "reversibility",
+        "label": "Reversibility",
+        "description": "Ease of changing course after early evidence arrives.",
+        "weight": 0.1,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "operator_load",
+        "label": "Operator Load",
+        "description": "Expected attention and review burden placed on the operator.",
+        "weight": 0.05,
+        "direction": "lower_is_better"
+      },
+      {
+        "criterion_id": "risk_exposure",
+        "label": "Risk Exposure",
+        "description": "Aggregate downside and fragility exposure.",
+        "weight": 0.1,
+        "direction": "lower_is_better"
+      }
+    ],
+    "aggregation_method": "weighted_sum",
+    "confidence_method": "assumption_weighted_confidence",
+    "score_scale": {
+      "min": 0.0,
+      "max": 10.0
+    }
+  },
+  "shared_assumptions": [],
+  "requested_by": "operator",
+  "run_metadata": {
+    "created_at": "2026-05-25T15:33:45.481945+00:00",
+    "purpose": "five_question_builder",
+    "notes": [],
+    "random_seed": null,
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1779723225481_02cef6.run_metadata",
+      "parent_lineage_id": "lineage.packet.sim_ask_1779723225481_02cef6",
+      "source_kind": "run_metadata",
+      "source_ref": "builders.simulate_decision"
+    }
+  },
+  "lineage": {
+    "lineage_id": "lineage.packet.sim_ask_1779723225481_02cef6",
+    "parent_lineage_id": null,
+    "source_kind": "simulation_packet",
+    "source_ref": "builders.simulate_decision"
+  }
+}

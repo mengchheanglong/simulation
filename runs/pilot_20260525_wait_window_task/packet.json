@@ -1,0 +1,214 @@
+{
+  "schema_version": "sim.v0.packet.1",
+  "simulation_id": "sim_ask_1779723656535_4d9978",
+  "decision_question": "Which wait-window task should we ship before the first pilot outcome lands?",
+  "goal": {
+    "goal_id": "goal_sim_ask_1779723656535_4d9978",
+    "goal_statement": "Which wait-window task should we ship before the first pilot outcome lands?",
+    "why_now": "Operator authored a bounded five-question decision packet.",
+    "constraints": [
+      "copied-state only",
+      "do not mutate live systems",
+      "prefer pilot support over new modeling complexity"
+    ],
+    "success_criteria": [
+      "one bounded task ships without widening autonomy",
+      "pilot usefulness improves before the first outcome check",
+      "no new simulation depth is added"
+    ],
+    "time_horizon": "7d",
+    "adoption_target": null,
+    "goal_owner": null,
+    "source_ref": null
+  },
+  "kernel_snapshot": {
+    "snapshot_id": "ksnap_sim_ask_1779723656535_4d9978",
+    "captured_at": "2026-05-25T15:40:56.535504+00:00",
+    "copied_state_source": "five_question_builder",
+    "system_status_summary": "Operator-authored bounded decision packet.",
+    "org_state": {
+      "roles": [
+        "operator"
+      ],
+      "coordination_notes": [
+        "Operator review is the main approval bottleneck for this decision."
+      ]
+    },
+    "active_capabilities": [
+      "operator_review"
+    ],
+    "current_bottlenecks": [
+      "limited operator attention"
+    ],
+    "review_pressure": "medium",
+    "candidate_plan_refs": [
+      "candidate_plan:counterfactual_replay_scaffolding",
+      "candidate_plan:sensitivity_findings_persistence",
+      "candidate_plan:gate_a_first_time_user_test"
+    ],
+    "role_projections": [],
+    "environment_factors": [],
+    "external_actor_projections": [],
+    "external_actor_relationships": [],
+    "source_ref": null
+  },
+  "scenarios": [
+    {
+      "scenario_id": "scenario_counterfactual_replay_scaffolding",
+      "name": "Counterfactual replay scaffolding",
+      "hypothesis": "Having replay ready before the first outcome will make the calibration review sharper and prevent manual hindsight analysis",
+      "plan_outline": [
+        "Test: Counterfactual replay scaffolding"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "a_1_counterfactual_replay_scaffolding",
+          "statement": "Having replay ready before the first outcome will make the calibration review sharper and prevent manual hindsight analysis",
+          "type": "operational",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "time_horizon": "7d",
+      "resource_profile": {
+        "operator_load": "medium",
+        "cash_requirement": "medium",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [],
+      "environment_focus": [],
+      "source_candidate_ref": "scenario_counterfactual_replay_scaffolding"
+    },
+    {
+      "scenario_id": "scenario_sensitivity_findings_persistence",
+      "name": "Sensitivity findings persistence",
+      "hypothesis": "Saving slider discoveries will preserve operator learning that currently disappears after exploration",
+      "plan_outline": [
+        "Test: Sensitivity findings persistence"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "a_2_sensitivity_findings_persistence",
+          "statement": "Saving slider discoveries will preserve operator learning that currently disappears after exploration",
+          "type": "operational",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "time_horizon": "7d",
+      "resource_profile": {
+        "operator_load": "medium",
+        "cash_requirement": "medium",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [],
+      "environment_focus": [],
+      "source_candidate_ref": "scenario_sensitivity_findings_persistence"
+    },
+    {
+      "scenario_id": "scenario_gate_a_first_time_user_test",
+      "name": "Gate A first-time user test",
+      "hypothesis": "A real first-time user test will expose onboarding friction before more engineering",
+      "plan_outline": [
+        "Test: Gate A first-time user test"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "a_3_gate_a_first_time_user_test",
+          "statement": "A real first-time user test will expose onboarding friction before more engineering",
+          "type": "operational",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "time_horizon": "7d",
+      "resource_profile": {
+        "operator_load": "medium",
+        "cash_requirement": "medium",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [],
+      "environment_focus": [],
+      "source_candidate_ref": "scenario_gate_a_first_time_user_test"
+    }
+  ],
+  "scoring_framework": {
+    "framework_id": "lean_validation",
+    "criteria": [
+      {
+        "criterion_id": "progress",
+        "label": "Expected Progress",
+        "description": "Estimated movement toward the explicit goal.",
+        "weight": 0.15,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "time_to_signal",
+        "label": "Time to Signal",
+        "description": "How quickly the scenario produces meaningful evidence.",
+        "weight": 0.3,
+        "direction": "lower_is_better"
+      },
+      {
+        "criterion_id": "learning_value",
+        "label": "Learning Value",
+        "description": "How much uncertainty the scenario can reduce.",
+        "weight": 0.3,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "reversibility",
+        "label": "Reversibility",
+        "description": "Ease of changing course after early evidence arrives.",
+        "weight": 0.1,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "operator_load",
+        "label": "Operator Load",
+        "description": "Expected attention and review burden placed on the operator.",
+        "weight": 0.05,
+        "direction": "lower_is_better"
+      },
+      {
+        "criterion_id": "risk_exposure",
+        "label": "Risk Exposure",
+        "description": "Aggregate downside and fragility exposure.",
+        "weight": 0.1,
+        "direction": "lower_is_better"
+      }
+    ],
+    "aggregation_method": "weighted_sum",
+    "confidence_method": "assumption_weighted_confidence",
+    "score_scale": {
+      "min": 0.0,
+      "max": 10.0
+    }
+  },
+  "shared_assumptions": [],
+  "requested_by": "operator",
+  "run_metadata": {
+    "created_at": "2026-05-25T15:40:56.535535+00:00",
+    "purpose": "five_question_builder",
+    "notes": [],
+    "random_seed": null,
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1779723656535_4d9978.run_metadata",
+      "parent_lineage_id": "lineage.packet.sim_ask_1779723656535_4d9978",
+      "source_kind": "run_metadata",
+      "source_ref": "builders.simulate_decision"
+    }
+  },
+  "lineage": {
+    "lineage_id": "lineage.packet.sim_ask_1779723656535_4d9978",
+    "parent_lineage_id": null,
+    "source_kind": "simulation_packet",
+    "source_ref": "builders.simulate_decision"
+  }
+}

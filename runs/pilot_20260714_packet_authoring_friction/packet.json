@@ -1,0 +1,212 @@
+{
+  "schema_version": "sim.v0.packet.1",
+  "simulation_id": "sim_ask_1783963177927_0586b8",
+  "decision_question": "How should we reduce packet authoring friction for the next five pilot decisions?",
+  "goal": {
+    "goal_id": "goal_sim_ask_1783963177927_0586b8",
+    "goal_statement": "How should we reduce packet authoring friction for the next five pilot decisions?",
+    "why_now": "Operator authored a bounded five-question decision packet.",
+    "constraints": [
+      "no UI rebuild",
+      "no new simulation depth",
+      "CLI/Python remains primary"
+    ],
+    "success_criteria": [
+      "median authoring time under 10 minutes for the next three decisions"
+    ],
+    "time_horizon": "30d",
+    "adoption_target": null,
+    "goal_owner": null,
+    "source_ref": null
+  },
+  "kernel_snapshot": {
+    "snapshot_id": "ksnap_sim_ask_1783963177927_0586b8",
+    "captured_at": "2026-07-13T17:19:37.932472+00:00",
+    "copied_state_source": "five_question_builder",
+    "system_status_summary": "Operator-authored bounded decision packet.",
+    "org_state": {
+      "roles": [
+        "operator"
+      ],
+      "coordination_notes": [
+        "Operator review is the main approval bottleneck for this decision."
+      ]
+    },
+    "active_capabilities": [
+      "operator_review"
+    ],
+    "current_bottlenecks": [
+      "limited operator attention"
+    ],
+    "review_pressure": "medium",
+    "candidate_plan_refs": [
+      "candidate_plan:keep_ask_cli_only",
+      "candidate_plan:add_packet_templates_for_recurring_decision_classes",
+      "candidate_plan:add_interactive_prompt_wizard_in_cli"
+    ],
+    "role_projections": [],
+    "environment_factors": [],
+    "external_actor_projections": [],
+    "external_actor_relationships": [],
+    "source_ref": null
+  },
+  "scenarios": [
+    {
+      "scenario_id": "scenario_keep_ask_cli_only",
+      "name": "Keep ask CLI only",
+      "hypothesis": "CLI friction is already low enough; practice and templates will beat more tooling",
+      "plan_outline": [
+        "Test: Keep ask CLI only"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "a_1_keep_ask_cli_only",
+          "statement": "CLI friction is already low enough; practice and templates will beat more tooling",
+          "type": "operational",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "time_horizon": "30d",
+      "resource_profile": {
+        "operator_load": "medium",
+        "cash_requirement": "medium",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [],
+      "environment_focus": [],
+      "source_candidate_ref": "scenario_keep_ask_cli_only"
+    },
+    {
+      "scenario_id": "scenario_add_packet_templates_for_recurring_decision_classes",
+      "name": "Add packet templates for recurring decision classes",
+      "hypothesis": "Most pilot decisions reuse the same shapes and templates will cut authoring time under 10 minutes",
+      "plan_outline": [
+        "Test: Add packet templates for recurring decision classes"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "a_2_add_packet_templates_for_recurring_decision_classes",
+          "statement": "Most pilot decisions reuse the same shapes and templates will cut authoring time under 10 minutes",
+          "type": "operational",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "time_horizon": "30d",
+      "resource_profile": {
+        "operator_load": "medium",
+        "cash_requirement": "medium",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [],
+      "environment_focus": [],
+      "source_candidate_ref": "scenario_add_packet_templates_for_recurring_decision_classes"
+    },
+    {
+      "scenario_id": "scenario_add_interactive_prompt_wizard_in_cli",
+      "name": "Add interactive prompt wizard in CLI",
+      "hypothesis": "Guided prompts will unblock operators who stall on blank-page packet authoring",
+      "plan_outline": [
+        "Test: Add interactive prompt wizard in CLI"
+      ],
+      "assumptions": [
+        {
+          "assumption_id": "a_3_add_interactive_prompt_wizard_in_cli",
+          "statement": "Guided prompts will unblock operators who stall on blank-page packet authoring",
+          "type": "operational",
+          "confidence": 0.5,
+          "sensitivity": "medium",
+          "source_ref": null,
+          "source_type": null
+        }
+      ],
+      "time_horizon": "30d",
+      "resource_profile": {
+        "operator_load": "medium",
+        "cash_requirement": "medium",
+        "coordination_complexity": "medium"
+      },
+      "role_focus": [],
+      "environment_focus": [],
+      "source_candidate_ref": "scenario_add_interactive_prompt_wizard_in_cli"
+    }
+  ],
+  "scoring_framework": {
+    "framework_id": "lean_validation",
+    "criteria": [
+      {
+        "criterion_id": "progress",
+        "label": "Expected Progress",
+        "description": "Estimated movement toward the explicit goal.",
+        "weight": 0.15,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "time_to_signal",
+        "label": "Time to Signal",
+        "description": "How quickly the scenario produces meaningful evidence.",
+        "weight": 0.3,
+        "direction": "lower_is_better"
+      },
+      {
+        "criterion_id": "learning_value",
+        "label": "Learning Value",
+        "description": "How much uncertainty the scenario can reduce.",
+        "weight": 0.3,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "reversibility",
+        "label": "Reversibility",
+        "description": "Ease of changing course after early evidence arrives.",
+        "weight": 0.1,
+        "direction": "higher_is_better"
+      },
+      {
+        "criterion_id": "operator_load",
+        "label": "Operator Load",
+        "description": "Expected attention and review burden placed on the operator.",
+        "weight": 0.05,
+        "direction": "lower_is_better"
+      },
+      {
+        "criterion_id": "risk_exposure",
+        "label": "Risk Exposure",
+        "description": "Aggregate downside and fragility exposure.",
+        "weight": 0.1,
+        "direction": "lower_is_better"
+      }
+    ],
+    "aggregation_method": "weighted_sum",
+    "confidence_method": "assumption_weighted_confidence",
+    "score_scale": {
+      "min": 0.0,
+      "max": 10.0
+    }
+  },
+  "shared_assumptions": [],
+  "requested_by": "operator",
+  "run_metadata": {
+    "created_at": "2026-07-13T17:19:37.932562+00:00",
+    "purpose": "five_question_builder",
+    "notes": [],
+    "random_seed": null,
+    "lineage": {
+      "lineage_id": "lineage.packet.sim_ask_1783963177927_0586b8.run_metadata",
+      "parent_lineage_id": "lineage.packet.sim_ask_1783963177927_0586b8",
+      "source_kind": "run_metadata",
+      "source_ref": "builders.simulate_decision"
+    }
+  },
+  "lineage": {
+    "lineage_id": "lineage.packet.sim_ask_1783963177927_0586b8",
+    "parent_lineage_id": null,
+    "source_kind": "simulation_packet",
+    "source_ref": "builders.simulate_decision"
+  }
+}

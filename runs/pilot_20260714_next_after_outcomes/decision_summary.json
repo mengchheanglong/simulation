@@ -1,0 +1,90 @@
+{
+  "schema_version": "sim.v0.mission_control.decision_summary.1",
+  "simulation_id": "sim_ask_1783962817254_8568d5",
+  "evaluated_at": "2026-07-13T17:13:37.261059+00:00",
+  "lineage": {
+    "source_packet_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5",
+    "result_lineage_id": "lineage.packet.sim_ask_1783962817254_8568d5.result"
+  },
+  "favored_scenario_id": "scenario_author_three_more_pilot_decisions_this_week",
+  "ranking": [
+    "scenario_author_three_more_pilot_decisions_this_week",
+    "scenario_run_gate_a_first_time_user_test",
+    "scenario_persist_sensitivity_findings_by_default"
+  ],
+  "decision_summary": {
+    "recommended_path": "scenario_author_three_more_pilot_decisions_this_week",
+    "main_reason": "scenario_author_three_more_pilot_decisions_this_week leads because Learning Value is its strongest weighted advantage under the declared scoring framework.",
+    "overall_confidence": 0.4848,
+    "confidence_label": "low"
+  },
+  "decision_anchors": {
+    "strongest_criterion": {
+      "criterion_id": "learning_value",
+      "criterion_label": "Learning Value",
+      "weighted_value": 1.95,
+      "rationale": "Learning value increases when the scenario is rich in interview, experiment, and validation moves."
+    },
+    "watch_criterion": {
+      "criterion_id": "operator_load",
+      "criterion_label": "Operator Load",
+      "value": 2.65,
+      "rationale": "Operator-load score is the inverse of expected attention and coordination burden."
+    }
+  },
+  "role_interaction": {
+    "primary_roles": [
+      "tester"
+    ],
+    "constrained_roles": [],
+    "coordination_cost": 1.4,
+    "throughput_pressure": 2.5,
+    "review_bottleneck": "No dominant review bottleneck is projected from the copied org-state slice."
+  },
+  "environment_assessment": {
+    "primary_factors": [],
+    "external_pressure_score": 3.5,
+    "delay_risk_score": 2.5,
+    "market_signal_clarity": 5.0,
+    "uncertainty_penalty": 0.35
+  },
+  "external_actor_assessment": null,
+  "weighted_score_range": {
+    "low": 5.1133,
+    "expected": 5.6593,
+    "high": 6.2053,
+    "label": "tight"
+  },
+  "projected_signal_window": {
+    "low": 7.09,
+    "expected": 10.9,
+    "high": 14.72,
+    "unit": "days",
+    "label": "fast"
+  },
+  "phase_adaptation_overview": {
+    "applied_phase_count": 0,
+    "capped_phase_count": 0,
+    "queued_adjustments": []
+  },
+  "branch_watchpoints": [
+    {
+      "step_id": "scenario_author_three_more_pilot_decisions_this_week.step_1",
+      "phase_index": 1,
+      "step_label": "Test: Author three more pilot decisions this week",
+      "branch_kind": "assumption_failure",
+      "trigger": "If 'Pilot volume is the main missing input for useful calibration patterns' weakens during this phase, the path should branch into assumption repair rather than continued expansion.",
+      "projected_risk": 2.725,
+      "projected_confidence": 0.3937,
+      "recommended_adjustment": "Re-open assumption review and run one narrower evidence loop before advancing."
+    }
+  ],
+  "missing_information": [
+    "Additional market feedback would still improve calibration against reality."
+  ],
+  "recommended_validation_step": {
+    "name": "Validate Author three more pilot decisions this week weakest assumption",
+    "description": "Run the smallest external validation loop that directly tests the favored scenario's weakest assumption.",
+    "why_this_next": "This next step reduces uncertainty around 'Pilot volume is the main missing input for useful calibration patterns', which remains decision-critical."
+  }
+}

@@ -1,6 +1,40 @@
+# Python
 __pycache__/
 *.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.env.*
+
+# Local temp / scratch
 .tmp-*/
+_tmp*/
+_demo*/
+out/
+out_*/
+log/
+logs/
+*.log
+.hypothesis/
+
+# Frontend (removed from product surface; ignore if recreated locally)
 frontend/node_modules/
 frontend/dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local smoke / reference run debris
+**/oasis_second_opinion.db
+**/*.db

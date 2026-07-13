@@ -42,6 +42,12 @@ python -m simulation_layer update-calibration --records out/calibration_records.
 python -m simulation_layer report-calibration --records out/updated_calibration_records.json --output-dir out
 ```
 
+When `out/packet.json` and `out/simulation_result.json` are present, `update-calibration` also writes:
+
+- `counterfactual_replay_corpus.json`
+
+This replay corpus compares the original favored path with observed outcome evidence. It does not invent outcomes for unobserved branches and does not change scoring semantics.
+
 ## Packet Authoring Rules
 
 Keep pilot packets simple:
@@ -50,6 +56,16 @@ Keep pilot packets simple:
 - keep the time horizon short and concrete
 - make assumptions explicit
 - prefer the minimal packet unless the simpler packet is clearly insufficient
+- prefer templates in [PILOT_PACKET_TEMPLATES.md](./PILOT_PACKET_TEMPLATES.md) for recurring decision shapes
+
+Fast path:
+
+```powershell
+python -m simulation_layer ask "Which path should we test next?" `
+  --candidates "A:<assumption>" "B:<assumption>" `
+  --output-dir runs/pilot_YYYYmmdd_slug `
+  --framework lean_validation
+```
 
 Use the full packet only when you truly need:
 
@@ -71,6 +87,55 @@ For each decision, record:
 
 Do not leave pilot decisions half-recorded if the real-world test has completed.
 
+### Outcome close-out checklist (use every time)
+
+At decision time (same day as the run):
+
+- [ ] Run dir written under `runs/pilot_...`
+- [ ] Entry added to `CALIBRATION_PILOT_LOG.md`
+- [ ] Outcome stub filled: check date, chosen real action, what evidence will count
+- [ ] Calendar reminder set for the 30-day check date (title: `SL pilot outcome: <decision id>`)
+
+On the check date (or within 3 days):
+
+- [ ] Write `observed_outcomes.json` in the run dir
+- [ ] Run `update-calibration` then `report-calibration`
+- [ ] Confirm `counterfactual_replay_corpus.json` exists when packet + result are present
+- [ ] Update the pilot log Observed Result section
+- [ ] Note recommendation-followed: `yes` / `partial` / `no`
+
+### Overdue definition
+
+A decision is **overdue** when:
+
+- `Observed outcome recorded` is still `false`, and
+- today is more than **3 days after** the logged 30-day outcome check date
+
+When overdue, close it before authoring new engine work.
+
+### Pilot tracking helper (optional, pilot-only)
+
+Each pilot run may include `pilot_tracking.json`:
+
+```json
+{
+  "schema_version": "sim.pilot.tracking.1",
+  "decision_id": "007",
+  "simulation_id": "sim_...",
+  "outcome_due_at": "2026-08-13T23:59:59+00:00",
+  "outcome_recorded": false,
+  "grace_days": 3
+}
+```
+
+List status:
+
+```powershell
+python scripts/list_pilot_overdue.py
+```
+
+This helper is outside the core Simulation Layer engine and does not change packet/result schemas.
+
 ## Review Cadence
 
 Recommended cadence:
@@ -86,6 +151,8 @@ Use:
 - `calibration_follow_up.json`
 - `decision_change_review.json`
 - `calibration_history_view.json`
+- `counterfactual_replay_corpus.json`
+- `CALIBRATION_PILOT_LOG.md`
 
 ## Success Criteria
 

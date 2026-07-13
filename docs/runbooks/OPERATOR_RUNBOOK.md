@@ -99,6 +99,9 @@ This writes:
 
 - updated_calibration_records.json
 - calibration_summary.json
+- counterfactual_replay_corpus.json, when the run directory also contains `packet.json` and `simulation_result.json`
+
+The replay corpus compares the original favored path with observed outcome evidence. It is bounded hindsight analysis, not a new simulation run and not invented evidence for unobserved branches.
 
 ## 5. Build Calibration Report
 
